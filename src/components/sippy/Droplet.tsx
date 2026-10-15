@@ -1,5 +1,6 @@
 "use client";
 
+import { useAsset } from "../site/ContentContext";
 import { useState, type CSSProperties } from "react";
 
 type Drop = {
@@ -20,6 +21,7 @@ const interactive =
   "(min-width: 1024px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)";
 
 export function Droplet({ drop, flowY }: { drop: Drop; flowY: number }) {
+  const media = useAsset(`drop-${drop.kind}.webp`);
   const [falling, setFalling] = useState(false);
   const [x, y, width, height] = hitAreas[drop.kind];
   const style = {
@@ -43,7 +45,7 @@ export function Droplet({ drop, flowY }: { drop: Drop; flowY: number }) {
       aria-hidden="true"
     >
       <img
-        src={`/assets/drop-${drop.kind}.webp`}
+        src={media?.src || `/assets/drop-${drop.kind}.webp`}
         alt=""
         width={drop.width}
         height={drop.height}

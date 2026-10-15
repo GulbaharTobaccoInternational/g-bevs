@@ -1,11 +1,20 @@
 "use client";
 import { useEffect, useState } from "react";
-import { reference } from "@/data/sippy";
+import {
+  LanguageLinks,
+  SharedCopy,
+  useLocalLink,
+  useSite,
+} from "../site/ContentContext";
 export function Navigation() {
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(false),
+    data = useSite(),
+    link = useLocalLink();
+  const labels =
+    data.navigation.sections.find((s) => s.id === "labels")?.fields || {};
   useEffect(() => {
-    const escape = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setOpen(false);
+    const escape = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(false);
     };
     window.addEventListener("keydown", escape);
     return () => window.removeEventListener("keydown", escape);
@@ -13,33 +22,36 @@ export function Navigation() {
   return (
     <header className="navigation">
       <nav
-        aria-label="Main navigation"
+        aria-label={labels.menuOpen}
         className={`menu ${open ? "is-open" : ""}`}
       >
         <div className="menu-items" id="sippy-menu" inert={!open}>
-          <a href={`${reference}/`}>Home</a>
-          <span>FAQ</span>
-          <a href="#contact" onClick={() => setOpen(false)}>
-            Contact
-          </a>
+          {data.navigation.sections
+            .filter((s) => s.layout === "links" && s.visible)
+            .sort((a, b) => a.order - b.order)
+            .map((s) => (
+              <a
+                key={s.id}
+                href={link(s.fields.href)}
+                onClick={() => setOpen(false)}
+              >
+                <SharedCopy source="navigation" section={s.id} field="label" />
+              </a>
+            ))}
         </div>
         <button
           className="menu-toggle"
           onClick={() => setOpen(!open)}
           aria-expanded={open}
           aria-controls="sippy-menu"
-          aria-label={open ? "Close menu" : "Open menu"}
+          aria-label={open ? labels.menuClose : labels.menuOpen}
         >
           <span />
           <span />
           <span />
         </button>
       </nav>
-      <a
-        href={`${reference}/`}
-        className="home-link"
-        aria-label="Gulbahar home"
-      >
+      <a href={link("/")} className="home-link" aria-label={labels.home}>
         <svg
           viewBox="0 0 24 24"
           fill="none"
@@ -50,15 +62,9 @@ export function Navigation() {
           <path d="m4 10 8-7 8 7v10H4zM9 20v-7h6v7" />
         </svg>
       </a>
-      <nav className="languages" aria-label="Language">
-        <span aria-current="page">English</span>
-        <a href={`${reference}/sippy-home-dari`} lang="fa">
-          Dari
-        </a>
-        <a href={`${reference}/sippy-home-pashto`} lang="ps">
-          Pashto
-        </a>
-      </nav>
+      <div className="languages">
+        <LanguageLinks />
+      </div>
     </header>
   );
 }

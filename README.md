@@ -1,50 +1,66 @@
-# Sippy English homepage trial
+# G-Bevs website and Content Studio
 
-A Next.js App Router, React and TypeScript reconstruction of the live Sippy English homepage. The existing Milano project in the parent folder is untouched.
+The continued Next.js Sippy reconstruction now includes a group landing page, Sippy, Chillup and Milano pages, 11 product pages, and a persistent multilingual CMS. The original Sippy composition and independent droplet interactions are retained.
 
-## Run
+## Open the local review
 
-From this folder:
+- Website: <http://127.0.0.1:3000>
+- CMS: <http://127.0.0.1:3000/admin>
+- Local review credentials: `.data/LOCAL-ACCESS.txt` (private, ignored by Git).
+
+The application is in this `sippy-homepage` directory. The original at `/Users/marketing/Downloads/Gulbahar VR website/sippy-homepage` was copied intact and remains untouched. Git checkpoint `ac2cb63` preserves the starting application; development continues on branch `development`.
+
+## Install and run
+
+Use Node.js 22.9+ (verified with Node 24.19) and npm.
 
 ```sh
 npm ci
+cp .env.example .env.local
 npm run dev
 ```
 
-Open http://127.0.0.1:3000/sippy-home-english (the root URL shows the same homepage).
+Open the URLs above. Content initializes once, then persists in `.data/postgres`; it is never reseeded over existing edits. The default local database is PGlite, an embedded PostgreSQL engine. Only one running application process may open that directory. Stop the server before bootstrap, backup, or maintenance commands.
+
+For a **new checkout with no administrator**, stop the server and run one of:
+
+```sh
+npm run cms:local  # generates private local-review credentials
+npm run cms:admin  # asks for your administrator email and password
+```
+
+The second command also accepts `ADMIN_EMAIL` and `ADMIN_PASSWORD` from a secure environment. Interactive password input is visible in the terminal. Both commands refuse to create a second first administrator; additional accounts are managed in the CMS. `.env.local` is loaded by the setup scripts. Never commit `.data` or credentials.
+
+## Verify and run the production build locally
 
 ```sh
 npm run typecheck
+npm test
 npm run build
 npm start
 ```
 
-## Implementation
+Stop `npm run dev` before `npm start`; both use port 3000 and the same local database. `npm test` uses a separate temporary database, never the review database. The local HTTP smoke check requires a running application and the generated local review account:
 
-- Actual HTML headings, descriptions, benefits, button, language selector, navigation and footer.
-- Individual product, fruit, splash, landscape and display layers. No flattened section mockups.
-- Original local assets preferred; missing decorative assets and fonts downloaded from the public reference. No runtime image/font dependency on Framer.
-- Reusable components in `src/components/sippy`; product/link configuration and droplet placements in `src/data`.
-- Hero pack lift, fruit lift, enlarged pack hover, independent falling water droplets, expanding menu, original branch video, and responsive navigation.
-- Keyboard menu operation, Escape to close, visible keyboard focus, meaningful product alternative text, decorative image hiding, and reduced-motion handling.
-- Static server-rendered pages. Client code is limited to navigation, droplet interaction state and the video motion preference.
+```sh
+node scripts/http-smoke.mjs --record
+# Stop, rebuild, and restart the application.
+node scripts/http-smoke.mjs --compare
+```
 
-## Accuracy and scope
+## Content and language status
 
-The Framer design remains the visual source; its fixed-width mobile crop has been replaced by the user-authorized responsive pass. Desktop backgrounds extend edge-to-edge around the centered original composition. At 768–1023px the content uses a two-column flow, and below 768px text and products stack. The root uses the device viewport with no page scaling or horizontal overflow mask.
+English seed content comes from the supplied assets and Framer reference. Placeholder Latin text and the sample telephone number are excluded. Dari (`fa-AF`) and Pashto (`ps-AF`) have independent drafts, RTL previews, font coverage checks and publishing controls. **Approved translations were not supplied and have not been invented.** Unpublished language URLs show a clear English fallback and are excluded from search indexing.
 
-The six angled desktop files are already cropped inside the source images. Below 1024px, responsive `<picture>` sources use the supplied complete renders of those same products, tilted with CSS and contained within their sections. Desktop keeps the original artwork.
+Contact, FAQ, terms, careers, offices, regulations, certifications and permissions are unpublished editable templates awaiting approved business content. Sparse product pages contain only verified product names/artwork where the reference provided no approved description.
 
-Only the English homepage is implemented. Product, language and group-home links retain the live Framer destinations. Contact in the menu now scrolls to the existing footer. FAQ and the other footer labels remain plain text, matching the source; no additional pages were created. The source’s sample contact number remains unchanged. The prototype preview notice has been removed. The Framer platform badge is not reproduced.
+## Documentation
 
-The wide-screen edge positioning and falling-water follow-up is documented in `docs/EDGE-DROPLET-QA.md`.
+- [Editor guide](docs/CONTENT-STUDIO.md): edit, translate, preview, upload, publish and restore.
+- [Architecture and deployment](docs/ARCHITECTURE.md): schema, security, storage, backup and production configuration.
+- [Current QA](docs/CMS-QA.md): executed checks and practical limits.
+- [Reconstruction map](docs/RECONSTRUCTION.md): editable artwork, exact residual limitations and asset provenance.
+- [Progress and original audit](docs/IMPLEMENTATION-PROGRESS.md).
+- [Original homepage README](docs/ORIGINAL-README.md) and existing `docs/EDGE-DROPLET-QA.md`: historical baseline, not current CMS behavior.
 
-See `docs/AUDIT.md` for the original reference audit and `docs/VISUAL-QA.md` for the current responsive validation, measurements and screenshots.
-
-## Assets
-
-`public/assets` contains the delivered WebP derivatives, original logo SVG and branch video. `source-assets` retains the photographic masters used to generate the WebP files. Regenerate with `npm run optimize-assets`.
-
-The 33 raster assets total 54,329,102 original bytes and 8,805,196 delivered bytes (83.8% smaller). Lower-page images load lazily. Image provenance and optimization measurements are recorded in `docs/asset-manifest.json` and `docs/asset-optimization.json`.
-
-The brand artwork is supplied project material or taken from the user-specified reference, not stock imagery. Inter, Poppins and Kaushan Script are the exact font files used by that reference.
+No public deployment has been performed.

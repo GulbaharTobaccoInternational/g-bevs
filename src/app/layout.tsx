@@ -1,5 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import "./site.css";
+import "./admin.css";
 export const metadata: Metadata = {
   title: "Sippy Juices",
   description: "The interactive website of sippy juices collection",

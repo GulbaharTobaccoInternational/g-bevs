@@ -1,45 +1,5 @@
-const benefits = [
-  [
-    "leaf",
-    <>
-      No Artificial
-      <br />
-      Sweeteners
-    </>,
-  ],
-  [
-    "flask",
-    <>
-      No Artificial
-      <br />
-      Flavours
-    </>,
-  ],
-  [
-    "fruit",
-    <>
-      Made with
-      <br />
-      Real Fruit
-    </>,
-  ],
-  [
-    "snow",
-    <>
-      Best Served
-      <br />
-      Chilled
-    </>,
-  ],
-  [
-    "carton",
-    <>
-      200 ml Convenient
-      <br />
-      Pack
-    </>,
-  ],
-] as const;
+"use client";
+import { Copy, useSection } from "../site/ContentContext";
 function BenefitIcon({ kind }: { kind: string }) {
   return (
     <svg
@@ -85,12 +45,18 @@ function BenefitIcon({ kind }: { kind: string }) {
   );
 }
 export function Benefits() {
+  const section = useSection("benefits");
+  if (!section?.visible) return null;
   return (
-    <section className="benefits" aria-label="Sippy product benefits">
-      {benefits.map(([kind, label]) => (
+    <section
+      data-section="benefits"
+      className="benefits"
+      aria-label="Sippy product benefits"
+    >
+      {["leaf", "flask", "fruit", "snow", "carton"].map((kind) => (
         <div className={`benefit benefit-${kind}`} key={kind}>
           <BenefitIcon kind={kind} />
-          <p>{label}</p>
+          <Copy section="benefits" field={kind} as="p" />
         </div>
       ))}
     </section>

@@ -1,3 +1,11 @@
+"use client";
+import {
+  Copy,
+  useSection,
+  useSite,
+  useLocalLink,
+  useAsset,
+} from "../site/ContentContext";
 import { Droplet } from "./Droplet";
 import { EdgeArtwork } from "./EdgeArtwork";
 import type { ReactNode } from "react";
@@ -35,11 +43,18 @@ function ContentLayer({
 }
 
 function Hero() {
+  const data = useSite(),
+    link = useLocalLink(),
+    landscape = useAsset("landscape.webp"),
+    grass = useAsset("grass.webp");
+  const activeProducts = data.products.filter(
+    (p) => p.document.brand === "sippy",
+  );
   return (
     <section className="hero" aria-label="Sippy juices collection">
       <img
         className="hero-background"
-        src="/assets/landscape.webp"
+        src={landscape?.src || "/assets/landscape.webp"}
         alt=""
         loading="eager"
       />
@@ -103,69 +118,92 @@ function Hero() {
           width={226}
           height={158}
           alt="Orange"
-          href={`${reference}/sippy-trop`}
+          href="/products/orange-nectar"
           className="fruit-lift"
           eager
         />
         <div className="product-lineup" id="products">
-          {products.map((product, i) => (
-            <a
-              key={product.asset}
-              href={`${reference}/${product.path}`}
-              className={`hero-product ${i > 4 ? "fruit-drink" : ""}`}
-              aria-label={product.label}
-            >
-              <img
-                src={`/assets/${product.asset}.webp`}
-                alt={`Sippy ${product.label}`}
-                width={i > 4 ? 95 : 89}
-                height={213}
-                loading="eager"
-                draggable={false}
-              />
-            </a>
-          ))}
+          {activeProducts.map((item, i) => {
+            const product = {
+              asset: item.document.id,
+              label: item.content.title,
+              path: item.document.slug,
+            };
+            return (
+              <a
+                key={product.asset}
+                href={link(`/${product.path}`)}
+                className={`hero-product ${i > 4 ? "fruit-drink" : ""}`}
+                aria-label={product.label}
+              >
+                <img
+                  src={
+                    item.content.sections.find((s) => s.id === "hero")?.media
+                      .product?.src || `/assets/${product.asset}.webp`
+                  }
+                  alt={`Sippy ${product.label}`}
+                  width={i > 4 ? 95 : 89}
+                  height={213}
+                  loading="eager"
+                  draggable={false}
+                />
+              </a>
+            );
+          })}
           <span className="lineup-spacer" />
         </div>
         <Navigation />
       </div>
-      <div className="hero-grass" aria-hidden="true" />
+      <div
+        className="hero-grass"
+        aria-hidden="true"
+        style={{ backgroundImage: grass ? `url("${grass.src}")` : undefined }}
+      />
     </section>
   );
 }
 function Introduction() {
+  const section = useSection("intro"),
+    link = useLocalLink();
+  if (!section?.visible) return null;
   return (
-    <section className="introduction">
-      <p className="eyebrow script">Naturally</p>
-      <h1>
-        Tropical
-        <br />
-        Goodness
-      </h1>
-      <p className="intro-script script">in Every Sip</p>
-      <p className="intro-description">
-        A refreshing blend of handpicked <br />
-        tropical fruits made for every moment.
-      </p>
-      <a className="explore" href={mangoLink}>
-        Explore Flavors &gt;
+    <section className="introduction" data-section="intro">
+      <Copy section="intro" field="eyebrow" as="p" className="eyebrow script" />
+      <Copy section="intro" field="heading" as="h1" />
+      <Copy
+        section="intro"
+        field="subtitle"
+        as="p"
+        className="intro-script script"
+      />
+      <Copy section="intro" field="body" as="p" className="intro-description" />
+      <a className="explore" href={link(section.fields.href)}>
+        <Copy section="intro" field="button" />
       </a>
     </section>
   );
 }
 function DecorativeLayers({ start, end }: { start: number; end: number }) {
+  const link = useLocalLink(),
+    burst = useAsset("mango-burst.webp"),
+    top = useAsset("mango-top.webp");
   return (
     <ContentLayer>
       {start === 838 && (
         <a
           className="mango-burst"
-          href={mangoLink}
+          href={link(mangoLink)}
           aria-label="Explore mango flavour"
         >
-          <img src="/assets/mango-burst.webp" alt="" width="200" height="200" />
+          <img
+            src={burst?.src || "/assets/mango-burst.webp"}
+            alt=""
+            width="200"
+            height="200"
+          />
           <img
             className="mango-top"
-            src="/assets/mango-top.webp"
+            src={top?.src || "/assets/mango-top.webp"}
             alt=""
             width="114"
             height="99"
@@ -244,7 +282,7 @@ export function SippyHome() {
                   width={169}
                   height={167}
                   alt="Apple flavour"
-                  href={mangoLink}
+                  href="/products/apple-drink"
                   className="fruit-grow"
                   style={{ rotate: "-38deg" }}
                 />
@@ -255,7 +293,7 @@ export function SippyHome() {
                   width={169}
                   height={167}
                   alt="Apple flavour"
-                  href={mangoLink}
+                  href="/products/apple-drink"
                   className="fruit-grow"
                   style={{ rotate: "4deg" }}
                 />
@@ -266,14 +304,7 @@ export function SippyHome() {
         <div className="responsive-section fruit-section">
           <DecorativeLayers start={2985} end={4732} />
           <ContentLayer>
-            <StoryCopy
-              className="real-fruit"
-              title={["Real", "Fruit"]}
-              script="real refreshment"
-            >
-              Made with carefully selected fruits to deliver <br />a naturally
-              delicious taste in every sip.
-            </StoryCopy>
+            <StoryCopy className="real-fruit" sectionId="real-fruit" />
           </ContentLayer>
           <div className="product-art fruit-nectar">
             <ContentLayer edge="full">
@@ -364,12 +395,8 @@ export function SippyHome() {
           <ContentLayer>
             <StoryCopy
               className="natural-flavour"
-              title={["Bursting", "With"]}
-              script="Natural Flavour"
-            >
-              Every carton is filled with vibrant fruit <br />
-              flavours that taste fresh and satisfying.
-            </StoryCopy>
+              sectionId="natural-flavour"
+            />
           </ContentLayer>
           <div className="product-art flavour-art">
             <ContentLayer edge="full">
@@ -408,14 +435,7 @@ export function SippyHome() {
         <div className="responsive-section moment-section">
           <DecorativeLayers start={5735} end={7016} />
           <ContentLayer>
-            <StoryCopy
-              className="every-moment"
-              title={["Made", "For"]}
-              script="Every Moment"
-            >
-              Whether you&apos;re at home or on the move, <br />
-              Sippy is your perfect refreshment.
-            </StoryCopy>
+            <StoryCopy className="every-moment" sectionId="every-moment" />
           </ContentLayer>
           <div className="product-art moment-art">
             <ContentLayer edge="full">

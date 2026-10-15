@@ -1,0 +1,102 @@
+[
+  {
+    "name": "milano-can",
+    "source": "/Users/marketing/Downloads/G-Bevs Website/G bevs website elements/Website elements/Milano/Milano Can Interactive 1.png",
+    "output": "public/assets/brands/milano-can.webp",
+    "width": 388,
+    "height": 770,
+    "alpha": true,
+    "embeddedText": "Product packaging",
+    "reconstruction": "Packaging replacement requires editable packaging master"
+  },
+  {
+    "name": "milano-tilted",
+    "source": "/Users/marketing/Downloads/G-Bevs Website/G bevs website elements/Website elements/Milano/Milano Can Interactive 2.png",
+    "output": "public/assets/brands/milano-tilted.webp",
+    "width": 696,
+    "height": 704,
+    "alpha": true,
+    "embeddedText": "Product packaging",
+    "reconstruction": "Packaging replacement requires editable packaging master"
+  },
+  {
+    "name": "milano-motion",
+    "source": "/Users/marketing/Downloads/G-Bevs Website/G bevs website elements/Website elements/Milano/Milano Can Interactive 5.png",
+    "output": "public/assets/brands/milano-motion.webp",
+    "width": 450,
+    "height": 650,
+    "alpha": true,
+    "embeddedText": "Product packaging",
+    "reconstruction": "Packaging replacement requires editable packaging master"
+  },
+  {
+    "name": "chillup-can",
+    "source": "/Users/marketing/Downloads/G-Bevs Website/G bevs website elements/Website elements/Chillup/Chillup 1 Can.png",
+    "output": "public/assets/brands/chillup-can.webp",
+    "width": 460,
+    "height": 705,
+    "alpha": true,
+    "embeddedText": "Product packaging",
+    "reconstruction": "Packaging replacement requires editable packaging master"
+  },
+  {
+    "name": "chillup-upright",
+    "source": "/Users/marketing/Downloads/G-Bevs Website/G bevs website elements/Website elements/Chillup/Chillup-h2-image.png",
+    "output": "public/assets/brands/chillup-upright.webp",
+    "width": 240,
+    "height": 651,
+    "alpha": true,
+    "embeddedText": "Product packaging",
+    "reconstruction": "Packaging replacement requires editable packaging master"
+  },
+  {
+    "name": "chillup-logo",
+    "source": "/Users/marketing/Downloads/G-Bevs Website/G bevs website elements/Website elements/Chillup/Chillup Logo.png",
+    "output": "public/assets/brands/chillup-logo.webp",
+    "width": 791,
+    "height": 595,
+    "alpha": true,
+    "embeddedText": "Brand logo",
+    "reconstruction": "Packaging replacement requires editable packaging master"
+  },
+  {
+    "name": "chillup-gathering",
+    "source": "/Users/marketing/Downloads/G-Bevs Website/G bevs website elements/Website elements/Chillup/ChatGPT Image Sep 15, 2026, 05_43_03 PM (1).png",
+    "output": "public/assets/brands/chillup-gathering.webp",
+    "width": 1058,
+    "height": 1487,
+    "alpha": false,
+    "embeddedText": "Caption in lower portion; display photo region only with CSS clipping",
+    "reconstruction": "Caption rendered as separate CMS text below photo-only viewport"
+  },
+  {
+    "name": "chillup-fresh",
+    "source": "/Users/marketing/Downloads/G-Bevs Website/G bevs website elements/Website elements/Chillup/ChatGPT Image Sep 15, 2026, 05_43_04 PM (2).png",
+    "output": "public/assets/brands/chillup-fresh.webp",
+    "width": 1058,
+    "height": 1487,
+    "alpha": false,
+    "embeddedText": "Caption in lower portion; display photo region only with CSS clipping",
+    "reconstruction": "Caption rendered as separate CMS text below photo-only viewport"
+  },
+  {
+    "name": "chillup-cool",
+    "source": "/Users/marketing/Downloads/G-Bevs Website/G bevs website elements/Website elements/Chillup/ChatGPT Image Sep 15, 2026, 05_43_05 PM (3).png",
+    "output": "public/assets/brands/chillup-cool.webp",
+    "width": 1058,
+    "height": 1487,
+    "alpha": false,
+    "embeddedText": "Caption in lower portion; display photo region only with CSS clipping",
+    "reconstruction": "Caption rendered as separate CMS text below photo-only viewport"
+  },
+  {
+    "name": "chillup-together",
+    "source": "/Users/marketing/Downloads/G-Bevs Website/G bevs website elements/Website elements/Chillup/ChatGPT Image Sep 15, 2026, 05_43_05 PM (4).png",
+    "output": "public/assets/brands/chillup-together.webp",
+    "width": 1058,
+    "height": 1487,
+    "alpha": false,
+    "embeddedText": "Caption in lower portion; display photo region only with CSS clipping",
+    "reconstruction": "Caption rendered as separate CMS text below photo-only viewport"
+  }
+]

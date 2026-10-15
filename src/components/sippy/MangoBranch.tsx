@@ -1,6 +1,8 @@
 "use client";
+import { useAsset } from "../site/ContentContext";
 import { useEffect, useRef } from "react";
 export function MangoBranch() {
+  const media = useAsset("mango-branch.webm");
   const video = useRef<HTMLVideoElement>(null);
   useEffect(() => {
     const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -19,7 +21,7 @@ export function MangoBranch() {
     <video
       ref={video}
       className="mango-branch"
-      src="/assets/mango-branch.webm"
+      src={media?.src || "/assets/mango-branch.webm"}
       autoPlay
       loop
       muted

@@ -1,0 +1,420 @@
+{
+  "date": "2026-10-15",
+  "method": "Browser DOM measurements; Sippy 1280 and 1024 retested after menu correction",
+  "results": [
+    {
+      "route": "/en",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "documentWidth": 1920,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/sippy-home-english",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "documentWidth": 1920,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/chillup",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "documentWidth": 1920,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/milano",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "documentWidth": 1920,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/products/mango-nectar",
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "documentWidth": 1920,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "documentWidth": 1440,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/sippy-home-english",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "documentWidth": 1440,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/chillup",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "documentWidth": 1440,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/milano",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "documentWidth": 1440,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/products/mango-nectar",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "documentWidth": 1440,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "documentWidth": 1280,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/sippy-home-english",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "documentWidth": 1280,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/chillup",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "documentWidth": 1280,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/milano",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "documentWidth": 1280,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/products/mango-nectar",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "documentWidth": 1280,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "documentWidth": 1024,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/sippy-home-english",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "documentWidth": 1024,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/chillup",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "documentWidth": 1024,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/milano",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "documentWidth": 1024,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/products/mango-nectar",
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "documentWidth": 1024,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "documentWidth": 768,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/sippy-home-english",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "documentWidth": 768,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/chillup",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "documentWidth": 768,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/milano",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "documentWidth": 768,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/products/mango-nectar",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "documentWidth": 768,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "documentWidth": 430,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/sippy-home-english",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "documentWidth": 430,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/chillup",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "documentWidth": 430,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/milano",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "documentWidth": 430,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/products/mango-nectar",
+      "viewport": {
+        "width": 430,
+        "height": 932
+      },
+      "documentWidth": 430,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "documentWidth": 390,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/sippy-home-english",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "documentWidth": 390,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/chillup",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "documentWidth": 390,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/milano",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "documentWidth": 390,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/products/mango-nectar",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "documentWidth": 390,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "documentWidth": 375,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/sippy-home-english",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "documentWidth": 375,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/chillup",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "documentWidth": 375,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/milano",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "documentWidth": 375,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    },
+    {
+      "route": "/en/products/mango-nectar",
+      "viewport": {
+        "width": 375,
+        "height": 812
+      },
+      "documentWidth": 375,
+      "horizontalOverflow": false,
+      "brokenLoadedImages": []
+    }
+  ],
+  "fullTraversal": {
+    "viewports": [
+      1440,
+      390
+    ],
+    "images": {
+      "group": 7,
+      "sippy": 87,
+      "chillup": 10,
+      "milano": 9,
+      "mango": 16
+    },
+    "brokenAfterVerticalAndRelatedHorizontalTraversal": 0
+  }
+}

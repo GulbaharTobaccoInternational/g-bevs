@@ -2,3 +2,9 @@ node_modules/
 .next/
 *.tsbuildinfo
 .env*
+
+.data/
+.env*
+!.env.example
+/uploads/
+.next-qa/

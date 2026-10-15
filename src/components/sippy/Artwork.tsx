@@ -1,3 +1,5 @@
+"use client";
+import { useAsset, useLocalLink } from "../site/ContentContext";
 import type { CSSProperties } from "react";
 export type ArtworkProps = {
   asset: string;
@@ -26,6 +28,9 @@ export function Artwork({
   eager,
   compactAsset,
 }: ArtworkProps) {
+  const replacement = useAsset(asset),
+    compact = useAsset(compactAsset || ""),
+    link = useLocalLink();
   const placement = {
     "--art-design-x": `${x}px`,
     "--art-design-width": `${width}px`,
@@ -40,12 +45,18 @@ export function Artwork({
       {compactAsset && (
         <source
           media="(max-width: 1023px)"
-          srcSet={`/assets/${compactAsset}`}
+          srcSet={compact?.src || `/assets/${compactAsset}`}
         />
       )}
       <img
-        src={`/assets/${asset}`}
-        alt={alt}
+        src={replacement?.src || `/assets/${asset}`}
+        alt={replacement?.alt || alt}
+        style={{
+          objectFit: replacement?.fit,
+          objectPosition: replacement
+            ? `${replacement.x}% ${replacement.y}%`
+            : undefined,
+        }}
         width={width}
         height={height}
         loading={eager ? "eager" : "lazy"}
@@ -58,7 +69,7 @@ export function Artwork({
     <a
       className={`artwork art-${asset.split(".")[0]} ${className}`}
       style={placement}
-      href={href}
+      href={link(href)}
       aria-label={alt}
     >
       {picture}

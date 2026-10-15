@@ -1,24 +1,19 @@
-import type { ReactNode } from "react";
+"use client";
+import { Copy, useSection } from "../site/ContentContext";
 export function StoryCopy({
   className,
-  title,
-  script,
-  children,
+  sectionId,
 }: {
   className: string;
-  title: [string, string];
-  script: string;
-  children: ReactNode;
+  sectionId: string;
 }) {
+  const s = useSection(sectionId);
+  if (!s?.visible) return null;
   return (
-    <section className={`story-copy ${className}`}>
-      <h2>
-        {title[0]}
-        <br />
-        {title[1]}
-      </h2>
-      <p className="script">{script}</p>
-      <p className="description">{children}</p>
+    <section className={`story-copy ${className}`} data-section={sectionId}>
+      <Copy section={sectionId} field="heading" as="h2" />
+      <Copy section={sectionId} field="subtitle" as="p" className="script" />
+      <Copy section={sectionId} field="body" as="p" className="description" />
     </section>
   );
 }
