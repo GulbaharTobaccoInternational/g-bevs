@@ -376,7 +376,7 @@
 }
 .card-photo {
   position: relative;
-  aspect-ratio: 1.15;
+  aspect-ratio: 1.25;
   overflow: hidden;
 }
 .card-photo img {

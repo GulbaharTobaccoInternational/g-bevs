@@ -17,7 +17,7 @@ Five page types were measured at every required size: group landing, Sippy, Chil
 
 Full-page scrolling at 1440 and 390 loaded all images: group 7, Sippy 87, Chillup 10, Milano 9, Mango detail 16. The two initially unloaded Mango related-product thumbnails loaded after horizontal scrolling; no broken image remained.
 
-Desktop/mobile screenshots were inspected in the browser during this session: group diagonal panels, Sippy content/edge art, Chillup hero, product hero/promotions and the mobile RTL editor preview. Existing screenshot archives are retained. Newly generated browser screenshots are in the conversation tool output; the current browser integration did not provide filesystem screenshot paths. This is visual inspection, not a pixel-diff regression suite.
+Desktop/mobile screenshots were inspected in the browser during this session: group diagonal panels, Sippy content/edge art, Chillup hero, product hero/promotions and the mobile RTL editor preview. Existing screenshot archives are retained. Newly generated browser screenshots are in the conversation tool output; the current browser integration did not provide filesystem screenshot paths. This is visual inspection, not a pixel-diff regression suite. Final production inspection found a few pixels of baked lettering at the bottom of Chillup card photos; the photo crop was tightened to remove them.
 
 Sippy: two distinct droplets were triggered simultaneously; both entered falling state independently, reset to zero active, and re-entry triggered again. Mobile hit-target pointer events are disabled. Existing reduced-motion conditions, animation cleanup and independent positioning code remain. Mobile menu stays within bounds and closes with Escape.
 
