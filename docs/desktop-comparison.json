@@ -1,0 +1,27 @@
+[
+  {
+    "section": "introduction",
+    "meanChannelDifference": 0.05,
+    "pixelsChangedOver10Percent": 0
+  },
+  {
+    "section": "benefits",
+    "meanChannelDifference": 0.02,
+    "pixelsChangedOver10Percent": 0.01
+  },
+  {
+    "section": "real-fruit",
+    "meanChannelDifference": 0.02,
+    "pixelsChangedOver10Percent": 0.01
+  },
+  {
+    "section": "natural-flavour",
+    "meanChannelDifference": 0.03,
+    "pixelsChangedOver10Percent": 0.03
+  },
+  {
+    "section": "every-moment",
+    "meanChannelDifference": 0.02,
+    "pixelsChangedOver10Percent": 0.01
+  }
+]

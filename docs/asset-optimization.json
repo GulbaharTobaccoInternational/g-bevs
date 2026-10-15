@@ -1,0 +1,266 @@
+[
+  {
+    "source": "angled-pack-1.png",
+    "output": "angled-pack-1.webp",
+    "originalBytes": 1772846,
+    "deliveredBytes": 255020,
+    "originalWidth": 757,
+    "originalHeight": 1549
+  },
+  {
+    "source": "angled-pack-2.png",
+    "output": "angled-pack-2.webp",
+    "originalBytes": 2269959,
+    "deliveredBytes": 370430,
+    "originalWidth": 827,
+    "originalHeight": 1823
+  },
+  {
+    "source": "angled-pack-3.png",
+    "output": "angled-pack-3.webp",
+    "originalBytes": 4023256,
+    "deliveredBytes": 288474,
+    "originalWidth": 1393,
+    "originalHeight": 3021
+  },
+  {
+    "source": "angled-pack-4.png",
+    "output": "angled-pack-4.webp",
+    "originalBytes": 4085472,
+    "deliveredBytes": 339992,
+    "originalWidth": 1242,
+    "originalHeight": 2748
+  },
+  {
+    "source": "angled-pack-5.png",
+    "output": "angled-pack-5.webp",
+    "originalBytes": 3647678,
+    "deliveredBytes": 345258,
+    "originalWidth": 1259,
+    "originalHeight": 2730
+  },
+  {
+    "source": "angled-pack-6.png",
+    "output": "angled-pack-6.webp",
+    "originalBytes": 1837877,
+    "deliveredBytes": 273004,
+    "originalWidth": 769,
+    "originalHeight": 1689
+  },
+  {
+    "source": "apple-drink.png",
+    "output": "apple-drink.webp",
+    "originalBytes": 2427136,
+    "deliveredBytes": 517858,
+    "originalWidth": 687,
+    "originalHeight": 1534
+  },
+  {
+    "source": "apple.png",
+    "output": "apple.webp",
+    "originalBytes": 1762250,
+    "deliveredBytes": 352760,
+    "originalWidth": 924,
+    "originalHeight": 908
+  },
+  {
+    "source": "bottom-splash.png",
+    "output": "bottom-splash.webp",
+    "originalBytes": 116356,
+    "deliveredBytes": 127352,
+    "originalWidth": 1774,
+    "originalHeight": 533
+  },
+  {
+    "source": "colada-drink.png",
+    "output": "colada-drink.webp",
+    "originalBytes": 2513910,
+    "deliveredBytes": 553184,
+    "originalWidth": 687,
+    "originalHeight": 1534
+  },
+  {
+    "source": "drop-large.png",
+    "output": "drop-large.webp",
+    "originalBytes": 7602,
+    "deliveredBytes": 8356,
+    "originalWidth": 130,
+    "originalHeight": 146
+  },
+  {
+    "source": "drop-medium.png",
+    "output": "drop-medium.webp",
+    "originalBytes": 2820,
+    "deliveredBytes": 3522,
+    "originalWidth": 130,
+    "originalHeight": 146
+  },
+  {
+    "source": "drop-small.png",
+    "output": "drop-small.webp",
+    "originalBytes": 518,
+    "deliveredBytes": 846,
+    "originalWidth": 130,
+    "originalHeight": 146
+  },
+  {
+    "source": "grass.png",
+    "output": "grass.webp",
+    "originalBytes": 357277,
+    "deliveredBytes": 120040,
+    "originalWidth": 4096,
+    "originalHeight": 223
+  },
+  {
+    "source": "guava-nectar.png",
+    "output": "guava-nectar.webp",
+    "originalBytes": 1634609,
+    "deliveredBytes": 305624,
+    "originalWidth": 572,
+    "originalHeight": 1384
+  },
+  {
+    "source": "guava.png",
+    "output": "guava.webp",
+    "originalBytes": 570048,
+    "deliveredBytes": 429332,
+    "originalWidth": 1347,
+    "originalHeight": 935
+  },
+  {
+    "source": "landscape.png",
+    "output": "landscape.webp",
+    "originalBytes": 9477219,
+    "deliveredBytes": 363658,
+    "originalWidth": 4338,
+    "originalHeight": 3000
+  },
+  {
+    "source": "mango-burst.png",
+    "output": "mango-burst.webp",
+    "originalBytes": 396503,
+    "deliveredBytes": 441342,
+    "originalWidth": 1920,
+    "originalHeight": 1920
+  },
+  {
+    "source": "mango-cubes.png",
+    "output": "mango-cubes.webp",
+    "originalBytes": 152407,
+    "deliveredBytes": 105890,
+    "originalWidth": 1024,
+    "originalHeight": 1024
+  },
+  {
+    "source": "mango-cut.png",
+    "output": "mango-cut.webp",
+    "originalBytes": 232905,
+    "deliveredBytes": 151238,
+    "originalWidth": 937,
+    "originalHeight": 692
+  },
+  {
+    "source": "mango-drink.png",
+    "output": "mango-drink.webp",
+    "originalBytes": 2199929,
+    "deliveredBytes": 411064,
+    "originalWidth": 687,
+    "originalHeight": 1534
+  },
+  {
+    "source": "mango-nectar.png",
+    "output": "mango-nectar.webp",
+    "originalBytes": 1530091,
+    "deliveredBytes": 279936,
+    "originalWidth": 572,
+    "originalHeight": 1384
+  },
+  {
+    "source": "mango-swoosh.png",
+    "output": "mango-swoosh.webp",
+    "originalBytes": 1496531,
+    "deliveredBytes": 137086,
+    "originalWidth": 1403,
+    "originalHeight": 1121
+  },
+  {
+    "source": "mango-top.png",
+    "output": "mango-top.webp",
+    "originalBytes": 277911,
+    "deliveredBytes": 181942,
+    "originalWidth": 1335,
+    "originalHeight": 1158
+  },
+  {
+    "source": "orange-nectar.png",
+    "output": "orange-nectar.webp",
+    "originalBytes": 1652943,
+    "deliveredBytes": 325442,
+    "originalWidth": 572,
+    "originalHeight": 1384
+  },
+  {
+    "source": "orange-splash.png",
+    "output": "orange-splash.webp",
+    "originalBytes": 119191,
+    "deliveredBytes": 107950,
+    "originalWidth": 1756,
+    "originalHeight": 677
+  },
+  {
+    "source": "orange.png",
+    "output": "orange.webp",
+    "originalBytes": 1684588,
+    "deliveredBytes": 313790,
+    "originalWidth": 1143,
+    "originalHeight": 805
+  },
+  {
+    "source": "peach-nectar.png",
+    "output": "peach-nectar.webp",
+    "originalBytes": 1714267,
+    "deliveredBytes": 338348,
+    "originalWidth": 572,
+    "originalHeight": 1384
+  },
+  {
+    "source": "pink-splash.png",
+    "output": "pink-splash.webp",
+    "originalBytes": 687710,
+    "deliveredBytes": 192758,
+    "originalWidth": 3840,
+    "originalHeight": 1102
+  },
+  {
+    "source": "red-splash.png",
+    "output": "red-splash.webp",
+    "originalBytes": 597203,
+    "deliveredBytes": 89886,
+    "originalWidth": 939,
+    "originalHeight": 606
+  },
+  {
+    "source": "tropical-drink.png",
+    "output": "tropical-drink.webp",
+    "originalBytes": 2284965,
+    "deliveredBytes": 419298,
+    "originalWidth": 687,
+    "originalHeight": 1534
+  },
+  {
+    "source": "tropical-nectar.png",
+    "output": "tropical-nectar.webp",
+    "originalBytes": 1703763,
+    "deliveredBytes": 339866,
+    "originalWidth": 572,
+    "originalHeight": 1384
+  },
+  {
+    "source": "wood-display.png",
+    "output": "wood-display.webp",
+    "originalBytes": 1091362,
+    "deliveredBytes": 314650,
+    "originalWidth": 4096,
+    "originalHeight": 2001
+  }
+]
