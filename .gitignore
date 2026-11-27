@@ -48,3 +48,6 @@ coverage/
 /docs/**/*.mp4
 /docs/**/*.m4v
 /docs/**/*.webm
+
+# Machine-specific live test evidence (contains local paths and temporary edits)
+/docs/deployment-qa/

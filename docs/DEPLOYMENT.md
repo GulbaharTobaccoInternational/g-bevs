@@ -5,7 +5,13 @@ The application root is this repository root. Use Node 24 and `npm ci`, then `np
 Approved Git repository: https://github.com/GulbaharTobaccoInternational/g-bevs
 
 Vercel team: `gulbahar-tobacco-internationals-projects`; project: `g-bevs`.
-The intended production branch is `main`. Keep future pushes connected to this same project.
+The production branch is `main`. Keep future pushes connected to this same project.
+
+Website: https://g-bevs.vercel.app/
+
+CMS: https://g-bevs.vercel.app/admin
+
+The first production deployment was built from `7d9740c28e27ea93552bcce4031426b4b3485928`. Its online access/API checks passed for all three languages and all 147 bundled media/font files. The actual browser edit, private preview, Save Draft and Publish flow was verified against the persistent database.
 
 ## Shared internal preview access
 

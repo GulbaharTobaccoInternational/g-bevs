@@ -13,8 +13,8 @@ import "./admin.css";
 import "./milano.css";
 import "./milano-studio.css";
 export const metadata: Metadata = {
-  title: "Sippy Juices",
-  description: "The interactive website of sippy juices collection",
+  title: "G-Bevs",
+  description: "The G-Bevs drinks collection.",
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1 };
 export default function RootLayout({

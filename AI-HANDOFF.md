@@ -1,3 +1,5 @@
+> **Latest staging phase — 27 November 2026:** Work on branch `main` in the approved `GulbaharTobaccoInternational/g-bevs` repository. Read `docs/DEPLOYMENT.md` first. Vercel project `g-bevs` has managed Neon Postgres and server-side shared access controlled by `STAGING_SHARED_ACCESS`, `SITE_ACCESS_PIN`, and `SITE_ACCESS_SECRET`. Never commit their values. The same HTTP-only session opens `/admin` without a second login. Keep Milano-only mode, PDF-matched artwork, gold segmented language selector and the 75% preview editor. Private database backups and migration evidence live under `.data/deployment/`. Earlier sections below record historical work and are superseded by these current instructions.
+
 > Latest Milano layout correction: see `docs/visual-qa/milano/README.md` and its eight-page reference/overlay gallery. The approved Milano canvas is now 1672 × 941; retain the existing CMS and translations.
 
 > **Current Milano phase (27 November 2026):** See [Milano rebuild and QA](docs/milano-2026/validation.md). The new supplied PDF overrides older Milano references. Milano-only mode is enabled in `src/lib/site-mode.ts`.

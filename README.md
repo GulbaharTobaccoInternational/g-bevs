@@ -1,3 +1,5 @@
+> **Current deployment workflow (27 November 2026):** GitHub branch `main` in [GulbaharTobaccoInternational/g-bevs](https://github.com/GulbaharTobaccoInternational/g-bevs). Vercel project `g-bevs`, with managed PostgreSQL, a reversible shared-PIN staging gate and the simplified Milano editor. See [deployment and continuation instructions](docs/DEPLOYMENT.md). Use Node 24. Keep environment values private.
+
 > **Current Milano phase (27 November 2026):** See [Milano rebuild and QA](docs/milano-2026/validation.md). The new supplied PDF overrides older Milano references. Milano-only mode is enabled in `src/lib/site-mode.ts`.
 
 # G-Bevs website and Content Studio
@@ -10,7 +12,8 @@ The continued Next.js Sippy reconstruction now includes a group landing page, Si
 
 - Website: <http://127.0.0.1:3000>
 - CMS: <http://127.0.0.1:3000/admin>
-- Local review credentials: `.data/LOCAL-ACCESS.txt` (private, ignored by Git).
+- Current internal access: the shared PIN configured privately in `.env.local`. No second CMS login is required while `STAGING_SHARED_ACCESS=true`.
+- Preserved legacy account credentials: `.data/LOCAL-ACCESS.txt` (private, ignored by Git).
 
 The local production server runs as the macOS user service `com.gbevs.website.local`. It starts when you log in and restarts if the server process exits. Terminal can be closed. The localhost address is available on this Mac while it is awake and you are logged in.
 
@@ -18,11 +21,11 @@ In the parent `G-Bevs Website` folder, double-click **Start G-Bevs Website.comma
 
 The service configuration is in `~/Library/LaunchAgents/com.gbevs.website.local.plist`, with the current project and Node paths. Server logs and the original foreground launcher backup are in `.data/local-server/`, which is excluded from Git and deployment. If **ERR_CONNECTION_REFUSED** appears, run Start and check those logs if it reports a startup error.
 
-The application is in this `sippy-homepage` directory. The original at `/Users/marketing/Downloads/Gulbahar VR website/sippy-homepage` was copied intact and remains untouched. Git checkpoint `ac2cb63` preserves the starting application; development continues on branch `development`.
+The application is in this `sippy-homepage` directory. The original at `/Users/marketing/Downloads/Gulbahar VR website/sippy-homepage` was copied intact and remains untouched. Git checkpoint `ac2cb63` preserves the starting application; development continues on branch `main`; the earlier `development` branch is preserved locally.
 
 ## Install and run
 
-Use Node.js 22.9+ (verified with Node 24.19) and npm.
+Use Node.js 24 (verified with Node 24.19) and npm.
 
 ```sh
 npm ci
