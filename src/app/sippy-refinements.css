@@ -1,0 +1,45 @@
+/* Keep the authentic source placements, with subtle, bounded water sizes. */
+.sippy-page .droplet {
+  width: clamp(var(--drop-min-width), var(--art-width), var(--drop-max-width));
+  max-width: calc(100% - 16px);
+  left: clamp(8px, var(--art-x), calc(100% - var(--drop-max-width) - 8px));
+  pointer-events: none;
+}
+.reference-product .detail-droplet {
+  width: clamp(
+    var(--drop-min-width, 28px),
+    calc(5 * var(--site-unit)),
+    var(--drop-max-width, 54px)
+  );
+  height: auto;
+  max-width: calc(100% - 16px);
+  z-index: 0;
+}
+
+/* A centered host avoids competing left/translate rules, including in RTL. */
+.reference-product-stage .reference-pack-anchor {
+  position: absolute;
+  inset: 19% 0 9%;
+  display: grid;
+  place-items: center;
+  z-index: 2;
+  pointer-events: none;
+}
+.reference-product-stage .reference-pack-anchor .reference-pack {
+  position: relative;
+  inset: auto;
+  width: clamp(160px, calc(18 * var(--site-unit)), 290px);
+  height: 100%;
+  margin: 0;
+  translate: none;
+  object-position: 50% 50% !important;
+}
+@media (max-width: 600px) {
+  .reference-product-stage .reference-pack-anchor {
+    inset: 25% 0 12%;
+  }
+  .reference-product-stage .reference-pack-anchor .reference-pack {
+    width: 36%;
+    min-width: 110px;
+  }
+}

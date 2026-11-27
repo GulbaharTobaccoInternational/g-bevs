@@ -1,0 +1,2880 @@
+[
+  {
+    "documentId": "sippy-home",
+    "sectionId": "intro",
+    "field": "heading",
+    "locale": "en",
+    "value": "Tropical\nGoodness",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.1 English column",
+    "initialValues": [
+      "Tropical\nGoodness"
+    ]
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "intro",
+    "field": "heading",
+    "locale": "fa-AF",
+    "value": "بهترین میوه‌های استوایی",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.1 / Paragraph-6auUjeB-DW",
+    "initialValues": [],
+    "originalValue": "بهتری ميوه هاى استوايى\n \nدرهر بار نوشیدن\nترکیبی گوارا از میوەهای دست چین استوایی، موزون در هر زمان\n"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "intro",
+    "field": "heading",
+    "locale": "ps-AF",
+    "value": "د استوایي مېوو خوند",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.1 / Paragraph-XdnDJnn-XP",
+    "initialValues": [],
+    "originalValue": "له هرځل کوټ سره \nد استوایي میوو خوند\n پر لاس راټولوشویو استوایي مېوو څخه جوړ شوی تازه او خوندور ترکیب، په هر مهال کې غوره.\n"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "intro",
+    "field": "subtitle",
+    "locale": "en",
+    "value": "in Every Sip",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.1 English column",
+    "initialValues": [
+      "in Every Sip"
+    ]
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "intro",
+    "field": "subtitle",
+    "locale": "fa-AF",
+    "value": "در هر جرعه",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.1 / Paragraph-6auUjeB-DW",
+    "initialValues": [],
+    "originalValue": "بهتری ميوه هاى استوايى\n \nدرهر بار نوشیدن\nترکیبی گوارا از میوەهای دست چین استوایی، موزون در هر زمان\n"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "intro",
+    "field": "subtitle",
+    "locale": "ps-AF",
+    "value": "په هر ګوټ کې",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.1 / Paragraph-XdnDJnn-XP",
+    "initialValues": [],
+    "originalValue": "له هرځل کوټ سره \nد استوایي میوو خوند\n پر لاس راټولوشویو استوایي مېوو څخه جوړ شوی تازه او خوندور ترکیب، په هر مهال کې غوره.\n"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "intro",
+    "field": "body",
+    "locale": "en",
+    "value": "A refreshing blend of handpicked\ntropical fruits made for every moment.",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.1 English column",
+    "initialValues": [
+      "A refreshing blend of handpicked\ntropical fruits made for every moment."
+    ]
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "intro",
+    "field": "body",
+    "locale": "fa-AF",
+    "value": "ترکیبی گوارا از میوه‌های دست‌چین استوایی، مناسب هر لحظه.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.1 / Paragraph-6auUjeB-DW",
+    "initialValues": [],
+    "originalValue": "بهتری ميوه هاى استوايى\n \nدرهر بار نوشیدن\nترکیبی گوارا از میوەهای دست چین استوایی، موزون در هر زمان\n"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "intro",
+    "field": "body",
+    "locale": "ps-AF",
+    "value": "د غوره شوو استوایي مېوو تازه او خوندور ترکیب، د هرې شېبې لپاره.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.1 / Paragraph-XdnDJnn-XP",
+    "initialValues": [],
+    "originalValue": "له هرځل کوټ سره \nد استوایي میوو خوند\n پر لاس راټولوشویو استوایي مېوو څخه جوړ شوی تازه او خوندور ترکیب، په هر مهال کې غوره.\n"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "benefits",
+    "field": "leaf",
+    "locale": "en",
+    "value": "Your daily pause",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "No Artificial\nSweeteners"
+    ],
+    "originalValue": "No Artificial\nSweeteners"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "benefits",
+    "field": "flask",
+    "locale": "en",
+    "value": "Full of flavour",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "No Artificial\nFlavours"
+    ],
+    "originalValue": "No Artificial\nFlavours"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "benefits",
+    "field": "fruit",
+    "locale": "en",
+    "value": "Fruit-inspired character",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Made with\nReal Fruit"
+    ],
+    "originalValue": "Made with\nReal Fruit"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "benefits",
+    "field": "snow",
+    "locale": "en",
+    "value": "Best Served\nChilled",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.1 English column",
+    "initialValues": [
+      "Best Served\nChilled"
+    ]
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "benefits",
+    "field": "snow",
+    "locale": "fa-AF",
+    "value": "برای لذت بیشتر\nسرد بنوشید",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.1 / Paragraph-PL6HcvFV5r",
+    "initialValues": [],
+    "originalValue": "بدون ذایقه و طعم هاى مصنوعى\nتهيه شده از ميوه های طبیعی برای لذت بیشتر سرد بنوشید \n در قطی ٢٠٠ ميلى ليترى مناسب.\n"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "benefits",
+    "field": "snow",
+    "locale": "ps-AF",
+    "value": "د لا ښه خوند لپاره\nیخ یې وڅښئ",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.1 / Paragraph-MDV2_kjIGC",
+    "initialValues": [],
+    "originalValue": "پرته له خوږوالې\n پرته له مصنوعي خوند \n\nله اصلي مېوو څخه جوړ شوی\nسوړحالت کې یې وڅښۍ\nپه ۲۰۰ ملي لیتره مناسبې قوطۍ کې \n"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "benefits",
+    "field": "carton",
+    "locale": "en",
+    "value": "A handy pack",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "200 ml Convenient\nPack"
+    ],
+    "originalValue": "200 ml Convenient\nPack"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "real-fruit",
+    "field": "heading",
+    "locale": "en",
+    "value": "Fruit-inspired\ncharacter",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Real\nFruit"
+    ],
+    "originalValue": "Real\nFruit"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "real-fruit",
+    "field": "subtitle",
+    "locale": "en",
+    "value": "real refreshment",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.1 English column",
+    "initialValues": [
+      "real refreshment"
+    ]
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "real-fruit",
+    "field": "subtitle",
+    "locale": "fa-AF",
+    "value": "طراوت واقعی",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.1 / Paragraph-mtXNUr-JVT",
+    "initialValues": [],
+    "originalValue": "ميوه‌های واقعی \nطراوت واقعى\nتهيه شده از ميوه های طبیعی، تا طعم طبيعى و دلپذيری در هر بار نوشیدن به ارمغان بیاورد.\n"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "real-fruit",
+    "field": "subtitle",
+    "locale": "ps-AF",
+    "value": "رښتینی تازه‌والی",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.1 / Paragraph-OERR_3L-O2",
+    "initialValues": [],
+    "originalValue": "سوچه مېوې\nسوچه تازه والې \nله غوره مېوو څخه جوړ شوی، ترڅو په هره کوټ کې طبیعي او خوندور خوند وړاندې کړي.\n"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "real-fruit",
+    "field": "body",
+    "locale": "en",
+    "value": "A colourful fruity taste in every sip.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Made with carefully selected fruits to deliver\na naturally delicious taste in every sip."
+    ],
+    "originalValue": "Made with carefully selected fruits to deliver\na naturally delicious taste in every sip."
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "natural-flavour",
+    "field": "heading",
+    "locale": "en",
+    "value": "Bursting\nWith",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.2 English column",
+    "initialValues": [
+      "Bursting\nWith"
+    ]
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "natural-flavour",
+    "field": "heading",
+    "locale": "fa-AF",
+    "value": "سرشار از",
+    "source": "company-pdf",
+    "reviewStatus": "company-provided",
+    "sourceReference": "Company PDF p.2 / Paragraph-3HYALjL8gz",
+    "initialValues": [],
+    "originalValue": "سرشار از ذایقه طبيعى\n\nهر قطی سرشار از ذایقه میوه های تازه است كه نشاط و تازه‌گی میبخشند.\n"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "natural-flavour",
+    "field": "heading",
+    "locale": "ps-AF",
+    "value": "ډک له",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.2 / Paragraph-DipbqDlHWz",
+    "initialValues": [],
+    "originalValue": " له طبیعي خوندونو ډکه\nهره قطی د خوږو مېوو له خوندونو نه ډکه له یوه ریښتنې تازه والې سره."
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "natural-flavour",
+    "field": "subtitle",
+    "locale": "en",
+    "value": "Fruity Flavour",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Natural Flavour"
+    ],
+    "originalValue": "Natural Flavour"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "natural-flavour",
+    "field": "body",
+    "locale": "en",
+    "value": "Every carton is filled with vibrant fruit\nflavours that taste fresh and satisfying.",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.2 English column",
+    "initialValues": [
+      "Every carton is filled with vibrant fruit\nflavours that taste fresh and satisfying."
+    ]
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "natural-flavour",
+    "field": "body",
+    "locale": "fa-AF",
+    "value": "هر بسته سرشار از طعم میوه‌ای دلپذیر است که حس تازگی می‌بخشد.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.2 / Paragraph-3HYALjL8gz",
+    "initialValues": [],
+    "originalValue": "سرشار از ذایقه طبيعى\n\nهر قطی سرشار از ذایقه میوه های تازه است كه نشاط و تازه‌گی میبخشند.\n"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "natural-flavour",
+    "field": "body",
+    "locale": "ps-AF",
+    "value": "هره بسته له خوندور مېوه‌ییز خوند څخه ډکه ده چې تازه احساس درکوي.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.2 / Paragraph-DipbqDlHWz",
+    "initialValues": [],
+    "originalValue": " له طبیعي خوندونو ډکه\nهره قطی د خوږو مېوو له خوندونو نه ډکه له یوه ریښتنې تازه والې سره."
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "every-moment",
+    "field": "heading",
+    "locale": "en",
+    "value": "Made\nFor",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.2 English column",
+    "initialValues": [
+      "Made\nFor"
+    ]
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "every-moment",
+    "field": "heading",
+    "locale": "fa-AF",
+    "value": "مناسب برای",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.2 / Paragraph-uV1CiI_-MQ",
+    "initialValues": [],
+    "originalValue": "مناسب \nبراى هر زمان\n\nچه در خانه باشيد وچه در بیرون، Sippy انتخابى عالی برای طراوت شماست.\n"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "every-moment",
+    "field": "heading",
+    "locale": "ps-AF",
+    "value": "مناسب د",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.2 / Paragraph-cp2iMjtCbg",
+    "initialValues": [],
+    "originalValue": " هر مهال \nمناسب\n\nکه په کور کې یاست او که د کور نه بهر، Sippy ستاسو لپاره د تازه‌ والي غوره انتخاب دی.\n"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "every-moment",
+    "field": "subtitle",
+    "locale": "en",
+    "value": "Every Moment",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.2 English column",
+    "initialValues": [
+      "Every Moment"
+    ]
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "every-moment",
+    "field": "subtitle",
+    "locale": "fa-AF",
+    "value": "هر لحظه",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.2 / Paragraph-uV1CiI_-MQ",
+    "initialValues": [],
+    "originalValue": "مناسب \nبراى هر زمان\n\nچه در خانه باشيد وچه در بیرون، Sippy انتخابى عالی برای طراوت شماست.\n"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "every-moment",
+    "field": "subtitle",
+    "locale": "ps-AF",
+    "value": "هرې شېبې لپاره",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.2 / Paragraph-cp2iMjtCbg",
+    "initialValues": [],
+    "originalValue": " هر مهال \nمناسب\n\nکه په کور کې یاست او که د کور نه بهر، Sippy ستاسو لپاره د تازه‌ والي غوره انتخاب دی.\n"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "every-moment",
+    "field": "body",
+    "locale": "en",
+    "value": "Whether you're at home or on the move,\nSippy is your perfect refreshment.",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.2 English column",
+    "initialValues": [
+      "Whether you're at home or on the move,\nSippy is your perfect refreshment."
+    ]
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "every-moment",
+    "field": "body",
+    "locale": "fa-AF",
+    "value": "چه در خانه باشید و چه بیرون، Sippy انتخابی دلپذیر برای لحظه‌های شماست.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.2 / Paragraph-uV1CiI_-MQ",
+    "initialValues": [],
+    "originalValue": "مناسب \nبراى هر زمان\n\nچه در خانه باشيد وچه در بیرون، Sippy انتخابى عالی برای طراوت شماست.\n"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "every-moment",
+    "field": "body",
+    "locale": "ps-AF",
+    "value": "که په کور کې یاست او که له کوره بهر، Sippy ستاسې د شېبو خوندور ملګری دی.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.2 / Paragraph-cp2iMjtCbg",
+    "initialValues": [],
+    "originalValue": " هر مهال \nمناسب\n\nکه په کور کې یاست او که د کور نه بهر، Sippy ستاسو لپاره د تازه‌ والي غوره انتخاب دی.\n"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "hero",
+    "field": "eyebrow",
+    "locale": "en",
+    "value": "OWN THE",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.9 English column",
+    "initialValues": [
+      "OWN THE"
+    ]
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "hero",
+    "field": "eyebrow",
+    "locale": "fa-AF",
+    "value": "از آن خود کن",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.9 / Paragraph-E9iZR85Adn",
+    "initialValues": [],
+    "originalValue": "انرژی را از آن خود نماید"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "hero",
+    "field": "eyebrow",
+    "locale": "ps-AF",
+    "value": "خپله یې کړه",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.9 / Paragraph-UNcNXvH95T",
+    "initialValues": [],
+    "originalValue": "انرژی خپله کړۍ"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "hero",
+    "field": "subtitle",
+    "locale": "en",
+    "value": "POWER THROUGH EVERY MOMENT.",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.9 English column",
+    "initialValues": [
+      "POWER THROUGH EVERY MOMENT."
+    ]
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "hero",
+    "field": "subtitle",
+    "locale": "fa-AF",
+    "value": "هر لحظه را با شور زندگی کن.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.9 / Paragraph-y66QihBEa-",
+    "initialValues": [],
+    "originalValue": "هر لحظه قدرت"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "hero",
+    "field": "subtitle",
+    "locale": "ps-AF",
+    "value": "هره شېبه په ولولو تېره کړه.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.9 / Paragraph--aHW1Fttiq",
+    "initialValues": [],
+    "originalValue": "هر مهال ځواک"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "hero",
+    "field": "body",
+    "locale": "en",
+    "value": "Bold character. Your own rhythm. Milano for the moments you make your own.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Milano Energy Drink is crafted to fuel your mind and body with the perfect boost of caffeine, taurine and B-vitamins."
+    ],
+    "originalValue": "Milano Energy Drink is crafted to fuel your mind and body with the perfect boost of caffeine, taurine and B-vitamins."
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "hero",
+    "field": "benefit1",
+    "locale": "en",
+    "value": "YOUR OWN PACE",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "INSTANT ENERGY"
+    ],
+    "originalValue": "INSTANT ENERGY"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "hero",
+    "field": "benefit2",
+    "locale": "en",
+    "value": "YOUR NEXT MOMENT",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "ENHANCED FOCUS"
+    ],
+    "originalValue": "ENHANCED FOCUS"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "hero",
+    "field": "benefit3",
+    "locale": "en",
+    "value": "KEEP MOVING",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "BOOSTS PERFORMANCE"
+    ],
+    "originalValue": "BOOSTS PERFORMANCE"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "hero",
+    "field": "benefit4",
+    "locale": "en",
+    "value": "DISTINCTIVE STYLE",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "PREMIUM QUALITY"
+    ],
+    "originalValue": "PREMIUM QUALITY"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "classic",
+    "field": "heading",
+    "locale": "en",
+    "value": "CLASSIC ENERGY",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.10 English column",
+    "initialValues": [
+      "CLASSIC ENERGY"
+    ]
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "classic",
+    "field": "heading",
+    "locale": "fa-AF",
+    "value": "انرژی کلاسیک",
+    "source": "company-pdf",
+    "reviewStatus": "company-provided",
+    "sourceReference": "Company PDF p.10 / Paragraph-xNqTSk3Xwj",
+    "initialValues": [],
+    "originalValue": "انرژی کلاسیک"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "classic",
+    "field": "heading",
+    "locale": "ps-AF",
+    "value": "کلاسیک انرژي",
+    "source": "company-pdf",
+    "reviewStatus": "company-provided",
+    "sourceReference": "Company PDF p.10 / Paragraph-Fk5n0lFdFS",
+    "initialValues": [],
+    "originalValue": "کلاسیک انرژي"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "classic",
+    "field": "body",
+    "locale": "en",
+    "value": "A bold companion for your own kind of moment.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "A bold blend that delivers powerful energy, sharpens focus and keeps you unstoppable."
+    ],
+    "originalValue": "A bold blend that delivers powerful energy, sharpens focus and keeps you unstoppable."
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "classic",
+    "field": "benefit1",
+    "locale": "en",
+    "value": "CHARACTER",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "CAFFEINE"
+    ],
+    "originalValue": "CAFFEINE"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "classic",
+    "field": "benefit2",
+    "locale": "en",
+    "value": "MOMENTS",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "TAURINE"
+    ],
+    "originalValue": "TAURINE"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "classic",
+    "field": "benefit3",
+    "locale": "en",
+    "value": "STYLE",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "B-VITAMINS"
+    ],
+    "originalValue": "B-VITAMINS"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "classic",
+    "field": "benefit1Body",
+    "locale": "en",
+    "value": "Bold by design",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "For instant boost"
+    ],
+    "originalValue": "For instant boost"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "classic",
+    "field": "benefit2Body",
+    "locale": "en",
+    "value": "For your kind of day",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "For endurance"
+    ],
+    "originalValue": "For endurance"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "classic",
+    "field": "benefit3Body",
+    "locale": "en",
+    "value": "Make it yours",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "For daily energy"
+    ],
+    "originalValue": "For daily energy"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "two-sides",
+    "field": "eyebrow",
+    "locale": "en",
+    "value": "TWO SIDES",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.11 English column",
+    "initialValues": [
+      "TWO SIDES"
+    ]
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "two-sides",
+    "field": "eyebrow",
+    "locale": "fa-AF",
+    "value": "دو روی",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.11 / Paragraph-xRTk9vyLID",
+    "initialValues": [],
+    "originalValue": "دو پهلویی انرژى"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "two-sides",
+    "field": "eyebrow",
+    "locale": "ps-AF",
+    "value": "دوه اړخونه د",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.11 / Paragraph-FnJadZ4QbE",
+    "initialValues": [],
+    "originalValue": "د انرژی دواړه خواوي"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "two-sides",
+    "field": "heading",
+    "locale": "en",
+    "value": "OF ENERGY",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.11 English column",
+    "initialValues": [
+      "OF ENERGY"
+    ]
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "two-sides",
+    "field": "heading",
+    "locale": "fa-AF",
+    "value": "انرژی",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.11 / Paragraph-xRTk9vyLID",
+    "initialValues": [],
+    "originalValue": "دو پهلویی انرژى"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "two-sides",
+    "field": "heading",
+    "locale": "ps-AF",
+    "value": "انرژۍ",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.11 / Paragraph-FnJadZ4QbE",
+    "initialValues": [],
+    "originalValue": "د انرژی دواړه خواوي"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "two-sides",
+    "field": "body",
+    "locale": "en",
+    "value": "Choose your power.\nSame Milano. Different drive.",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.11 English column",
+    "initialValues": [
+      "Choose your power.\nSame Milano. Different drive."
+    ]
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "two-sides",
+    "field": "body",
+    "locale": "fa-AF",
+    "value": "قدرت خود را انتخاب کنید.\nهمان Milano، با حال و هوایی متفاوت.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.11 / Paragraph-u_7tGGgXfJ",
+    "initialValues": [],
+    "originalValue": "قدرت خود را انتخاب كنيد.همان میلانو؛ انواع متفاوت."
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "two-sides",
+    "field": "body",
+    "locale": "ps-AF",
+    "value": "خپل ځواک وټاکئ.\nهماغه Milano، په بېل انداز.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.11 / Paragraph-nXykgwl23L",
+    "initialValues": [],
+    "originalValue": "خپل ځواک وټاکئ ،هماغه میلانو خو یوه جلا بیلګه"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "two-sides",
+    "field": "classicBody",
+    "locale": "en",
+    "value": "Bold. Strong.\nUnstoppable.",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.11 English column",
+    "initialValues": [
+      "Bold. Strong.\nUnstoppable."
+    ]
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "two-sides",
+    "field": "classicBody",
+    "locale": "fa-AF",
+    "value": "برجسته. پرشور.\nهمواره در حرکت.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.11 / Paragraph-Kloe2fYe9D",
+    "initialValues": [],
+    "originalValue": "كلاسيك بارز. قدرتمند. توقف ناپذير."
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "two-sides",
+    "field": "classicBody",
+    "locale": "ps-AF",
+    "value": "ځانګړی. پیاوړی.\nتل په خوځښت کې.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.11 / Paragraph-gW9_4Ks7Ie",
+    "initialValues": [],
+    "originalValue": "کلاسیک زړور. پیاوړی. نه درېدونکی"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "two-sides",
+    "field": "greenBody",
+    "locale": "en",
+    "value": "Clean lines.\nBold character.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Clean. Strong.\nNaturally energizing."
+    ],
+    "originalValue": "Clean. Strong.\nNaturally energizing."
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "two-sides",
+    "field": "button",
+    "locale": "en",
+    "value": "GET IN TOUCH",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.11 English column",
+    "initialValues": [
+      "GET IN TOUCH"
+    ]
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "two-sides",
+    "field": "button",
+    "locale": "fa-AF",
+    "value": "تماس با ما",
+    "source": "company-pdf",
+    "reviewStatus": "company-provided",
+    "sourceReference": "Company PDF p.11 / Paragraph-rsgnT8YwGa",
+    "initialValues": [],
+    "originalValue": "تماس با ما"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "two-sides",
+    "field": "button",
+    "locale": "ps-AF",
+    "value": "له موږ سره اړیکه",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.11 / Paragraph-JjhzvHc4UE",
+    "initialValues": [],
+    "originalValue": "زمونږ سره اړیکه"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "motion",
+    "field": "heading",
+    "locale": "en",
+    "value": "IN MOTION",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.10 English column",
+    "initialValues": [
+      "IN MOTION"
+    ]
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "motion",
+    "field": "heading",
+    "locale": "fa-AF",
+    "value": "در حرکت",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.10 / Paragraph-VkFymqRkg8",
+    "initialValues": [],
+    "originalValue": "ويتامين هاى گروه B\nبراى تأمين انرژى روزمره\n"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "motion",
+    "field": "heading",
+    "locale": "ps-AF",
+    "value": "په خوځښت کې",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.10 / Paragraph-OjHLWDxdim",
+    "initialValues": [],
+    "originalValue": "ویټامین B د هرې ورځې د انرژی لپاره"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "motion",
+    "field": "body",
+    "locale": "en",
+    "value": "For those who never slow down.\nKeep moving. Keep winning.",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.10 English column",
+    "initialValues": [
+      "For those who never slow down.\nKeep moving. Keep winning."
+    ]
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "motion",
+    "field": "body",
+    "locale": "fa-AF",
+    "value": "برای آنان که همواره پیش می‌روند.\nدر حرکت باش. به پیش برو.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.10 / Paragraph-w1WlnINLph",
+    "initialValues": [],
+    "originalValue": "انرژی  متحرک"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "motion",
+    "field": "body",
+    "locale": "ps-AF",
+    "value": "د هغو کسانو لپاره چې تل مخکې ځي.\nپه خوځښت کې اوسه. مخ ته ځه.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.10 / Paragraph-bMCzqVYN5K",
+    "initialValues": [],
+    "originalValue": "خوځنده انرژي "
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "hero",
+    "field": "eyebrow",
+    "locale": "en",
+    "value": "LIVE",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 English column",
+    "initialValues": [
+      "LIVE"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "hero",
+    "field": "eyebrow",
+    "locale": "fa-AF",
+    "value": "زندگی کن",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-NSLCmXXRAV",
+    "initialValues": [],
+    "originalValue": "زندگى كن\nخوش باش\nپرشور زندگي كن\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "hero",
+    "field": "eyebrow",
+    "locale": "ps-AF",
+    "value": "ژوند وکړه",
+    "source": "company-pdf",
+    "reviewStatus": "company-provided",
+    "sourceReference": "Company PDF p.5 / Paragraph-xwNHW9q3gR",
+    "initialValues": [],
+    "originalValue": "ژوند وکړه \nخوشحاله اوسه\nپه میرانه ژوند وکړه\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "hero",
+    "field": "heading",
+    "locale": "en",
+    "value": "CHILL",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 English column",
+    "initialValues": [
+      "CHILL"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "hero",
+    "field": "heading",
+    "locale": "fa-AF",
+    "value": "خوش باش",
+    "source": "company-pdf",
+    "reviewStatus": "company-provided",
+    "sourceReference": "Company PDF p.5 / Paragraph-NSLCmXXRAV",
+    "initialValues": [],
+    "originalValue": "زندگى كن\nخوش باش\nپرشور زندگي كن\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "hero",
+    "field": "heading",
+    "locale": "ps-AF",
+    "value": "ارام اوسه",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-xwNHW9q3gR",
+    "initialValues": [],
+    "originalValue": "ژوند وکړه \nخوشحاله اوسه\nپه میرانه ژوند وکړه\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "hero",
+    "field": "subtitle",
+    "locale": "en",
+    "value": "LIVE LOUD",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 English column",
+    "initialValues": [
+      "LIVE LOUD"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "hero",
+    "field": "subtitle",
+    "locale": "fa-AF",
+    "value": "پرشور زندگی کن",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-NSLCmXXRAV",
+    "initialValues": [],
+    "originalValue": "زندگى كن\nخوش باش\nپرشور زندگي كن\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "hero",
+    "field": "subtitle",
+    "locale": "ps-AF",
+    "value": "په ولولو ژوند وکړه",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-xwNHW9q3gR",
+    "initialValues": [],
+    "originalValue": "ژوند وکړه \nخوشحاله اوسه\nپه میرانه ژوند وکړه\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "hero",
+    "field": "body",
+    "locale": "en",
+    "value": "Carbonated refreshment\nwith bold lemon lime flavour.",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 English column",
+    "initialValues": [
+      "Carbonated refreshment\nwith bold lemon lime flavour."
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "hero",
+    "field": "body",
+    "locale": "fa-AF",
+    "value": "نوشیدنی گازدار و طراوت‌بخش\nبا طعم دلپذیر لیمو.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-gaSmWc3CRy",
+    "initialValues": [],
+    "originalValue": "نوشيدنى گازدار و طراوت بخش با طعم درشت لیمو"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "hero",
+    "field": "body",
+    "locale": "ps-AF",
+    "value": "ګاز لرونکی، تازه کوونکی څښاک\nد لیمو له خوند سره.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-IWpss_vl90",
+    "initialValues": [],
+    "originalValue": "ګازلرونکی، تازه کوونکی د لیمو خوندورې ذایقې سره."
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "hero",
+    "field": "benefit1",
+    "locale": "en",
+    "value": "REFRESHING TASTE",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 English column",
+    "initialValues": [
+      "REFRESHING TASTE"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "hero",
+    "field": "benefit1",
+    "locale": "fa-AF",
+    "value": "طعم طراوت‌بخش",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-4216BSmbMS",
+    "initialValues": [],
+    "originalValue": "طعم طراوت بخش\nگازدار و انرژی زا\nساخته شده برای ارمش\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "hero",
+    "field": "benefit1",
+    "locale": "ps-AF",
+    "value": "تازه کوونکی خوند",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-ZljBqt-rno",
+    "initialValues": [],
+    "originalValue": "تازه خوند\nانرژي ورکوونکی ګاز \nد ارام لپاره جوړ شوی"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "hero",
+    "field": "benefit2",
+    "locale": "en",
+    "value": "ENERGIZING FIZZ",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 English column",
+    "initialValues": [
+      "ENERGIZING FIZZ"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "hero",
+    "field": "benefit2",
+    "locale": "fa-AF",
+    "value": "گاز دلپذیر",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-4216BSmbMS",
+    "initialValues": [],
+    "originalValue": "طعم طراوت بخش\nگازدار و انرژی زا\nساخته شده برای ارمش\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "hero",
+    "field": "benefit2",
+    "locale": "ps-AF",
+    "value": "خوندور ګاز",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-ZljBqt-rno",
+    "initialValues": [],
+    "originalValue": "تازه خوند\nانرژي ورکوونکی ګاز \nد ارام لپاره جوړ شوی"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "hero",
+    "field": "benefit3",
+    "locale": "en",
+    "value": "MADE TO CHILL",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 English column",
+    "initialValues": [
+      "MADE TO CHILL"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "hero",
+    "field": "benefit3",
+    "locale": "fa-AF",
+    "value": "برای آرامش شما",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-4216BSmbMS",
+    "initialValues": [],
+    "originalValue": "طعم طراوت بخش\nگازدار و انرژی زا\nساخته شده برای ارمش\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "hero",
+    "field": "benefit3",
+    "locale": "ps-AF",
+    "value": "د ارامو شېبو لپاره",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-ZljBqt-rno",
+    "initialValues": [],
+    "originalValue": "تازه خوند\nانرژي ورکوونکی ګاز \nد ارام لپاره جوړ شوی"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "eyebrow",
+    "locale": "en",
+    "value": "ONE FLAVOUR",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 English column",
+    "initialValues": [
+      "ONE FLAVOUR"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "eyebrow",
+    "locale": "fa-AF",
+    "value": "یک طعم",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-FI0jc2GyVZ",
+    "initialValues": [],
+    "originalValue": "یك طعم\nسردی خالص\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "eyebrow",
+    "locale": "ps-AF",
+    "value": "یو خوند",
+    "source": "company-pdf",
+    "reviewStatus": "company-provided",
+    "sourceReference": "Company PDF p.5 / Paragraph-1napcb3EPh",
+    "initialValues": [],
+    "originalValue": "یو خوند\nخالص ارمښت\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "heading",
+    "locale": "en",
+    "value": "PURE CHILL",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 English column",
+    "initialValues": [
+      "PURE CHILL"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "heading",
+    "locale": "fa-AF",
+    "value": "آرامش خالص",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-FI0jc2GyVZ",
+    "initialValues": [],
+    "originalValue": "یك طعم\nسردی خالص\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "heading",
+    "locale": "ps-AF",
+    "value": "سوچه ارامي",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-1napcb3EPh",
+    "initialValues": [],
+    "originalValue": "یو خوند\nخالص ارمښت\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "body",
+    "locale": "en",
+    "value": "Bold lemon lime. Perfectly carbonated. Made to keep you cool, wherever you go.",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 English column",
+    "initialValues": [
+      "Bold lemon lime. Perfectly carbonated. Made to keep you cool, wherever you go."
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "body",
+    "locale": "fa-AF",
+    "value": "طعم دلپذیر لیمو با گاز مناسب. همراه لحظه‌های آرام شما، هر جا که باشید.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-QYvT7qkn56",
+    "initialValues": [],
+    "originalValue": "طعم درشت لیمو \nدارای گاز مناسب\nساخته شده براى آرامش شما در هر مکان.\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "body",
+    "locale": "ps-AF",
+    "value": "د لیمو خوند له مناسب ګاز سره. هر چېرته چې یاست، ستاسې د ارامو شېبو ملګری.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-A5q9NPYHod",
+    "initialValues": [],
+    "originalValue": "غښتلی لمیو (لمین لیم) \nپه کره \nتوګه ګازداره شوی ترڅو په هرځاې کې ستاسې آرمښت  وساستی "
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "benefit1",
+    "locale": "en",
+    "value": "PERFECTLY CARBONATED",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 English column",
+    "initialValues": [
+      "PERFECTLY CARBONATED"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "benefit1",
+    "locale": "fa-AF",
+    "value": "گاز دلپذیر",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-PCqyK5YCyN",
+    "initialValues": [],
+    "originalValue": "دارای گاز مناسب\nطعم درشت لیمو \nسرد بنوشید\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "benefit1",
+    "locale": "ps-AF",
+    "value": "خوندور ګاز",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-KVdQOMMgQf",
+    "initialValues": [],
+    "originalValue": "په سمه توګه ګارداره شوی\nد لیمو کره خوند\nد یخ سره یی وکاروي"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "benefit2",
+    "locale": "en",
+    "value": "BOLD LEMON LIME",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 English column",
+    "initialValues": [
+      "BOLD LEMON LIME"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "benefit2",
+    "locale": "fa-AF",
+    "value": "طعم برجستهٔ لیمو",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-PCqyK5YCyN",
+    "initialValues": [],
+    "originalValue": "دارای گاز مناسب\nطعم درشت لیمو \nسرد بنوشید\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "benefit2",
+    "locale": "ps-AF",
+    "value": "د لیمو ځانګړی خوند",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-KVdQOMMgQf",
+    "initialValues": [],
+    "originalValue": "په سمه توګه ګارداره شوی\nد لیمو کره خوند\nد یخ سره یی وکاروي"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "benefit3",
+    "locale": "en",
+    "value": "SERVE ICE COLD",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 English column",
+    "initialValues": [
+      "SERVE ICE COLD"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "benefit3",
+    "locale": "fa-AF",
+    "value": "سرد بنوشید",
+    "source": "company-pdf",
+    "reviewStatus": "company-provided",
+    "sourceReference": "Company PDF p.5 / Paragraph-PCqyK5YCyN",
+    "initialValues": [],
+    "originalValue": "دارای گاز مناسب\nطعم درشت لیمو \nسرد بنوشید\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "benefit3",
+    "locale": "ps-AF",
+    "value": "یخ یې وڅښئ",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-KVdQOMMgQf",
+    "initialValues": [],
+    "originalValue": "په سمه توګه ګارداره شوی\nد لیمو کره خوند\nد یخ سره یی وکاروي"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "side1Title",
+    "locale": "en",
+    "value": "REFRESHING TASTE",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 English column",
+    "initialValues": [
+      "REFRESHING TASTE"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "side1Title",
+    "locale": "fa-AF",
+    "value": "طعم طراوت‌بخش",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-4216BSmbMS",
+    "initialValues": [],
+    "originalValue": "طعم طراوت بخش\nگازدار و انرژی زا\nساخته شده برای ارمش\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "side1Title",
+    "locale": "ps-AF",
+    "value": "تازه کوونکی خوند",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-ZljBqt-rno",
+    "initialValues": [],
+    "originalValue": "تازه خوند\nانرژي ورکوونکی ګاز \nد ارام لپاره جوړ شوی"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "side1Body",
+    "locale": "en",
+    "value": "Sharp lemon lime\nwith a crisp finish.",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.6 English column",
+    "initialValues": [
+      "Sharp lemon lime\nwith a crisp finish."
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "side1Body",
+    "locale": "fa-AF",
+    "value": "طعم دلپذیر لیمو\nبا پایانی تازه.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.6 / Paragraph-vavUBsnLb1",
+    "initialValues": [],
+    "originalValue": "ذایقه طراوت بخش\nطعم قوی لیمو و آسان با یک اختتام مانگار \n\nگاز انرژى‌بخش\nحباب هايي كه به هر لحظه شما\nانرژى مى بخشند.\n\nساخته شده براى آرامی\nچه در مهمانى باشيد و چه دريك\nخانه، چیلاپ همراه\nشماست.\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "side1Body",
+    "locale": "ps-AF",
+    "value": "د لیمو خوند\nله تازه پای سره.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.6 / Paragraph-c-YWUBzPzA",
+    "initialValues": [],
+    "originalValue": "\nتازه کوونکی خوند\nتیز لیمويي خوند د تازه او او خوندور پای سره\n\nانرژي داره ګاز\nحبابونه چې ستاسې هرې شېبې ته انرژی وربخښي \n\nد یخوالي لپاره جوړ شوی\nکه په میلمستیا کې او یا هم کوم بل ځای \n چیل اپ له تاسو سره دی.\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "side2Title",
+    "locale": "en",
+    "value": "ENERGIZING FIZZ",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 English column",
+    "initialValues": [
+      "ENERGIZING FIZZ"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "side2Title",
+    "locale": "fa-AF",
+    "value": "گاز دلپذیر",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-4216BSmbMS",
+    "initialValues": [],
+    "originalValue": "طعم طراوت بخش\nگازدار و انرژی زا\nساخته شده برای ارمش\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "side2Title",
+    "locale": "ps-AF",
+    "value": "خوندور ګاز",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-ZljBqt-rno",
+    "initialValues": [],
+    "originalValue": "تازه خوند\nانرژي ورکوونکی ګاز \nد ارام لپاره جوړ شوی"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "side2Body",
+    "locale": "en",
+    "value": "Bubbles that energize\nyour every moment.",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.6 English column",
+    "initialValues": [
+      "Bubbles that energize\nyour every moment."
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "side2Body",
+    "locale": "fa-AF",
+    "value": "حباب‌های دلپذیر\nهمراه هر لحظهٔ شما.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.6 / Paragraph-vavUBsnLb1",
+    "initialValues": [],
+    "originalValue": "ذایقه طراوت بخش\nطعم قوی لیمو و آسان با یک اختتام مانگار \n\nگاز انرژى‌بخش\nحباب هايي كه به هر لحظه شما\nانرژى مى بخشند.\n\nساخته شده براى آرامی\nچه در مهمانى باشيد و چه دريك\nخانه، چیلاپ همراه\nشماست.\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "side2Body",
+    "locale": "ps-AF",
+    "value": "خوندور حبابونه\nستاسې د هرې شېبې ملګري.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.6 / Paragraph-c-YWUBzPzA",
+    "initialValues": [],
+    "originalValue": "\nتازه کوونکی خوند\nتیز لیمويي خوند د تازه او او خوندور پای سره\n\nانرژي داره ګاز\nحبابونه چې ستاسې هرې شېبې ته انرژی وربخښي \n\nد یخوالي لپاره جوړ شوی\nکه په میلمستیا کې او یا هم کوم بل ځای \n چیل اپ له تاسو سره دی.\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "side3Title",
+    "locale": "en",
+    "value": "MADE TO CHILL",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 English column",
+    "initialValues": [
+      "MADE TO CHILL"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "side3Title",
+    "locale": "fa-AF",
+    "value": "برای آرامش شما",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-4216BSmbMS",
+    "initialValues": [],
+    "originalValue": "طعم طراوت بخش\nگازدار و انرژی زا\nساخته شده برای ارمش\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "side3Title",
+    "locale": "ps-AF",
+    "value": "د ارامو شېبو لپاره",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-ZljBqt-rno",
+    "initialValues": [],
+    "originalValue": "تازه خوند\nانرژي ورکوونکی ګاز \nد ارام لپاره جوړ شوی"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "side3Body",
+    "locale": "en",
+    "value": "Whether it’s a party or\na break, Chillup fits in.",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.6 English column",
+    "initialValues": [
+      "Whether it’s a party or\na break, Chillup fits in."
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "side3Body",
+    "locale": "fa-AF",
+    "value": "چه در مهمانی و چه هنگام استراحت،\nChillup همراه شماست.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.6 / Paragraph-vavUBsnLb1",
+    "initialValues": [],
+    "originalValue": "ذایقه طراوت بخش\nطعم قوی لیمو و آسان با یک اختتام مانگار \n\nگاز انرژى‌بخش\nحباب هايي كه به هر لحظه شما\nانرژى مى بخشند.\n\nساخته شده براى آرامی\nچه در مهمانى باشيد و چه دريك\nخانه، چیلاپ همراه\nشماست.\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "pure",
+    "field": "side3Body",
+    "locale": "ps-AF",
+    "value": "که په مېلمستیا کې یاست او که د دمې پر مهال،\nChillup درسره دی.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.6 / Paragraph-c-YWUBzPzA",
+    "initialValues": [],
+    "originalValue": "\nتازه کوونکی خوند\nتیز لیمويي خوند د تازه او او خوندور پای سره\n\nانرژي داره ګاز\nحبابونه چې ستاسې هرې شېبې ته انرژی وربخښي \n\nد یخوالي لپاره جوړ شوی\nکه په میلمستیا کې او یا هم کوم بل ځای \n چیل اپ له تاسو سره دی.\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "heading",
+    "locale": "en",
+    "value": "THE CHILL UP MOMENT",
+    "source": "company-powerpoint",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 2 embedded English campaign artwork",
+    "initialValues": [
+      "THE CHILL UP MOMENT"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "heading",
+    "locale": "ps-AF",
+    "value": "د Chillup شېبې",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 3 / TextBox 5",
+    "initialValues": [],
+    "originalValue": "د چل اپ شېبې\n  چل آپ ستاسو ته ، ستاسې  کورنۍ او ستاسې د میلمنو لپاره جوړ شوی."
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "body",
+    "locale": "en",
+    "value": "Made for your family. Made for your guests. Made for you.",
+    "source": "company-powerpoint",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 2 embedded English campaign artwork",
+    "initialValues": [
+      "Made for your family. Made for your guests. Made for you."
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "body",
+    "locale": "ps-AF",
+    "value": "ستاسې، ستاسې د کورنۍ او ستاسې د مېلمنو لپاره.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 3 / TextBox 5",
+    "initialValues": [],
+    "originalValue": "د چل اپ شېبې\n  چل آپ ستاسو ته ، ستاسې  کورنۍ او ستاسې د میلمنو لپاره جوړ شوی."
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "gatheringTitle",
+    "locale": "en",
+    "value": "FOR EVERY GATHERING",
+    "source": "company-powerpoint",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 2 embedded English campaign artwork",
+    "initialValues": [
+      "FOR EVERY GATHERING"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "gatheringTitle",
+    "locale": "fa-AF",
+    "value": "برای هر گردهمایی",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 4 / TextBox 3",
+    "initialValues": [],
+    "originalValue": "برای هر همنیشینی/ گردهمایی\nدر عیدها، محافل عروسی، ویا با فامیل در یک شام ساده چل آپ زینت دسترخوان شما."
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "gatheringTitle",
+    "locale": "ps-AF",
+    "value": "د هرې راټولېدنې لپاره",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 3 / TextBox 6",
+    "initialValues": [],
+    "originalValue": "هر وخت او هرځل راغونډیدو پر مهال\nپه اخترونو، ودونو، او یا په کورنو کې د یوه ساده ماښامنۍ پر مهال چل آپ ستاسی د دسترخوان ښکلا ."
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "gatheringBody",
+    "locale": "en",
+    "value": "Eid, a wedding, or a simple evening at home. Chill Up belongs on every table.",
+    "source": "company-powerpoint",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 2 embedded English campaign artwork",
+    "initialValues": [
+      "Eid, a wedding, or a simple evening at home. Chill Up belongs on every table."
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "gatheringBody",
+    "locale": "fa-AF",
+    "value": "در عیدها، محافل عروسی یا یک شام ساده با خانواده، Chillup زینت دسترخوان شماست.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 4 / TextBox 3",
+    "initialValues": [],
+    "originalValue": "برای هر همنیشینی/ گردهمایی\nدر عیدها، محافل عروسی، ویا با فامیل در یک شام ساده چل آپ زینت دسترخوان شما."
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "gatheringBody",
+    "locale": "ps-AF",
+    "value": "په اخترونو، ودونو یا په کور کې د ماښام ډوډۍ پر مهال، Chillup ستاسې د دسترخوان ښکلا ده.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 3 / TextBox 6",
+    "initialValues": [],
+    "originalValue": "هر وخت او هرځل راغونډیدو پر مهال\nپه اخترونو، ودونو، او یا په کورنو کې د یوه ساده ماښامنۍ پر مهال چل آپ ستاسی د دسترخوان ښکلا ."
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "freshTitle",
+    "locale": "en",
+    "value": "FRESH TO THE LAST SIP",
+    "source": "company-powerpoint",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 2 embedded English campaign artwork",
+    "initialValues": [
+      "FRESH TO THE LAST SIP"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "freshTitle",
+    "locale": "fa-AF",
+    "value": "تازگی تا آخرین جرعه",
+    "source": "company-powerpoint",
+    "reviewStatus": "company-provided",
+    "sourceReference": "Company PowerPoint slide 4 / TextBox 5",
+    "initialValues": [],
+    "originalValue": "تازگی تا آخرین جرعه\nبا طعم لیمویی طراوت و تازگی را از اولین تا آخرین جرعه احساس کنید."
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "freshTitle",
+    "locale": "ps-AF",
+    "value": "تر وروستي څاڅکي تازه‌والی",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 3 / TextBox 9",
+    "initialValues": [],
+    "originalValue": "تر اخري څاڅکي  تازه والی\nد لیمویې خوند له لومړي ګوټ نه تر اخري څاڅکي پورې د تازه والی احسا س درکوي"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "freshBody",
+    "locale": "en",
+    "value": "Crisp lemon-lime taste that stays fresh from the first sip to the last drop.",
+    "source": "company-powerpoint",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 2 embedded English campaign artwork",
+    "initialValues": [
+      "Crisp lemon-lime taste that stays fresh from the first sip to the last drop."
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "freshBody",
+    "locale": "fa-AF",
+    "value": "با طعم لیمویی، طراوت و تازگی را از اولین تا آخرین جرعه احساس کنید.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 4 / TextBox 5",
+    "initialValues": [],
+    "originalValue": "تازگی تا آخرین جرعه\nبا طعم لیمویی طراوت و تازگی را از اولین تا آخرین جرعه احساس کنید."
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "freshBody",
+    "locale": "ps-AF",
+    "value": "د لیمو خوند له لومړي ګوټ څخه تر وروستي څاڅکي د تازه‌والي احساس درکوي.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 3 / TextBox 9",
+    "initialValues": [],
+    "originalValue": "تر اخري څاڅکي  تازه والی\nد لیمویې خوند له لومړي ګوټ نه تر اخري څاڅکي پورې د تازه والی احسا س درکوي"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "coolTitle",
+    "locale": "en",
+    "value": "COOL IN THE HEAT",
+    "source": "company-powerpoint",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 2 embedded English campaign artwork",
+    "initialValues": [
+      "COOL IN THE HEAT"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "coolTitle",
+    "locale": "fa-AF",
+    "value": "سردی زمستان در گرما",
+    "source": "company-powerpoint",
+    "reviewStatus": "company-provided",
+    "sourceReference": "Company PowerPoint slide 4 / TextBox 7",
+    "initialValues": [],
+    "originalValue": "سردی زمستان در گرما\nپس از یک روز طولانی و گرم،  هیچ چیزی همانند چل آپ برای شما سردی\nنمیبخشد."
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "coolTitle",
+    "locale": "ps-AF",
+    "value": "په ګرمۍ کې یخوالی",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 3 / TextBox 11",
+    "initialValues": [],
+    "originalValue": "په تودوخه کې د ژمې سرښت\nد اوږدې او ګرمې ورځې وروسته،  تاسې ته بل هیڅ شی د چل اپ په څېر یخوالې نه درکوي."
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "coolBody",
+    "locale": "en",
+    "value": "After a long, hot day, nothing cools you down like an ice-cold Chill Up.",
+    "source": "company-powerpoint",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 2 embedded English campaign artwork",
+    "initialValues": [
+      "After a long, hot day, nothing cools you down like an ice-cold Chill Up."
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "coolBody",
+    "locale": "fa-AF",
+    "value": "پس از یک روز طولانی و گرم، با یک Chillup سرد لحظه‌ای آرام بگیرید.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 4 / TextBox 7",
+    "initialValues": [],
+    "originalValue": "سردی زمستان در گرما\nپس از یک روز طولانی و گرم،  هیچ چیزی همانند چل آپ برای شما سردی\nنمیبخشد."
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "coolBody",
+    "locale": "ps-AF",
+    "value": "له یوې اوږدې او ګرمې ورځې وروسته، له یخ Chillup سره یوه دمه واخلئ.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 3 / TextBox 11",
+    "initialValues": [],
+    "originalValue": "په تودوخه کې د ژمې سرښت\nد اوږدې او ګرمې ورځې وروسته،  تاسې ته بل هیڅ شی د چل اپ په څېر یخوالې نه درکوي."
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "togetherTitle",
+    "locale": "en",
+    "value": "BETTER TOGETHER",
+    "source": "company-powerpoint",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 2 embedded English campaign artwork",
+    "initialValues": [
+      "BETTER TOGETHER"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "togetherTitle",
+    "locale": "fa-AF",
+    "value": "بهتر با همدیگر",
+    "source": "company-powerpoint",
+    "reviewStatus": "company-provided",
+    "sourceReference": "Company PowerPoint slide 4 / TextBox 9",
+    "initialValues": [],
+    "originalValue": " بهتر با همدیگر\nچل آپ لحظات شما را با خانواده، دوستان و مهمانان عزیز تان ماندگار میسازد."
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "togetherTitle",
+    "locale": "ps-AF",
+    "value": "یو ځای لا ښه یو",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 3 / TextBox 8",
+    "initialValues": [],
+    "originalValue": " یو ځای سره ښه یو\nد را بلل شویو میلمنو ، ملګرو او د کورنۍ له غړو سره د چل آپ په څښلو خپلې شېبې تلپاتې کړئ.  "
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "togetherBody",
+    "locale": "en",
+    "value": "Family, friends and honored guests. Share a Chill Up and make the moment one to remember.",
+    "source": "company-powerpoint",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 2 embedded English campaign artwork",
+    "initialValues": [
+      "Family, friends and honored guests. Share a Chill Up and make the moment one to remember."
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "togetherBody",
+    "locale": "fa-AF",
+    "value": "با خانواده، دوستان و مهمانان عزیز، Chillup بنوشید و لحظه‌های به‌یادماندنی بسازید.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 4 / TextBox 9",
+    "initialValues": [],
+    "originalValue": " بهتر با همدیگر\nچل آپ لحظات شما را با خانواده، دوستان و مهمانان عزیز تان ماندگار میسازد."
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "togetherBody",
+    "locale": "ps-AF",
+    "value": "له کورنۍ، ملګرو او قدرمنو مېلمنو سره Chillup وڅښئ او شېبې مو د یاد وړ کړئ.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 3 / TextBox 8",
+    "initialValues": [],
+    "originalValue": " یو ځای سره ښه یو\nد را بلل شویو میلمنو ، ملګرو او د کورنۍ له غړو سره د چل آپ په څښلو خپلې شېبې تلپاتې کړئ.  "
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "subtitle",
+    "locale": "en",
+    "value": "LIVE EVERY MOMENT. CHILL UP.",
+    "source": "company-powerpoint",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 2 embedded English campaign artwork",
+    "initialValues": [
+      "LIVE EVERY MOMENT. CHILL UP."
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "moments",
+    "field": "subtitle",
+    "locale": "fa-AF",
+    "value": "هر لحظه زندگی کن. Chillup بنوش!",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PowerPoint slide 5 / TextBox 2",
+    "initialValues": [],
+    "originalValue": "هر لحظه زندگی کن. چل آپ بنوش!"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "eyebrow",
+    "locale": "en",
+    "value": "BURST OF",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.7 English column",
+    "initialValues": [
+      "BURST OF"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "eyebrow",
+    "locale": "fa-AF",
+    "value": "موجی از",
+    "source": "company-pdf",
+    "reviewStatus": "company-provided",
+    "sourceReference": "Company PDF p.7 / Paragraph-iYfvuP44QM",
+    "initialValues": [],
+    "originalValue": " موجی از ستروس \nتركيبى طراوت بخش از ليمو كه حواس شما را بيدار مینماید.\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "eyebrow",
+    "locale": "ps-AF",
+    "value": "څپه د",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.7 / Paragraph-Je3cfrAUp_",
+    "initialValues": [],
+    "originalValue": "د ستروس څپه\nد لیمو یو تازه کوونکې ترکیب چې ستاسی احساس را ویښوي"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "heading",
+    "locale": "en",
+    "value": "CITRUS",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.7 English column",
+    "initialValues": [
+      "CITRUS"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "heading",
+    "locale": "fa-AF",
+    "value": "طعم لیمو",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.7 / Paragraph-iYfvuP44QM",
+    "initialValues": [],
+    "originalValue": " موجی از ستروس \nتركيبى طراوت بخش از ليمو كه حواس شما را بيدار مینماید.\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "heading",
+    "locale": "ps-AF",
+    "value": "لیمو خوند",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.7 / Paragraph-Je3cfrAUp_",
+    "initialValues": [],
+    "originalValue": "د ستروس څپه\nد لیمو یو تازه کوونکې ترکیب چې ستاسی احساس را ویښوي"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "body",
+    "locale": "en",
+    "value": "A refreshing splash of lemon and lime\nthat awakens your senses.",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.7 English column",
+    "initialValues": [
+      "A refreshing splash of lemon and lime\nthat awakens your senses."
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "body",
+    "locale": "fa-AF",
+    "value": "ترکیبی طراوت‌بخش با طعم لیمو،\nبرای لحظه‌های دلخواه شما.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.7 / Paragraph-iYfvuP44QM",
+    "initialValues": [],
+    "originalValue": " موجی از ستروس \nتركيبى طراوت بخش از ليمو كه حواس شما را بيدار مینماید.\n"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "body",
+    "locale": "ps-AF",
+    "value": "د لیمو یو خوندور ترکیب،\nستاسې د خوښې شېبو لپاره.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.7 / Paragraph-Je3cfrAUp_",
+    "initialValues": [],
+    "originalValue": "د ستروس څپه\nد لیمو یو تازه کوونکې ترکیب چې ستاسی احساس را ویښوي"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "benefit1",
+    "locale": "en",
+    "value": "LEMON & LIME",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "NO ARTIFICIAL\nCOLOURS"
+    ],
+    "originalValue": "NO ARTIFICIAL\nCOLOURS"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "benefit1Body",
+    "locale": "en",
+    "value": "A citrus moment",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Only natural flavours"
+    ],
+    "originalValue": "Only natural flavours"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "benefit2",
+    "locale": "en",
+    "value": "DISTINCTIVE\nFLAVOUR",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "QUALITY\nINGREDIENTS"
+    ],
+    "originalValue": "QUALITY\nINGREDIENTS"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "benefit2Body",
+    "locale": "en",
+    "value": "A citrus moment",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Selected with care"
+    ],
+    "originalValue": "Selected with care"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "benefit3",
+    "locale": "en",
+    "value": "YOUR\nMOMENT",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "TRUSTED\nBRAND"
+    ],
+    "originalValue": "TRUSTED\nBRAND"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "benefit3Body",
+    "locale": "en",
+    "value": "For the occasions you make",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Loved by thousands"
+    ],
+    "originalValue": "Loved by thousands"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "benefit4",
+    "locale": "en",
+    "value": "TAKE A\nPAUSE",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "RECYCLABLE\nCAN"
+    ],
+    "originalValue": "RECYCLABLE\nCAN"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "benefit4Body",
+    "locale": "en",
+    "value": "Make time for yourself",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Better for tomorrow"
+    ],
+    "originalValue": "Better for tomorrow"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "benefit5Body",
+    "locale": "en",
+    "value": "A crisp, refreshing taste",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.8 English column",
+    "initialValues": [
+      "A crisp, refreshing taste"
+    ]
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "benefit5Body",
+    "locale": "fa-AF",
+    "value": "طعمی تازه و طراوت‌بخش",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.8 / Paragraph-o4wAbFw4Rc",
+    "initialValues": [],
+    "originalValue": "دارای گاز مناسب براى حس تازه و پر طراوت"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "benefit5Body",
+    "locale": "ps-AF",
+    "value": "تازه او خوندور خوند",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.8 / Paragraph-59p6y0q-fi",
+    "initialValues": [],
+    "originalValue": "بشپړ توګه ګازداره شوي \n  د یوه تازه کوونکي احساس او خوند لپاره"
+  },
+  {
+    "documentId": "guava-nectar",
+    "sectionId": "flavour-notes",
+    "field": "item1Body",
+    "locale": "en",
+    "value": "An everyday pause with a fruity character.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Soft, sweet and rich in natural goodness."
+    ],
+    "originalValue": "Soft, sweet and rich in natural goodness."
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "hero",
+    "field": "body",
+    "locale": "en",
+    "value": "Sippy Mango Nectar brings the rich, tropical taste of mango to every sip. Smooth, fruity and refreshing.",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.3 English column",
+    "initialValues": [
+      "Sippy Mango Nectar brings the rich, tropical taste of mango to every sip. Smooth, fruity and refreshing."
+    ]
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "hero",
+    "field": "body",
+    "locale": "fa-AF",
+    "value": "نکتار ام Sippy طعم دلپذیر و استوایی ام را در هر جرعه به شما هدیه می‌دهد. گوارا، میوه‌ای و طراوت‌بخش.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.3 / Paragraph-CnlaZJ4C6C",
+    "initialValues": [],
+    "originalValue": "سرشار از طعم ام\n\nجوس ام  Sippy طعم خالص و واقعی ام را در هر بار نوشیدن به شما هدیه میدهد. گوارا،‌ ميوه یی و نشاط بخش.\n"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "hero",
+    "field": "body",
+    "locale": "ps-AF",
+    "value": "د Sippy ام نکتار په هر ګوټ کې د ام خوندور او استوایي خوند درکوي. خوندور، مېوه‌ییز او تازه کوونکی.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.3 / Paragraph-br_z06foKk",
+    "initialValues": [],
+    "originalValue": "د ام له خوند نه ډک\nد Sippy ام جوس په هر کوټ کې د ام واقعی او استوایي خوند درکوي. خوندور، مېوه‌ ييز او تازه کوونکی.\n"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "details",
+    "field": "heading",
+    "locale": "en",
+    "value": "Bursting with Mango Goodness",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.3 English column",
+    "initialValues": [
+      "Bursting with Mango Goodness"
+    ]
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "details",
+    "field": "heading",
+    "locale": "fa-AF",
+    "value": "سرشار از طعم ام",
+    "source": "company-pdf",
+    "reviewStatus": "company-provided",
+    "sourceReference": "Company PDF p.3 / Paragraph-CnlaZJ4C6C",
+    "initialValues": [],
+    "originalValue": "سرشار از طعم ام\n\nجوس ام  Sippy طعم خالص و واقعی ام را در هر بار نوشیدن به شما هدیه میدهد. گوارا،‌ ميوه یی و نشاط بخش.\n"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "details",
+    "field": "heading",
+    "locale": "ps-AF",
+    "value": "د ام له خوند څخه ډک",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.3 / Paragraph-br_z06foKk",
+    "initialValues": [],
+    "originalValue": "د ام له خوند نه ډک\nد Sippy ام جوس په هر کوټ کې د ام واقعی او استوایي خوند درکوي. خوندور، مېوه‌ ييز او تازه کوونکی.\n"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "details",
+    "field": "body",
+    "locale": "en",
+    "value": "Sippy Mango Nectar brings the rich, tropical taste of mango to every sip. Smooth, fruity and refreshing.",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.3 English column",
+    "initialValues": [
+      "Sippy Mango Nectar brings the rich, tropical taste of mango to every sip. Smooth, fruity and refreshing."
+    ]
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "details",
+    "field": "body",
+    "locale": "fa-AF",
+    "value": "نکتار ام Sippy طعم دلپذیر و استوایی ام را در هر جرعه به شما هدیه می‌دهد. گوارا، میوه‌ای و طراوت‌بخش.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.3 / Paragraph-CnlaZJ4C6C",
+    "initialValues": [],
+    "originalValue": "سرشار از طعم ام\n\nجوس ام  Sippy طعم خالص و واقعی ام را در هر بار نوشیدن به شما هدیه میدهد. گوارا،‌ ميوه یی و نشاط بخش.\n"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "details",
+    "field": "body",
+    "locale": "ps-AF",
+    "value": "د Sippy ام نکتار په هر ګوټ کې د ام خوندور او استوایي خوند درکوي. خوندور، مېوه‌ییز او تازه کوونکی.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.3 / Paragraph-br_z06foKk",
+    "initialValues": [],
+    "originalValue": "د ام له خوند نه ډک\nد Sippy ام جوس په هر کوټ کې د ام واقعی او استوایي خوند درکوي. خوندور، مېوه‌ ييز او تازه کوونکی.\n"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "flavour-notes",
+    "field": "item1Body",
+    "locale": "en",
+    "value": "An everyday pause with a fruity character.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Soft, sweet and rich in natural goodness."
+    ],
+    "originalValue": "Soft, sweet and rich in natural goodness."
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "refreshment",
+    "field": "heading",
+    "locale": "en",
+    "value": "Refreshment.\nThat Fits Your Life",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.3 English column",
+    "initialValues": [
+      "Refreshment.\nThat Fits Your Life"
+    ]
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "refreshment",
+    "field": "heading",
+    "locale": "fa-AF",
+    "value": "طراوت هماهنگ\nبا زندگی شما",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.3 / Paragraph-2rbxNGvhWz",
+    "initialValues": [],
+    "originalValue": "طراوت هماهنگ با زندگی شما"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "refreshment",
+    "field": "heading",
+    "locale": "ps-AF",
+    "value": "تازه‌والی\nستاسې له ژوند سره سم",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.3 / Paragraph-Cj71h9emsF",
+    "initialValues": [],
+    "originalValue": "د تازه والې خوند ستاسی له ژوند سره سم"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "refreshment",
+    "field": "item1Title",
+    "locale": "en",
+    "value": "Perfect for any time of the day",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.3 English column",
+    "initialValues": [
+      "Perfect for any time of the day"
+    ]
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "refreshment",
+    "field": "item1Title",
+    "locale": "fa-AF",
+    "value": "مناسب هر وقت روز",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.3 / Paragraph-GgEbZzrSUj",
+    "initialValues": [],
+    "originalValue": "مناسب  درهر وقت روز \nموزون  در زمان حرکت و تحرک\nذایقه عالى ام، دلخوا هر خانواده\nشكر كمتر، طعم خالص ام\n"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "refreshment",
+    "field": "item1Title",
+    "locale": "ps-AF",
+    "value": "د ورځې د هر وخت لپاره مناسب",
+    "source": "company-pdf",
+    "reviewStatus": "company-provided",
+    "sourceReference": "Company PDF p.3 / Paragraph-zqMM1c2gYY",
+    "initialValues": [],
+    "originalValue": "د ورځې د هر وخت لپاره مناسب\nد تګ را تګ پر مهال مناسب\nد ام غوره خوند چې ټوله کورنۍ یې خوښوي\nلږه خوږوالی ، د ام بشپړ خوند\n"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "refreshment",
+    "field": "item2Title",
+    "locale": "en",
+    "value": "Great mango taste the whole family loves",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.3 English column",
+    "initialValues": [
+      "Great mango taste the whole family loves"
+    ]
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "refreshment",
+    "field": "item2Title",
+    "locale": "fa-AF",
+    "value": "طعم دلپذیر ام برای خانواده",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.3 / Paragraph-GgEbZzrSUj",
+    "initialValues": [],
+    "originalValue": "مناسب  درهر وقت روز \nموزون  در زمان حرکت و تحرک\nذایقه عالى ام، دلخوا هر خانواده\nشكر كمتر، طعم خالص ام\n"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "refreshment",
+    "field": "item2Title",
+    "locale": "ps-AF",
+    "value": "د کورنۍ لپاره د ام خوندور خوند",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.3 / Paragraph-zqMM1c2gYY",
+    "initialValues": [],
+    "originalValue": "د ورځې د هر وخت لپاره مناسب\nد تګ را تګ پر مهال مناسب\nد ام غوره خوند چې ټوله کورنۍ یې خوښوي\nلږه خوږوالی ، د ام بشپړ خوند\n"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "refreshment",
+    "field": "item3Title",
+    "locale": "en",
+    "value": "On-the-go convenience",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.3 English column",
+    "initialValues": [
+      "On-the-go convenience"
+    ]
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "refreshment",
+    "field": "item3Title",
+    "locale": "fa-AF",
+    "value": "مناسب در رفت‌وآمد",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.3 / Paragraph-GgEbZzrSUj",
+    "initialValues": [],
+    "originalValue": "مناسب  درهر وقت روز \nموزون  در زمان حرکت و تحرک\nذایقه عالى ام، دلخوا هر خانواده\nشكر كمتر، طعم خالص ام\n"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "refreshment",
+    "field": "item3Title",
+    "locale": "ps-AF",
+    "value": "د تګ راتګ پر مهال مناسب",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.3 / Paragraph-zqMM1c2gYY",
+    "initialValues": [],
+    "originalValue": "د ورځې د هر وخت لپاره مناسب\nد تګ را تګ پر مهال مناسب\nد ام غوره خوند چې ټوله کورنۍ یې خوښوي\nلږه خوږوالی ، د ام بشپړ خوند\n"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "refreshment",
+    "field": "item4Title",
+    "locale": "en",
+    "value": "Full mango character",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Less sugar, full mango taste"
+    ],
+    "originalValue": "Less sugar, full mango taste"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "every-day",
+    "field": "heading",
+    "locale": "en",
+    "value": "Good for You.\nGood for Every Day.",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.4 English column",
+    "initialValues": [
+      "Good for You.\nGood for Every Day."
+    ]
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "every-day",
+    "field": "heading",
+    "locale": "fa-AF",
+    "value": "برای لحظه‌های شما.\nبرای هر روز.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.4 / Paragraph-8-R5w4pGrA",
+    "initialValues": [],
+    "originalValue": "مناسب براى شما\nبهتر براى هر روز\n"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "every-day",
+    "field": "heading",
+    "locale": "ps-AF",
+    "value": "ستاسې د شېبو لپاره.\nد هرې ورځې لپاره.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.4 / Paragraph-87Zv92aeQK",
+    "initialValues": [],
+    "originalValue": "ستاسی لپاره غوره\nد هرې ورځې لپاره بهتره\n"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "every-day",
+    "field": "item1Title",
+    "locale": "en",
+    "value": "A fruity moment",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Real Fruit Goodness"
+    ],
+    "originalValue": "Real Fruit Goodness"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "every-day",
+    "field": "item2Title",
+    "locale": "en",
+    "value": "Full of flavour",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "No Artificial Additives"
+    ],
+    "originalValue": "No Artificial Additives"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "every-day",
+    "field": "item3Title",
+    "locale": "en",
+    "value": "A fruity moment",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Refreshing & Light"
+    ],
+    "originalValue": "Refreshing & Light"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "every-day",
+    "field": "item4Title",
+    "locale": "en",
+    "value": "Made for your moments",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Hydrating & Energizing"
+    ],
+    "originalValue": "Hydrating & Energizing"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "every-day",
+    "field": "item5Title",
+    "locale": "en",
+    "value": "A handy pack",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "200 ml Convenient Pack"
+    ],
+    "originalValue": "200 ml Convenient Pack"
+  },
+  {
+    "documentId": "apple-drink",
+    "sectionId": "flavour-notes",
+    "field": "item1Body",
+    "locale": "en",
+    "value": "An everyday pause with a fruity character.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Soft, sweet and rich in natural goodness."
+    ],
+    "originalValue": "Soft, sweet and rich in natural goodness."
+  },
+  {
+    "documentId": "tropical-drink",
+    "sectionId": "flavour-notes",
+    "field": "item1Body",
+    "locale": "en",
+    "value": "An everyday pause with a fruity character.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Soft, sweet and rich in natural goodness."
+    ],
+    "originalValue": "Soft, sweet and rich in natural goodness."
+  },
+  {
+    "documentId": "milano-classic",
+    "sectionId": "hero",
+    "field": "heading",
+    "locale": "en",
+    "value": "CLASSIC ENERGY",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.10 English column",
+    "initialValues": [
+      "CLASSIC ENERGY"
+    ]
+  },
+  {
+    "documentId": "milano-classic",
+    "sectionId": "hero",
+    "field": "heading",
+    "locale": "fa-AF",
+    "value": "انرژی کلاسیک",
+    "source": "company-pdf",
+    "reviewStatus": "company-provided",
+    "sourceReference": "Company PDF p.10 / Paragraph-xNqTSk3Xwj",
+    "initialValues": [],
+    "originalValue": "انرژی کلاسیک"
+  },
+  {
+    "documentId": "milano-classic",
+    "sectionId": "hero",
+    "field": "heading",
+    "locale": "ps-AF",
+    "value": "کلاسیک انرژي",
+    "source": "company-pdf",
+    "reviewStatus": "company-provided",
+    "sourceReference": "Company PDF p.10 / Paragraph-Fk5n0lFdFS",
+    "initialValues": [],
+    "originalValue": "کلاسیک انرژي"
+  },
+  {
+    "documentId": "milano-classic",
+    "sectionId": "hero",
+    "field": "body",
+    "locale": "en",
+    "value": "A bold companion for your own kind of moment.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "A bold blend that delivers powerful energy, sharpens focus and keeps you unstoppable."
+    ],
+    "originalValue": "A bold blend that delivers powerful energy, sharpens focus and keeps you unstoppable."
+  },
+  {
+    "documentId": "chillup-lemon-lime",
+    "sectionId": "hero",
+    "field": "body",
+    "locale": "en",
+    "value": "Bold lemon lime. Perfectly carbonated. Made to keep you cool, wherever you go.",
+    "source": "company-pdf",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 English column",
+    "initialValues": [
+      "Bold lemon lime. Perfectly carbonated. Made to keep you cool, wherever you go."
+    ]
+  },
+  {
+    "documentId": "chillup-lemon-lime",
+    "sectionId": "hero",
+    "field": "body",
+    "locale": "fa-AF",
+    "value": "طعم دلپذیر لیمو با گاز مناسب. همراه لحظه‌های آرام شما، هر جا که باشید.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-QYvT7qkn56",
+    "initialValues": [],
+    "originalValue": "طعم درشت لیمو \nدارای گاز مناسب\nساخته شده براى آرامش شما در هر مکان.\n"
+  },
+  {
+    "documentId": "chillup-lemon-lime",
+    "sectionId": "hero",
+    "field": "body",
+    "locale": "ps-AF",
+    "value": "د لیمو خوند له مناسب ګاز سره. هر چېرته چې یاست، ستاسې د ارامو شېبو ملګری.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Company PDF p.5 / Paragraph-A5q9NPYHod",
+    "initialValues": [],
+    "originalValue": "غښتلی لمیو (لمین لیم) \nپه کره \nتوګه ګازداره شوی ترڅو په هرځاې کې ستاسې آرمښت  وساستی "
+  }
+]

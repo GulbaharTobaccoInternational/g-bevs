@@ -1,0 +1,965 @@
+[
+  {
+    "id": "apple",
+    "assets": [
+      {
+        "alt": "",
+        "h": 153,
+        "src": "https://framerusercontent.com/images/zgtA17g0dayujXfnkCSoh8Jtzg.png?scale-down-to=512&width=924&height=908",
+        "w": 156
+      },
+      {
+        "alt": "",
+        "h": 175,
+        "src": "https://framerusercontent.com/images/VwxVmIc44SAQK0C1l8zq8Po.png?scale-down-to=512&width=888&height=836",
+        "w": 186
+      },
+      {
+        "alt": "",
+        "h": 198,
+        "src": "https://framerusercontent.com/images/LLknABzvnMdNbKZE8Ly9LhaaQ.png?scale-down-to=512&width=881&height=863",
+        "w": 202
+      },
+      {
+        "alt": "",
+        "h": 97,
+        "src": "https://framerusercontent.com/images/wYyAFGXt27BBD78rbI9myfomeLo.png?scale-down-to=512&width=1263&height=554",
+        "w": 222
+      },
+      {
+        "alt": "",
+        "h": 484,
+        "src": "https://framerusercontent.com/images/TRPcwW2M9GmEvCZoFf7ICem5jc.png?width=1919&height=820",
+        "w": 1133
+      },
+      {
+        "alt": "",
+        "h": 453,
+        "src": "https://framerusercontent.com/images/otru1CKT3tnq6Sz0S0ZTdQvDjYY.png?width=1981&height=793",
+        "w": 1133
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/7bAskNbxnrWHiautxhJsrYlxdE.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/7bAskNbxnrWHiautxhJsrYlxdE.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/7bAskNbxnrWHiautxhJsrYlxdE.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/Z5b35KI1gDxfiAyJs1zkaB1p8.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/Z5b35KI1gDxfiAyJs1zkaB1p8.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/IwcVeVtLUh0e8CgCx48KNNx2wc.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/IwcVeVtLUh0e8CgCx48KNNx2wc.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 128,
+        "src": "https://framerusercontent.com/images/zgtA17g0dayujXfnkCSoh8Jtzg.png?scale-down-to=512&width=924&height=908",
+        "w": 131
+      },
+      {
+        "alt": "",
+        "h": 131,
+        "src": "https://framerusercontent.com/images/zgtA17g0dayujXfnkCSoh8Jtzg.png?scale-down-to=512&width=924&height=908",
+        "w": 134
+      },
+      {
+        "alt": "",
+        "h": 118,
+        "src": "https://framerusercontent.com/images/zgtA17g0dayujXfnkCSoh8Jtzg.png?scale-down-to=512&width=924&height=908",
+        "w": 121
+      },
+      {
+        "alt": "",
+        "h": 493,
+        "src": "https://framerusercontent.com/images/VWkmc5FvoSrWvkpQoR4TFlp94E.png?width=687&height=1534",
+        "w": 221
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/FgjXPPqyjbgnstMQh0t2ImzaRA.svg?width=80&height=39",
+        "w": 300
+      },
+      {
+        "alt": "",
+        "h": 84,
+        "src": "https://framerusercontent.com/images/n9hRhrvw5RTNVCmN7j63Hvmsbkc.png?scale-down-to=2048&width=5072&height=293",
+        "w": 1467
+      }
+    ]
+  },
+  {
+    "id": "guava",
+    "assets": [
+      {
+        "alt": "",
+        "h": 153,
+        "src": "https://framerusercontent.com/images/tZQ8WdtRaZz1KMCr3Y6rnGn3sE.png?scale-down-to=512&width=1347&height=935",
+        "w": 220
+      },
+      {
+        "alt": "",
+        "h": 175,
+        "src": "https://framerusercontent.com/images/VwxVmIc44SAQK0C1l8zq8Po.png?scale-down-to=512&width=888&height=836",
+        "w": 186
+      },
+      {
+        "alt": "",
+        "h": 176,
+        "src": "https://framerusercontent.com/images/LLknABzvnMdNbKZE8Ly9LhaaQ.png?scale-down-to=512&width=881&height=863",
+        "w": 180
+      },
+      {
+        "alt": "",
+        "h": 117,
+        "src": "https://framerusercontent.com/images/ZH2B1Txuo4YJOTB7SOheKIGqd8.png?scale-down-to=512&width=1267&height=744",
+        "w": 200
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/l5r8enwBmZWmrUEnvNrrv6M5zSg.png?width=1920&height=819",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/ndV6vl3zm9qTBoHq2RR8GaLMgYo.png?width=1983&height=793",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/7bAskNbxnrWHiautxhJsrYlxdE.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/7bAskNbxnrWHiautxhJsrYlxdE.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/7bAskNbxnrWHiautxhJsrYlxdE.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/Z5b35KI1gDxfiAyJs1zkaB1p8.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/Z5b35KI1gDxfiAyJs1zkaB1p8.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/IwcVeVtLUh0e8CgCx48KNNx2wc.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/IwcVeVtLUh0e8CgCx48KNNx2wc.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 142,
+        "src": "https://framerusercontent.com/images/tZQ8WdtRaZz1KMCr3Y6rnGn3sE.png?scale-down-to=512&width=1347&height=935",
+        "w": 205
+      },
+      {
+        "alt": "",
+        "h": 112,
+        "src": "https://framerusercontent.com/images/0xFB650WoFJKdz7rRiaEsnO84.png?width=613&height=622",
+        "w": 111
+      },
+      {
+        "alt": "",
+        "h": 156,
+        "src": "https://framerusercontent.com/images/0xFB650WoFJKdz7rRiaEsnO84.png?width=613&height=622",
+        "w": 153
+      },
+      {
+        "alt": "",
+        "h": 534,
+        "src": "https://framerusercontent.com/images/NMmkjC6eMlbdVtLTpf55QBsRng8.png?width=572&height=1384",
+        "w": 221
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/FgjXPPqyjbgnstMQh0t2ImzaRA.svg?width=80&height=39",
+        "w": 300
+      },
+      {
+        "alt": "",
+        "h": 84,
+        "src": "https://framerusercontent.com/images/n9hRhrvw5RTNVCmN7j63Hvmsbkc.png?scale-down-to=2048&width=5072&height=293",
+        "w": 1467
+      }
+    ]
+  },
+  {
+    "id": "tropical",
+    "assets": [
+      {
+        "alt": "",
+        "h": 153,
+        "src": "https://framerusercontent.com/images/tZQ8WdtRaZz1KMCr3Y6rnGn3sE.png?scale-down-to=512&width=1347&height=935",
+        "w": 220
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/v1hxhgSrOQ5dq7DSihuYbc3O1dA.png?scale-down-to=512&width=937&height=692",
+        "w": 198
+      },
+      {
+        "alt": "",
+        "h": 169,
+        "src": "https://framerusercontent.com/images/JJWKd1HpCiY5MRooHdzepXVLs.png?scale-down-to=512&width=1265&height=906",
+        "w": 236
+      },
+      {
+        "alt": "",
+        "h": 200,
+        "src": "https://framerusercontent.com/images/rTe48ZFAUz6kfaogc1vaPsbxcY.png?scale-down-to=512&width=1920&height=1920",
+        "w": 200
+      },
+      {
+        "alt": "",
+        "h": 483,
+        "src": "https://framerusercontent.com/images/e1yCaLTxZ7EpLy1qFpZPV5B8OtI.png?width=1920&height=819",
+        "w": 1133
+      },
+      {
+        "alt": "",
+        "h": 450,
+        "src": "https://framerusercontent.com/images/UfePjePIwnfng4BpgXPuzaeGGPs.png?width=1989&height=791",
+        "w": 1133
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/7bAskNbxnrWHiautxhJsrYlxdE.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/7bAskNbxnrWHiautxhJsrYlxdE.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/7bAskNbxnrWHiautxhJsrYlxdE.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/Z5b35KI1gDxfiAyJs1zkaB1p8.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/Z5b35KI1gDxfiAyJs1zkaB1p8.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/IwcVeVtLUh0e8CgCx48KNNx2wc.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/IwcVeVtLUh0e8CgCx48KNNx2wc.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 127,
+        "src": "https://framerusercontent.com/images/xvKVzWv2GfkO256WY7PJl9eKbWU.png?scale-down-to=512&width=618&height=588",
+        "w": 134
+      },
+      {
+        "alt": "",
+        "h": 157,
+        "src": "https://framerusercontent.com/images/svRx2zkhpZSrpw2nHlGEX4K5IdI.png?scale-down-to=512&width=1024&height=1024",
+        "w": 157
+      },
+      {
+        "alt": "",
+        "h": 122,
+        "src": "https://framerusercontent.com/images/0xFB650WoFJKdz7rRiaEsnO84.png?width=613&height=622",
+        "w": 121
+      },
+      {
+        "alt": "",
+        "h": 493,
+        "src": "https://framerusercontent.com/images/2GYpcBS163Z4rNnbLfQzPRj1Y.png?width=687&height=1534",
+        "w": 221
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/FgjXPPqyjbgnstMQh0t2ImzaRA.svg?width=80&height=39",
+        "w": 300
+      },
+      {
+        "alt": "",
+        "h": 84,
+        "src": "https://framerusercontent.com/images/n9hRhrvw5RTNVCmN7j63Hvmsbkc.png?scale-down-to=2048&width=5072&height=293",
+        "w": 1467
+      }
+    ]
+  },
+  {
+    "id": "chillup-dari",
+    "assets": [
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/AwziLH0esr9mRSsFXZjxb3Fsaqc.png?width=1445&height=1088",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/8xhss0ZAr5Lfk9iDJT6De267XkM.png?width=1774&height=887",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/VT81ZCkI7GWDhvMhRcceWvzHENY.png?width=1058&height=1487",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/qPSDEHjK6xtvhPyFb4Q46bCw.png?width=1058&height=1487",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/rL8gLtIUKkycb1WVT3CfbH1YBw.png?width=1058&height=1487",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/ntj8kNrKkdDm5nqpS3eWxzpb6fM.png?width=1058&height=1487",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 83,
+        "src": "https://framerusercontent.com/images/KMrBLWq04pYfchKKpdsvLSDGMI.png?scale-down-to=512&width=791&height=595",
+        "w": 111
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/b6RNRth7snJ7LmWHysCs9ougFY.png?width=460&height=705",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/n4C9TMs6XN9Uwo6HjKA0cHDdU.png?width=1672&height=941",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/GKZxs5dJipPytd2gi30dcEaU.png?width=122&height=120",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 123,
+        "src": "https://framerusercontent.com/images/DARrgJxwkwzOmwV42pi3reU.png?width=121&height=123",
+        "w": 121
+      },
+      {
+        "alt": "",
+        "h": 120,
+        "src": "https://framerusercontent.com/images/teOtJ0vVmT1MjbftDfuwsNgM9w.png?width=122&height=120",
+        "w": 122
+      },
+      {
+        "alt": "",
+        "h": 120,
+        "src": "https://framerusercontent.com/images/teOtJ0vVmT1MjbftDfuwsNgM9w.png?width=122&height=120",
+        "w": 122
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/GKZxs5dJipPytd2gi30dcEaU.png?width=122&height=120",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/vE2mC2w9j1Ry9WpaJjorXB3Ms.png?width=240&height=651",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 83,
+        "src": "https://framerusercontent.com/images/KMrBLWq04pYfchKKpdsvLSDGMI.png?scale-down-to=512&width=791&height=595",
+        "w": 111
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/TsdPio4fcM2YGFap0HzZVtT0Q.png?width=1774&height=887",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 84,
+        "src": "https://framerusercontent.com/images/n9hRhrvw5RTNVCmN7j63Hvmsbkc.png?scale-down-to=2048&width=5072&height=293",
+        "w": 1467
+      }
+    ]
+  },
+  {
+    "id": "chillup-pashto",
+    "assets": [
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/8TnaZ5DzTCoqCIqL1w2ezrVgBHU.png?width=1445&height=1089",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/pktLChB5poKVbr8slowmuMBqlIk.png?width=1774&height=887",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/ez08LEUXi1ymdqQsg1DrJBaj4.png?width=1058&height=1487",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/p9Zxp83Gk8AzAbHaoLWtVY97Dw.png?width=1058&height=1487",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/3UyrejQ0RDqmRySekxStjAHlhs.png?width=1058&height=1487",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/4iR5AvCwMQSIZpRh2oyCbW6Dk.png?width=1058&height=1487",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 83,
+        "src": "https://framerusercontent.com/images/KMrBLWq04pYfchKKpdsvLSDGMI.png?scale-down-to=512&width=791&height=595",
+        "w": 111
+      },
+      {
+        "alt": "",
+        "h": 590,
+        "src": "https://framerusercontent.com/images/b6RNRth7snJ7LmWHysCs9ougFY.png?width=460&height=705",
+        "w": 385
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/FbVtHLHVqjXvVVUd5gINy5C28.png?width=1672&height=941",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 120,
+        "src": "https://framerusercontent.com/images/GKZxs5dJipPytd2gi30dcEaU.png?width=122&height=120",
+        "w": 122
+      },
+      {
+        "alt": "",
+        "h": 123,
+        "src": "https://framerusercontent.com/images/DARrgJxwkwzOmwV42pi3reU.png?width=121&height=123",
+        "w": 121
+      },
+      {
+        "alt": "",
+        "h": 120,
+        "src": "https://framerusercontent.com/images/teOtJ0vVmT1MjbftDfuwsNgM9w.png?width=122&height=120",
+        "w": 122
+      },
+      {
+        "alt": "",
+        "h": 120,
+        "src": "https://framerusercontent.com/images/teOtJ0vVmT1MjbftDfuwsNgM9w.png?width=122&height=120",
+        "w": 122
+      },
+      {
+        "alt": "",
+        "h": 120,
+        "src": "https://framerusercontent.com/images/GKZxs5dJipPytd2gi30dcEaU.png?width=122&height=120",
+        "w": 122
+      },
+      {
+        "alt": "",
+        "h": 469,
+        "src": "https://framerusercontent.com/images/vE2mC2w9j1Ry9WpaJjorXB3Ms.png?width=240&height=651",
+        "w": 173
+      },
+      {
+        "alt": "",
+        "h": 83,
+        "src": "https://framerusercontent.com/images/KMrBLWq04pYfchKKpdsvLSDGMI.png?scale-down-to=512&width=791&height=595",
+        "w": 111
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/W9jabfXfHYj8VPUVLBbbMHbiZTY.png?width=1774&height=887",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 84,
+        "src": "https://framerusercontent.com/images/n9hRhrvw5RTNVCmN7j63Hvmsbkc.png?scale-down-to=2048&width=5072&height=293",
+        "w": 1467
+      }
+    ]
+  },
+  {
+    "id": "milano-dari",
+    "assets": [
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/fk8iZJYl7FYT3yR6F4OHZkTsg.png?width=1633&height=963",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 33,
+        "src": "https://framerusercontent.com/images/Q9D3zWGSvO1e2gvVBAwRPYf1TYk.png?scale-down-to=512&width=544&height=96",
+        "w": 192
+      },
+      {
+        "alt": "",
+        "h": 553,
+        "src": "https://framerusercontent.com/images/WdPeLjtO6ycHDKUrLEzJP8Po8.png?width=388&height=770",
+        "w": 279
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/WA7OKTXiggvWdDK3wTdC2iUKZA.png?width=1672&height=941",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 509,
+        "src": "https://framerusercontent.com/images/wcNxcG6k9AVfCKSWf9laDeInY78.png?width=696&height=704",
+        "w": 504
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/aMptj5J2cGMwcCfkn8iJkFwwYog.png?width=1672&height=941",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 394,
+        "src": "https://framerusercontent.com/images/GykmqMVzSeawTlzheTXQJC7QbQ.png?width=202&height=550",
+        "w": 145
+      },
+      {
+        "alt": "",
+        "h": 394,
+        "src": "https://framerusercontent.com/images/cP3VnNDT0NwA1suP9XrELsH2sI.png?width=198&height=550",
+        "w": 142
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/GmXXg9UpDmStO3O8r2FdtnE9DY.png?width=1855&height=848",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/6ektWa1rWWZNe8ch5ppVipCHUb8.png?width=450&height=650",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 33,
+        "src": "https://framerusercontent.com/images/Q9D3zWGSvO1e2gvVBAwRPYf1TYk.png?scale-down-to=512&width=544&height=96",
+        "w": 192
+      },
+      {
+        "alt": "",
+        "h": 84,
+        "src": "https://framerusercontent.com/images/n9hRhrvw5RTNVCmN7j63Hvmsbkc.png?scale-down-to=2048&width=5072&height=293",
+        "w": 1467
+      }
+    ]
+  },
+  {
+    "id": "milano-pashto",
+    "assets": [
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/2IG7AnJephUbO1vZMbQsWG4so.png?width=1620&height=971",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 33,
+        "src": "https://framerusercontent.com/images/Q9D3zWGSvO1e2gvVBAwRPYf1TYk.png?scale-down-to=512&width=544&height=96",
+        "w": 192
+      },
+      {
+        "alt": "",
+        "h": 553,
+        "src": "https://framerusercontent.com/images/WdPeLjtO6ycHDKUrLEzJP8Po8.png?width=388&height=770",
+        "w": 279
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/O3mXMNwlfj9owRFGHGG7M9hOnXE.png?width=1672&height=941",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 509,
+        "src": "https://framerusercontent.com/images/wcNxcG6k9AVfCKSWf9laDeInY78.png?width=696&height=704",
+        "w": 504
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/aV47CyeWvURBFb5fAlc36C1qhDE.png?width=1672&height=941",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 394,
+        "src": "https://framerusercontent.com/images/GykmqMVzSeawTlzheTXQJC7QbQ.png?width=202&height=550",
+        "w": 145
+      },
+      {
+        "alt": "",
+        "h": 394,
+        "src": "https://framerusercontent.com/images/cP3VnNDT0NwA1suP9XrELsH2sI.png?width=198&height=550",
+        "w": 142
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/yIGjCGYfMAMDQ0Hr7WQwqvEA.png?width=1855&height=848",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/6ektWa1rWWZNe8ch5ppVipCHUb8.png?width=450&height=650",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 33,
+        "src": "https://framerusercontent.com/images/Q9D3zWGSvO1e2gvVBAwRPYf1TYk.png?scale-down-to=512&width=544&height=96",
+        "w": 192
+      },
+      {
+        "alt": "",
+        "h": 84,
+        "src": "https://framerusercontent.com/images/n9hRhrvw5RTNVCmN7j63Hvmsbkc.png?scale-down-to=2048&width=5072&height=293",
+        "w": 1467
+      }
+    ]
+  },
+  {
+    "id": "mango-dari",
+    "assets": [
+      {
+        "alt": "",
+        "h": 195,
+        "src": "https://framerusercontent.com/images/dsbPlL2iwC5hT9pxmPkBfoVL8.png?width=590&height=882",
+        "w": 131
+      },
+      {
+        "alt": "",
+        "h": 175,
+        "src": "https://framerusercontent.com/images/VwxVmIc44SAQK0C1l8zq8Po.png?scale-down-to=512&width=888&height=836",
+        "w": 186
+      },
+      {
+        "alt": "",
+        "h": 176,
+        "src": "https://framerusercontent.com/images/LLknABzvnMdNbKZE8Ly9LhaaQ.png?scale-down-to=512&width=881&height=863",
+        "w": 180
+      },
+      {
+        "alt": "",
+        "h": 125,
+        "src": "https://framerusercontent.com/images/P6WnoW5RS7VnJbN2QWOfF4MCdo8.png?scale-down-to=512&width=1242&height=782",
+        "w": 200
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/Gh4Wig4PtWNosHwb9OWodFKcbc0.png?width=1918&height=820",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/ob7kyI0fI9UYBGIL0pb9TFK0ts4.png?width=1984&height=793",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/7bAskNbxnrWHiautxhJsrYlxdE.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/7bAskNbxnrWHiautxhJsrYlxdE.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/7bAskNbxnrWHiautxhJsrYlxdE.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/Z5b35KI1gDxfiAyJs1zkaB1p8.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/IwcVeVtLUh0e8CgCx48KNNx2wc.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/IwcVeVtLUh0e8CgCx48KNNx2wc.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 136,
+        "src": "https://framerusercontent.com/images/Zq3RkeUrUr90iYMszthcrfAH20.png?scale-down-to=512&width=1335&height=1158",
+        "w": 157
+      },
+      {
+        "alt": "",
+        "h": 157,
+        "src": "https://framerusercontent.com/images/svRx2zkhpZSrpw2nHlGEX4K5IdI.png?scale-down-to=512&width=1024&height=1024",
+        "w": 157
+      },
+      {
+        "alt": "",
+        "h": 157,
+        "src": "https://framerusercontent.com/images/svRx2zkhpZSrpw2nHlGEX4K5IdI.png?scale-down-to=512&width=1024&height=1024",
+        "w": 157
+      },
+      {
+        "alt": "",
+        "h": 534,
+        "src": "https://framerusercontent.com/images/YghylwbAwtMOhmAmIYHIxrLzjc.png?width=572&height=1384",
+        "w": 221
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/FgjXPPqyjbgnstMQh0t2ImzaRA.svg?width=80&height=39",
+        "w": 300
+      },
+      {
+        "alt": "",
+        "h": 84,
+        "src": "https://framerusercontent.com/images/n9hRhrvw5RTNVCmN7j63Hvmsbkc.png?scale-down-to=2048&width=5072&height=293",
+        "w": 1467
+      }
+    ]
+  },
+  {
+    "id": "mango-pashto",
+    "assets": [
+      {
+        "alt": "",
+        "h": 195,
+        "src": "https://framerusercontent.com/images/dsbPlL2iwC5hT9pxmPkBfoVL8.png?width=590&height=882",
+        "w": 131
+      },
+      {
+        "alt": "",
+        "h": 175,
+        "src": "https://framerusercontent.com/images/VwxVmIc44SAQK0C1l8zq8Po.png?scale-down-to=512&width=888&height=836",
+        "w": 186
+      },
+      {
+        "alt": "",
+        "h": 176,
+        "src": "https://framerusercontent.com/images/LLknABzvnMdNbKZE8Ly9LhaaQ.png?scale-down-to=512&width=881&height=863",
+        "w": 180
+      },
+      {
+        "alt": "",
+        "h": 125,
+        "src": "https://framerusercontent.com/images/P6WnoW5RS7VnJbN2QWOfF4MCdo8.png?scale-down-to=512&width=1242&height=782",
+        "w": 200
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/hi3SWu9ozCbUa56qKP2u1NOw.png?width=1919&height=820",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 0,
+        "src": "https://framerusercontent.com/images/fxuXFXjqzKcDxkq3BuETidIDvto.png?width=1984&height=793",
+        "w": 0
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/7bAskNbxnrWHiautxhJsrYlxdE.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/7bAskNbxnrWHiautxhJsrYlxdE.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/7bAskNbxnrWHiautxhJsrYlxdE.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/Z5b35KI1gDxfiAyJs1zkaB1p8.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/IwcVeVtLUh0e8CgCx48KNNx2wc.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/IwcVeVtLUh0e8CgCx48KNNx2wc.png?width=130&height=146",
+        "w": 130
+      },
+      {
+        "alt": "",
+        "h": 136,
+        "src": "https://framerusercontent.com/images/Zq3RkeUrUr90iYMszthcrfAH20.png?scale-down-to=512&width=1335&height=1158",
+        "w": 157
+      },
+      {
+        "alt": "",
+        "h": 157,
+        "src": "https://framerusercontent.com/images/svRx2zkhpZSrpw2nHlGEX4K5IdI.png?scale-down-to=512&width=1024&height=1024",
+        "w": 157
+      },
+      {
+        "alt": "",
+        "h": 157,
+        "src": "https://framerusercontent.com/images/svRx2zkhpZSrpw2nHlGEX4K5IdI.png?scale-down-to=512&width=1024&height=1024",
+        "w": 157
+      },
+      {
+        "alt": "",
+        "h": 534,
+        "src": "https://framerusercontent.com/images/YghylwbAwtMOhmAmIYHIxrLzjc.png?width=572&height=1384",
+        "w": 221
+      },
+      {
+        "alt": "",
+        "h": 146,
+        "src": "https://framerusercontent.com/images/FgjXPPqyjbgnstMQh0t2ImzaRA.svg?width=80&height=39",
+        "w": 300
+      },
+      {
+        "alt": "",
+        "h": 84,
+        "src": "https://framerusercontent.com/images/n9hRhrvw5RTNVCmN7j63Hvmsbkc.png?scale-down-to=2048&width=5072&height=293",
+        "w": 1467
+      }
+    ]
+  }
+]

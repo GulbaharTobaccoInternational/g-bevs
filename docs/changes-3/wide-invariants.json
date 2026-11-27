@@ -1,0 +1,5105 @@
+[
+  {
+    "page": "group",
+    "locale": "en",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "en",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "en",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "en",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "en",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1600,
+    "element": "hero-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1600,
+    "element": "hero-feature-0",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1600,
+    "element": "pure-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1600,
+    "element": "pure-feature-0",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1600,
+    "element": "pure-feature-1",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1600,
+    "element": "citrus-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1600,
+    "element": "citrus-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1600,
+    "element": "hero-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1600,
+    "element": "hero-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1600,
+    "element": "classic-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1600,
+    "element": "classic-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1600,
+    "element": "two-sides-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1600,
+    "element": "motion-frame",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "en",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "en",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "en",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "en",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "en",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "en",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "en",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "en",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "en",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "en",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "en",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "en",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "en",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "en",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "en",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "en",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "en",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "en",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "en",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "en",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "en",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "en",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "en",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "en",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "en",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "en",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "en",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "en",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "en",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "en",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "en",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "group",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "hero-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "hero-feature-0",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "pure-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "pure-feature-0",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "pure-feature-1",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "citrus-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "citrus-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "hero-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "hero-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "classic-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "classic-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "two-sides-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "motion-frame",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "fa-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "group",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "hero-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "hero-feature-0",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "pure-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "pure-feature-0",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "pure-feature-1",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "citrus-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "citrus-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "hero-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "hero-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "classic-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "classic-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "two-sides-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "motion-frame",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "ps-AF",
+    "width": 1600,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "group",
+    "locale": "en",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "en",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "en",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "en",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "en",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1440,
+    "element": "hero-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1440,
+    "element": "hero-feature-0",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1440,
+    "element": "pure-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1440,
+    "element": "pure-feature-0",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1440,
+    "element": "pure-feature-1",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1440,
+    "element": "citrus-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1440,
+    "element": "citrus-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1440,
+    "element": "hero-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1440,
+    "element": "hero-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1440,
+    "element": "classic-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1440,
+    "element": "classic-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1440,
+    "element": "two-sides-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1440,
+    "element": "motion-frame",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "en",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "en",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "en",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "en",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "en",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "en",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "en",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "en",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "en",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "en",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "en",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "en",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "en",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "en",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "en",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "en",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "en",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "en",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "en",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "en",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "en",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "en",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "en",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "en",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "en",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "en",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "en",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "en",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "en",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "en",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "en",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "group",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "hero-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "hero-feature-0",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "pure-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "pure-feature-0",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "pure-feature-1",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "citrus-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "citrus-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "hero-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "hero-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "classic-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "classic-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "two-sides-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "motion-frame",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "fa-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "group",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "hero-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "hero-feature-0",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "pure-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "pure-feature-0",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "pure-feature-1",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "citrus-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "citrus-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "hero-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "hero-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "classic-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "classic-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "two-sides-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "motion-frame",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "ps-AF",
+    "width": 1440,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "group",
+    "locale": "en",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "en",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "en",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "en",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "en",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1280,
+    "element": "hero-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1280,
+    "element": "hero-feature-0",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1280,
+    "element": "pure-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1280,
+    "element": "pure-feature-0",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1280,
+    "element": "pure-feature-1",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1280,
+    "element": "citrus-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "en",
+    "width": 1280,
+    "element": "citrus-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1280,
+    "element": "hero-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1280,
+    "element": "hero-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1280,
+    "element": "classic-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1280,
+    "element": "classic-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1280,
+    "element": "two-sides-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "en",
+    "width": 1280,
+    "element": "motion-frame",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "en",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "en",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "en",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "en",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "en",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "en",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "en",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "en",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "en",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "en",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "en",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "en",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "en",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "en",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "en",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "en",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "en",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "en",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "en",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "en",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "en",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "en",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "en",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "en",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "en",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "en",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "en",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "en",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "en",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "en",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "en",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "group",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "hero-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "hero-feature-0",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "pure-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "pure-feature-0",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "pure-feature-1",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "citrus-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "citrus-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "hero-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "hero-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "classic-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "classic-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "two-sides-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "motion-frame",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "fa-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "group",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "sippy",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "hero-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "hero-feature-0",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "pure-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "pure-feature-0",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "pure-feature-1",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "citrus-frame",
+    "equal": true
+  },
+  {
+    "page": "chillup",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "citrus-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "hero-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "hero-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "classic-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "classic-feature-0",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "two-sides-frame",
+    "equal": true
+  },
+  {
+    "page": "milano",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "motion-frame",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "orange-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "peach-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "tropical-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "guava-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "mango-nectar",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "apple-drink",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "mango-drink",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "colada-drink",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "tropical-drink",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "shell",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "header",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "controls",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "pack",
+    "equal": true
+  },
+  {
+    "page": "milano-classic",
+    "locale": "ps-AF",
+    "width": 1280,
+    "element": "footer",
+    "equal": true
+  }
+]

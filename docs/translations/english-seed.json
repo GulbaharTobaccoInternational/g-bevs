@@ -1,0 +1,3654 @@
+[
+  {
+    "doc": {
+      "id": "sippy",
+      "kind": "brand",
+      "brand": null,
+      "slug": "sippy-brand",
+      "name": "Sippy",
+      "position": 0
+    },
+    "content": {
+      "title": "Sippy Juices",
+      "theme": "sippy",
+      "sections": [
+        {
+          "id": "identity",
+          "name": "Brand identity",
+          "fields": {
+            "name": "Sippy",
+            "href": "/en/sippy-home-english"
+          },
+          "media": {
+            "logo": {
+              "src": "/assets/logo.svg",
+              "alt": "sippy",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "story",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": true
+  },
+  {
+    "doc": {
+      "id": "chillup",
+      "kind": "brand",
+      "brand": null,
+      "slug": "chillup-brand",
+      "name": "Chillup",
+      "position": 1
+    },
+    "content": {
+      "title": "Chillup",
+      "theme": "chillup",
+      "sections": [
+        {
+          "id": "identity",
+          "name": "Brand identity",
+          "fields": {
+            "name": "Chillup",
+            "href": "/en/chillup"
+          },
+          "media": {
+            "logo": {
+              "src": "/assets/brands/chillup-logo.webp",
+              "alt": "chillup",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "story",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": true
+  },
+  {
+    "doc": {
+      "id": "milano",
+      "kind": "brand",
+      "brand": null,
+      "slug": "milano-brand",
+      "name": "Milano",
+      "position": 2
+    },
+    "content": {
+      "title": "Milano Energy Drinks",
+      "theme": "milano",
+      "sections": [
+        {
+          "id": "identity",
+          "name": "Brand identity",
+          "fields": {
+            "name": "MILANO",
+            "href": "/en/milano"
+          },
+          "media": {
+            "logo": {
+              "src": "/assets/reference/milano-logo.webp",
+              "alt": "Milano",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "story",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": true
+  },
+  {
+    "doc": {
+      "id": "navigation",
+      "kind": "navigation",
+      "brand": null,
+      "slug": "navigation",
+      "name": "Navigation",
+      "position": 3
+    },
+    "content": {
+      "title": "Website navigation",
+      "theme": "neutral",
+      "sections": [
+        {
+          "id": "labels",
+          "name": "Navigation labels",
+          "fields": {
+            "home": "Home",
+            "products": "Products",
+            "contact": "Contact",
+            "menuOpen": "Open menu",
+            "menuClose": "Close menu",
+            "language": "Language",
+            "english": "English",
+            "dari": "Dari",
+            "pashto": "Pashto",
+            "back": "Back to collection",
+            "previous": "Previous product",
+            "next": "Next product"
+          },
+          "media": {},
+          "layout": "story",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "main",
+          "name": "Main links",
+          "fields": {
+            "label": "Home",
+            "href": "/en"
+          },
+          "media": {},
+          "layout": "links",
+          "visible": true,
+          "order": 1,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "sippy",
+          "name": "Sippy navigation",
+          "fields": {
+            "label": "Sippy Juices",
+            "href": "/en/sippy-home-english"
+          },
+          "media": {},
+          "layout": "links",
+          "visible": true,
+          "order": 2,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "chillup",
+          "name": "Chillup navigation",
+          "fields": {
+            "label": "Chillup",
+            "href": "/en/chillup"
+          },
+          "media": {},
+          "layout": "links",
+          "visible": true,
+          "order": 3,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "milano",
+          "name": "Milano navigation",
+          "fields": {
+            "label": "Milano Energy Drinks",
+            "href": "/en/milano"
+          },
+          "media": {},
+          "layout": "links",
+          "visible": true,
+          "order": 4,
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": true
+  },
+  {
+    "doc": {
+      "id": "settings",
+      "kind": "settings",
+      "brand": null,
+      "slug": "settings",
+      "name": "Website settings",
+      "position": 4
+    },
+    "content": {
+      "title": "G-Bevs",
+      "theme": "group",
+      "sections": [
+        {
+          "id": "identity",
+          "name": "Website identity",
+          "fields": {
+            "name": "G-BEVS",
+            "category": "BEVERAGES",
+            "copyright": "G-Bevs",
+            "email": "",
+            "phone": "",
+            "translationNotice": "This translation is not published yet. English content is shown.",
+            "unavailable": "Content is being prepared.",
+            "back": "View English",
+            "draftNotice": "Draft preview — only visible to signed-in staff."
+          },
+          "media": {},
+          "layout": "story",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "fonts",
+          "name": "Language typography",
+          "fields": {
+            "english": "",
+            "dari": "noto-arabic",
+            "pashto": "noto-arabic"
+          },
+          "media": {},
+          "layout": "story",
+          "visible": true,
+          "order": 1,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "footer",
+          "name": "Footer links",
+          "fields": {
+            "label": "Home",
+            "href": "/en"
+          },
+          "media": {},
+          "layout": "links",
+          "visible": true,
+          "order": 2,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "footer-products",
+          "name": "Footer product link",
+          "fields": {
+            "label": "Products",
+            "href": "/en/sippy-home-english#products"
+          },
+          "media": {},
+          "layout": "links",
+          "visible": true,
+          "order": 3,
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": true
+  },
+  {
+    "doc": {
+      "id": "home",
+      "kind": "page",
+      "brand": null,
+      "slug": "home",
+      "name": "G-Bevs landing",
+      "position": 5
+    },
+    "content": {
+      "title": "G-Bevs Beverages",
+      "theme": "group",
+      "sections": [
+        {
+          "id": "hero",
+          "name": "Brand selection",
+          "fields": {
+            "heading": "BEVERAGES",
+            "sippy": "Sippy Juices",
+            "chillup": "Soft Drinks",
+            "milano": "Energy Drinks",
+            "sippyName": "Sippy",
+            "chillupName": "Chillup",
+            "milanoName": "MILANO",
+            "sceneSlogan": "LIVE\nCHILL"
+          },
+          "media": {
+            "sippy": {
+              "src": "/assets/mango-drink.webp",
+              "alt": "Sippy Mango Fruit Drink",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "sippy-second": {
+              "src": "/assets/tropical-drink.webp",
+              "alt": "Sippy Tropical Fruit Drink",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "chillupBackground": {
+              "src": "/assets/brands/chillup-background.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "milanoBackground": {
+              "src": "/assets/brands/milano-background.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "sippyName": {
+              "src": "/assets/logo.svg",
+              "alt": "Sippy",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "chillup": {
+              "src": "/assets/brands/chillup-can.webp",
+              "alt": "Chillup Lemon & Lime",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "milano": {
+              "src": "/assets/brands/milano-can.webp",
+              "alt": "Milano Classic",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "background": {
+              "src": "/assets/landscape.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "scene": {
+              "src": "/assets/reference/group-scene.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "logo": {
+              "src": "/assets/reference/gulbahar.svg",
+              "alt": "Gulbahar General Trading Ltd",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "sippySceneProduct": {
+              "src": "/assets/reference/group-sippy.webp",
+              "alt": "Sippy Mango and Tropical Fruit Drink",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "chillupSceneProduct": {
+              "src": "/assets/reference/group-chillup.webp",
+              "alt": "Chillup Lemon and Lime",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "milanoSceneProduct": {
+              "src": "/assets/reference/group-milano.webp",
+              "alt": "Milano Classic Energy Drink",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "hero",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": true
+  },
+  {
+    "doc": {
+      "id": "sippy-home",
+      "kind": "page",
+      "brand": "sippy",
+      "slug": "sippy-home-english",
+      "name": "Sippy homepage",
+      "position": 6
+    },
+    "content": {
+      "title": "Sippy Juices",
+      "theme": "sippy",
+      "sections": [
+        {
+          "id": "intro",
+          "name": "Tropical Goodness",
+          "fields": {
+            "eyebrow": "Naturally",
+            "heading": "Tropical\nGoodness",
+            "subtitle": "in Every Sip",
+            "body": "A refreshing blend of handpicked\ntropical fruits made for every moment.",
+            "button": "Explore Flavors >",
+            "href": "/en/products/mango-nectar"
+          },
+          "media": {},
+          "layout": "hero",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "benefits",
+          "name": "Product benefits",
+          "fields": {
+            "leaf": "No Artificial\nSweeteners",
+            "flask": "No Artificial\nFlavours",
+            "fruit": "Made with\nReal Fruit",
+            "snow": "Best Served\nChilled",
+            "carton": "200 ml Convenient\nPack"
+          },
+          "media": {},
+          "layout": "benefits",
+          "visible": true,
+          "order": 1,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "real-fruit",
+          "name": "Real Fruit",
+          "fields": {
+            "heading": "Real\nFruit",
+            "subtitle": "real refreshment",
+            "body": "Made with carefully selected fruits to deliver\na naturally delicious taste in every sip."
+          },
+          "media": {},
+          "layout": "story",
+          "visible": true,
+          "order": 2,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "natural-flavour",
+          "name": "Natural Flavour",
+          "fields": {
+            "heading": "Bursting\nWith",
+            "subtitle": "Natural Flavour",
+            "body": "Every carton is filled with vibrant fruit\nflavours that taste fresh and satisfying."
+          },
+          "media": {},
+          "layout": "story",
+          "visible": true,
+          "order": 3,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "every-moment",
+          "name": "Every Moment",
+          "fields": {
+            "heading": "Made\nFor",
+            "subtitle": "Every Moment",
+            "body": "Whether you're at home or on the move,\nSippy is your perfect refreshment."
+          },
+          "media": {},
+          "layout": "story",
+          "visible": true,
+          "order": 4,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "artwork",
+          "name": "Images & decoration",
+          "fields": {},
+          "media": {},
+          "layout": "artwork",
+          "visible": true,
+          "order": 5,
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "The interactive website of Sippy juices collection",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": true
+  },
+  {
+    "doc": {
+      "id": "milano-home",
+      "kind": "page",
+      "brand": "milano",
+      "slug": "milano",
+      "name": "Milano homepage",
+      "position": 7
+    },
+    "content": {
+      "title": "Milano Energy Drinks",
+      "theme": "milano",
+      "sections": [
+        {
+          "id": "hero",
+          "name": "Own the Energy",
+          "fields": {
+            "eyebrow": "OWN THE",
+            "heading": "ENERGY",
+            "subtitle": "POWER THROUGH EVERY MOMENT.",
+            "body": "Milano Energy Drink is crafted to fuel your mind and body with the perfect boost of caffeine, taurine and B-vitamins.",
+            "benefit1": "INSTANT ENERGY",
+            "benefit2": "ENHANCED FOCUS",
+            "benefit3": "BOOSTS PERFORMANCE",
+            "benefit4": "PREMIUM QUALITY"
+          },
+          "media": {
+            "background": {
+              "src": "/assets/brands/milano-background.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "product": {
+              "src": "/assets/brands/milano-can.webp",
+              "alt": "Milano Classic Energy Drink",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "scene": {
+              "src": "/assets/reference/milano-hero-scene.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "productOverlay": {
+              "src": "/assets/brands/milano-can.webp",
+              "alt": "Milano Classic Energy Drink",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "hero",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "classic",
+          "name": "Classic Energy",
+          "fields": {
+            "eyebrow": "01",
+            "heading": "CLASSIC ENERGY",
+            "body": "A bold blend that delivers powerful energy, sharpens focus and keeps you unstoppable.",
+            "benefit1": "CAFFEINE",
+            "benefit2": "TAURINE",
+            "benefit3": "B-VITAMINS",
+            "benefit1Body": "For instant boost",
+            "benefit2Body": "For endurance",
+            "benefit3Body": "For daily energy"
+          },
+          "media": {
+            "product": {
+              "src": "/assets/brands/milano-tilted.webp",
+              "alt": "Milano Classic",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "scene": {
+              "src": "/assets/reference/milano-classic-scene.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "productOverlay": {
+              "src": "/assets/brands/milano-tilted.webp",
+              "alt": "Milano Classic",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "story",
+          "visible": true,
+          "order": 1,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "two-sides",
+          "name": "Two Sides of Energy",
+          "fields": {
+            "eyebrow": "TWO SIDES",
+            "heading": "OF ENERGY",
+            "body": "Choose your power.\nSame Milano. Different drive.",
+            "classic": "CLASSIC",
+            "green": "GREEN POWER",
+            "classicBody": "Bold. Strong.\nUnstoppable.",
+            "greenBody": "Clean. Strong.\nNaturally energizing.",
+            "button": "GET IN TOUCH",
+            "href": "#contact"
+          },
+          "media": {
+            "product": {
+              "src": "/assets/brands/milano-can.webp",
+              "alt": "Milano Classic",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "scene": {
+              "src": "/assets/reference/milano-variants-scene.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "story",
+          "visible": true,
+          "order": 2,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "motion",
+          "name": "Energy in Motion",
+          "fields": {
+            "eyebrow": "ENERGY",
+            "heading": "IN MOTION",
+            "body": "For those who never slow down.\nKeep moving. Keep winning."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/brands/milano-motion.webp",
+              "alt": "Milano Classic",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "scene": {
+              "src": "/assets/reference/milano-motion-scene.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "story",
+          "visible": true,
+          "order": 3,
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": true
+  },
+  {
+    "doc": {
+      "id": "chillup-home",
+      "kind": "page",
+      "brand": "chillup",
+      "slug": "chillup",
+      "name": "Chillup homepage",
+      "position": 8
+    },
+    "content": {
+      "title": "Chillup",
+      "theme": "chillup",
+      "sections": [
+        {
+          "id": "hero",
+          "name": "Live Chill Live Loud",
+          "fields": {
+            "eyebrow": "LIVE",
+            "heading": "CHILL",
+            "subtitle": "LIVE LOUD",
+            "body": "Carbonated refreshment\nwith bold lemon lime flavour.",
+            "benefit1": "REFRESHING TASTE",
+            "benefit2": "ENERGIZING FIZZ",
+            "benefit3": "MADE TO CHILL"
+          },
+          "media": {
+            "background": {
+              "src": "/assets/brands/chillup-background.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "product": {
+              "src": "/assets/brands/chillup-can.webp",
+              "alt": "Chillup Lemon & Lime",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "scene": {
+              "src": "/assets/reference/chillup-hero-scene.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "productOverlay": {
+              "src": "/assets/brands/chillup-can.webp",
+              "alt": "Chillup Lemon & Lime",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "hero",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "pure",
+          "name": "One Flavour Pure Chill",
+          "fields": {
+            "eyebrow": "ONE FLAVOUR",
+            "heading": "PURE CHILL",
+            "body": "Bold lemon lime. Perfectly carbonated. Made to keep you cool, wherever you go.",
+            "benefit1": "PERFECTLY CARBONATED",
+            "benefit2": "BOLD LEMON LIME",
+            "benefit3": "SERVE ICE COLD",
+            "side1Title": "REFRESHING TASTE",
+            "side1Body": "Sharp lemon lime\nwith a crisp finish.",
+            "side2Title": "ENERGIZING FIZZ",
+            "side2Body": "Bubbles that energize\nyour every moment.",
+            "side3Title": "MADE TO CHILL",
+            "side3Body": "Whether it’s a party or\na break, Chillup fits in."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/brands/chillup-upright.webp",
+              "alt": "Chillup Lemon & Lime",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "scene": {
+              "src": "/assets/reference/chillup-podium-scene.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "productOverlay": {
+              "src": "/assets/brands/chillup-upright.webp",
+              "alt": "Chillup Lemon & Lime",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "story",
+          "visible": true,
+          "order": 1,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "moments",
+          "name": "The Chill Up Moment",
+          "fields": {
+            "heading": "THE CHILL UP MOMENT",
+            "body": "Made for your family. Made for your guests. Made for you.",
+            "gatheringTitle": "FOR EVERY GATHERING",
+            "gatheringBody": "Eid, a wedding, or a simple evening at home. Chill Up belongs on every table.",
+            "freshTitle": "FRESH TO THE LAST SIP",
+            "freshBody": "Crisp lemon-lime taste that stays fresh from the first sip to the last drop.",
+            "coolTitle": "COOL IN THE HEAT",
+            "coolBody": "After a long, hot day, nothing cools you down like an ice-cold Chill Up.",
+            "togetherTitle": "BETTER TOGETHER",
+            "togetherBody": "Family, friends and honored guests. Share a Chill Up and make the moment one to remember.",
+            "subtitle": "LIVE EVERY MOMENT. CHILL UP."
+          },
+          "media": {
+            "gathering": {
+              "src": "/assets/brands/chillup-gathering.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fresh": {
+              "src": "/assets/brands/chillup-fresh.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "cool": {
+              "src": "/assets/brands/chillup-cool.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "together": {
+              "src": "/assets/brands/chillup-together.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "cards",
+          "visible": true,
+          "order": 2,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "citrus",
+          "name": "Burst of Citrus",
+          "fields": {
+            "eyebrow": "BURST OF",
+            "heading": "CITRUS",
+            "body": "A refreshing splash of lemon and lime\nthat awakens your senses.",
+            "benefit1": "NO ARTIFICIAL\nCOLOURS",
+            "benefit1Body": "Only natural flavours",
+            "benefit2": "QUALITY\nINGREDIENTS",
+            "benefit2Body": "Selected with care",
+            "benefit3": "TRUSTED\nBRAND",
+            "benefit3Body": "Loved by thousands",
+            "benefit4": "RECYCLABLE\nCAN",
+            "benefit4Body": "Better for tomorrow",
+            "benefit5": "PERFECTLY\nCARBONATED",
+            "benefit5Body": "A crisp, refreshing taste"
+          },
+          "media": {
+            "background": {
+              "src": "/assets/brands/chillup-background.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "product": {
+              "src": "/assets/brands/chillup-can.webp",
+              "alt": "Chillup Lemon & Lime",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "scene": {
+              "src": "/assets/reference/chillup-citrus-scene.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "story",
+          "visible": true,
+          "order": 3,
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": true
+  },
+  {
+    "doc": {
+      "id": "orange-nectar",
+      "kind": "product",
+      "brand": "sippy",
+      "slug": "products/orange-nectar",
+      "name": "Orange Nectar",
+      "position": 9
+    },
+    "content": {
+      "title": "Orange Nectar",
+      "theme": "sippy",
+      "sections": [
+        {
+          "id": "hero",
+          "name": "Product presentation",
+          "fields": {
+            "heading": "Orange Nectar",
+            "flavour": "Orange",
+            "body": "Make a little room for orange nectar. A fruity pause for your everyday plans, from a quiet break to time with friends.",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/orange-nectar.webp",
+              "alt": "Sippy Orange Nectar",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/orange.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/orange-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "hero",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "details",
+          "name": "Product information",
+          "fields": {
+            "heading": "A moment for Orange",
+            "body": "Make a little room for orange nectar. A fruity pause for your everyday plans, from a quiet break to time with friends.",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {},
+          "layout": "details",
+          "visible": true,
+          "order": 1,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "flavour-notes",
+          "name": "Flavour and moments",
+          "layout": "benefits",
+          "order": 2,
+          "visible": true,
+          "fields": {
+            "heading": "Find your flavour moment",
+            "item1Title": "Orange",
+            "item1Body": "A familiar flavour with its own colourful character.",
+            "item2Title": "Take a pause",
+            "item2Body": "Make space for a break in your day.",
+            "item3Title": "Your own rhythm",
+            "item3Body": "Enjoy it your way, wherever the day takes you.",
+            "item4Title": "Share the moment",
+            "item4Body": "Bring a little more character to time together.",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/orange-nectar.webp",
+              "alt": "Sippy Orange Nectar",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/orange.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item1": {
+              "src": "/assets/orange.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item2": {
+              "src": "/assets/reference/benefit-ice.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item3": {
+              "src": "/assets/reference/benefit-leaf.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item4": {
+              "src": "/assets/reference/benefit-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "refreshment",
+          "name": "Your everyday moments",
+          "layout": "story",
+          "order": 3,
+          "visible": true,
+          "fields": {
+            "heading": "Orange, with a sunny side.",
+            "body": "Orange Nectar brings a splash of colour to the moments between your plans.",
+            "item1Title": "A pause between plans",
+            "item2Title": "Time with friends",
+            "item3Title": "A change of scene",
+            "item4Title": "A moment of your own",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/orange-nectar.webp",
+              "alt": "Sippy Orange Nectar",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/orange.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/orange-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "refreshmentArt": {
+              "src": "/assets/generated/orange-glass.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "splash": {
+              "src": "/assets/orange-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "every-day",
+          "name": "Make every day your own",
+          "layout": "story",
+          "order": 4,
+          "visible": true,
+          "fields": {
+            "heading": "Pour a brighter orange moment.",
+            "body": "There is more than one way to enjoy the day. Find your moment and make it yours.",
+            "item1Title": "Pick your moment",
+            "item2Title": "Find your favourite",
+            "item3Title": "Bring your own style",
+            "item4Title": "Enjoy the occasion",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/orange-nectar.webp",
+              "alt": "Sippy Orange Nectar",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/orange.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/orange-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "refreshmentArt": {
+              "src": "/assets/generated/orange-glass.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "splash": {
+              "src": "/assets/orange-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": true
+  },
+  {
+    "doc": {
+      "id": "peach-nectar",
+      "kind": "product",
+      "brand": "sippy",
+      "slug": "products/peach-nectar",
+      "name": "Peach Nectar",
+      "position": 10
+    },
+    "content": {
+      "title": "Peach Nectar",
+      "theme": "sippy",
+      "sections": [
+        {
+          "id": "hero",
+          "name": "Product presentation",
+          "fields": {
+            "heading": "Peach Nectar",
+            "flavour": "Peach",
+            "body": "Make a little room for peach nectar. A fruity pause for your everyday plans, from a quiet break to time with friends.",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/peach-nectar.webp",
+              "alt": "Sippy Peach Nectar",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/peach-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "hero",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "details",
+          "name": "Product information",
+          "fields": {
+            "heading": "A moment for Peach",
+            "body": "Make a little room for peach nectar. A fruity pause for your everyday plans, from a quiet break to time with friends.",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {},
+          "layout": "details",
+          "visible": true,
+          "order": 1,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "flavour-notes",
+          "name": "Flavour and moments",
+          "layout": "benefits",
+          "order": 2,
+          "visible": true,
+          "fields": {
+            "heading": "Find your flavour moment",
+            "item1Title": "Peach",
+            "item1Body": "A familiar flavour with its own colourful character.",
+            "item2Title": "Take a pause",
+            "item2Body": "Make space for a break in your day.",
+            "item3Title": "Your own rhythm",
+            "item3Body": "Enjoy it your way, wherever the day takes you.",
+            "item4Title": "Share the moment",
+            "item4Body": "Bring a little more character to time together.",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/peach-nectar.webp",
+              "alt": "Sippy Peach Nectar",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item1": {
+              "src": "/assets/generated/peach-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item2": {
+              "src": "/assets/reference/benefit-ice.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item3": {
+              "src": "/assets/reference/benefit-leaf.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item4": {
+              "src": "/assets/reference/benefit-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "refreshment",
+          "name": "Your everyday moments",
+          "layout": "story",
+          "order": 3,
+          "visible": true,
+          "fields": {
+            "heading": "Peach in full colour.",
+            "body": "Peach Nectar brings a splash of colour to the moments between your plans.",
+            "item1Title": "A pause between plans",
+            "item2Title": "Time with friends",
+            "item3Title": "A change of scene",
+            "item4Title": "A moment of your own",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/peach-nectar.webp",
+              "alt": "Sippy Peach Nectar",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/peach-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "refreshmentArt": {
+              "src": "/assets/generated/peach-glass.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "splash": {
+              "src": "/assets/orange-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "every-day",
+          "name": "Make every day your own",
+          "layout": "story",
+          "order": 4,
+          "visible": true,
+          "fields": {
+            "heading": "Make room for a peach moment.",
+            "body": "There is more than one way to enjoy the day. Find your moment and make it yours.",
+            "item1Title": "Pick your moment",
+            "item2Title": "Find your favourite",
+            "item3Title": "Bring your own style",
+            "item4Title": "Enjoy the occasion",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/peach-nectar.webp",
+              "alt": "Sippy Peach Nectar",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/peach-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "refreshmentArt": {
+              "src": "/assets/generated/peach-glass.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "splash": {
+              "src": "/assets/orange-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": true
+  },
+  {
+    "doc": {
+      "id": "tropical-nectar",
+      "kind": "product",
+      "brand": "sippy",
+      "slug": "products/tropical-nectar",
+      "name": "Tropical Nectar",
+      "position": 11
+    },
+    "content": {
+      "title": "Tropical Nectar",
+      "theme": "sippy",
+      "sections": [
+        {
+          "id": "hero",
+          "name": "Product presentation",
+          "fields": {
+            "heading": "Tropical Nectar",
+            "flavour": "Tropical",
+            "body": "Make a little room for tropical nectar. A fruity pause for your everyday plans, from a quiet break to time with friends.",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/tropical-nectar.webp",
+              "alt": "Sippy Tropical Nectar",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/tropical-nectar-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "hero",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "details",
+          "name": "Product information",
+          "fields": {
+            "heading": "A moment for Tropical",
+            "body": "Make a little room for tropical nectar. A fruity pause for your everyday plans, from a quiet break to time with friends.",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {},
+          "layout": "details",
+          "visible": true,
+          "order": 1,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "flavour-notes",
+          "name": "Flavour and moments",
+          "layout": "benefits",
+          "order": 2,
+          "visible": true,
+          "fields": {
+            "heading": "Find your flavour moment",
+            "item1Title": "Tropical",
+            "item1Body": "A familiar flavour with its own colourful character.",
+            "item2Title": "Take a pause",
+            "item2Body": "Make space for a break in your day.",
+            "item3Title": "Your own rhythm",
+            "item3Body": "Enjoy it your way, wherever the day takes you.",
+            "item4Title": "Share the moment",
+            "item4Body": "Bring a little more character to time together.",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/tropical-nectar.webp",
+              "alt": "Sippy Tropical Nectar",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item1": {
+              "src": "/assets/generated/tropical-nectar-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item2": {
+              "src": "/assets/reference/benefit-ice.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item3": {
+              "src": "/assets/reference/benefit-leaf.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item4": {
+              "src": "/assets/reference/benefit-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "refreshment",
+          "name": "Your everyday moments",
+          "layout": "story",
+          "order": 3,
+          "visible": true,
+          "fields": {
+            "heading": "A whole world of fruit.",
+            "body": "Tropical Nectar brings a splash of colour to the moments between your plans.",
+            "item1Title": "A pause between plans",
+            "item2Title": "Time with friends",
+            "item3Title": "A change of scene",
+            "item4Title": "A moment of your own",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/tropical-nectar.webp",
+              "alt": "Sippy Tropical Nectar",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/tropical-nectar-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "refreshmentArt": {
+              "src": "/assets/generated/tropical-nectar-glass.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "splash": {
+              "src": "/assets/orange-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "every-day",
+          "name": "Make every day your own",
+          "layout": "story",
+          "order": 4,
+          "visible": true,
+          "fields": {
+            "heading": "Bright fruit. Brilliant moments.",
+            "body": "There is more than one way to enjoy the day. Find your moment and make it yours.",
+            "item1Title": "Pick your moment",
+            "item2Title": "Find your favourite",
+            "item3Title": "Bring your own style",
+            "item4Title": "Enjoy the occasion",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/tropical-nectar.webp",
+              "alt": "Sippy Tropical Nectar",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/tropical-nectar-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "refreshmentArt": {
+              "src": "/assets/generated/tropical-nectar-glass.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "splash": {
+              "src": "/assets/orange-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": true
+  },
+  {
+    "doc": {
+      "id": "guava-nectar",
+      "kind": "product",
+      "brand": "sippy",
+      "slug": "products/guava-nectar",
+      "name": "Guava Nectar",
+      "position": 12
+    },
+    "content": {
+      "title": "Guava Nectar",
+      "theme": "sippy",
+      "sections": [
+        {
+          "id": "hero",
+          "name": "Product presentation",
+          "fields": {
+            "heading": "Guava Nectar",
+            "flavour": "Guava",
+            "body": "Sippy Guava Nectar brings the sweet, distinctive taste of guava to every sip. Smooth, fruity and refreshing."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/guava-nectar.webp",
+              "alt": "Sippy Guava Nectar",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/guava.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/guava-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "hero",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "details",
+          "name": "Product information",
+          "fields": {
+            "heading": "Bursting with Guava Goodness",
+            "body": "Sippy Guava Nectar brings the sweet, distinctive taste of guava to every sip. Smooth, fruity and refreshing.",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {},
+          "layout": "details",
+          "visible": true,
+          "order": 1,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "flavour-notes",
+          "name": "Flavour notes",
+          "fields": {
+            "item1Title": "Guava",
+            "item1Body": "Soft, sweet and rich in natural goodness.",
+            "item2Title": "Chilled",
+            "item2Body": "Best enjoyed cold for a crisp refresh.",
+            "item3Title": "Refreshing",
+            "item3Body": "Light and fruity for everyday moments.",
+            "item4Title": "Flavour",
+            "item4Body": "A fruity taste made to be enjoyed."
+          },
+          "media": {
+            "fruit": {
+              "src": "/assets/guava.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item1": {
+              "src": "/assets/guava.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item2": {
+              "src": "/assets/reference/benefit-ice.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item3": {
+              "src": "/assets/reference/benefit-leaf.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item4": {
+              "src": "/assets/reference/benefit-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "benefits",
+          "visible": true,
+          "order": 2,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "refreshment",
+          "name": "Your everyday moments",
+          "layout": "story",
+          "order": 3,
+          "visible": true,
+          "fields": {
+            "heading": "Go your own guava way.",
+            "body": "Guava Nectar brings a splash of colour to the moments between your plans.",
+            "item1Title": "A pause between plans",
+            "item2Title": "Time with friends",
+            "item3Title": "A change of scene",
+            "item4Title": "A moment of your own",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/guava-nectar.webp",
+              "alt": "Sippy Guava Nectar",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/guava.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/guava-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "refreshmentArt": {
+              "src": "/assets/generated/guava-glass.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "splash": {
+              "src": "/assets/orange-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "every-day",
+          "name": "Make every day your own",
+          "layout": "story",
+          "order": 4,
+          "visible": true,
+          "fields": {
+            "heading": "A little guava. A great little pause.",
+            "body": "There is more than one way to enjoy the day. Find your moment and make it yours.",
+            "item1Title": "Pick your moment",
+            "item2Title": "Find your favourite",
+            "item3Title": "Bring your own style",
+            "item4Title": "Enjoy the occasion",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/guava-nectar.webp",
+              "alt": "Sippy Guava Nectar",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/guava.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/guava-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "refreshmentArt": {
+              "src": "/assets/generated/guava-glass.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "splash": {
+              "src": "/assets/orange-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": true
+  },
+  {
+    "doc": {
+      "id": "mango-nectar",
+      "kind": "product",
+      "brand": "sippy",
+      "slug": "products/mango-nectar",
+      "name": "Chaunsa Mango Nectar",
+      "position": 13
+    },
+    "content": {
+      "title": "Chaunsa Mango Nectar",
+      "theme": "sippy",
+      "sections": [
+        {
+          "id": "hero",
+          "name": "Product presentation",
+          "fields": {
+            "heading": "Chaunsa Mango Nectar",
+            "flavour": "CHAUNSA",
+            "body": "Sippy Mango Nectar brings the rich, tropical taste of mango to every sip. Smooth, fruity and refreshing."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/reference/mango-pack.webp",
+              "alt": "Sippy Chaunsa Mango Nectar",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/reference/mango-round.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit1": {
+              "src": "/assets/reference/mango-round.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit2": {
+              "src": "/assets/reference/mango-round.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit3": {
+              "src": "/assets/reference/mango-round.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/mango-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "hero",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "details",
+          "name": "Product information",
+          "fields": {
+            "heading": "Bursting with Mango Goodness",
+            "body": "Sippy Mango Nectar brings the rich, tropical taste of mango to every sip. Smooth, fruity and refreshing.",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {},
+          "layout": "details",
+          "visible": true,
+          "order": 1,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "flavour-notes",
+          "name": "Flavour notes",
+          "fields": {
+            "item1Title": "Mango",
+            "item1Body": "Soft, sweet and rich in natural goodness.",
+            "item2Title": "Chilled",
+            "item2Body": "Best enjoyed cold for a crisp refresh.",
+            "item3Title": "Refreshing",
+            "item3Body": "Light and fruity for everyday moments.",
+            "item4Title": "Flavour",
+            "item4Body": "A fruity taste made to be enjoyed."
+          },
+          "media": {
+            "fruit": {
+              "src": "/assets/mango-cut.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item1": {
+              "src": "/assets/reference/benefit-mango.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item2": {
+              "src": "/assets/reference/benefit-ice.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item3": {
+              "src": "/assets/reference/benefit-leaf.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item4": {
+              "src": "/assets/reference/benefit-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "benefits",
+          "visible": true,
+          "order": 2,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "refreshment",
+          "name": "Refreshment that fits your life",
+          "fields": {
+            "heading": "Refreshment.\nThat Fits Your Life",
+            "item1Title": "Perfect for any time of the day",
+            "item2Title": "Great mango taste the whole family loves",
+            "item3Title": "On-the-go convenience",
+            "item4Title": "Less sugar, full mango taste"
+          },
+          "media": {
+            "product": {
+              "src": "/assets/mango-nectar.webp",
+              "alt": "Sippy Chaunsa Mango Nectar",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/mango-cut.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "scene": {
+              "src": "/assets/reference/mango-life-scene.webp",
+              "alt": "Mango nectar with mangoes, ice and leaves",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "story",
+          "visible": true,
+          "order": 3,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "every-day",
+          "name": "Good for every day",
+          "fields": {
+            "heading": "Good for You.\nGood for Every Day.",
+            "item1Title": "Real Fruit Goodness",
+            "item2Title": "No Artificial Additives",
+            "item3Title": "Refreshing & Light",
+            "item4Title": "Hydrating & Energizing",
+            "item5Title": "200 ml Convenient Pack"
+          },
+          "media": {
+            "fruit": {
+              "src": "/assets/mango-cut.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "scene": {
+              "src": "/assets/reference/mango-daily-scene.webp",
+              "alt": "Mango juice glass with fresh mangoes",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "story",
+          "visible": true,
+          "order": 4,
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": true
+  },
+  {
+    "doc": {
+      "id": "apple-drink",
+      "kind": "product",
+      "brand": "sippy",
+      "slug": "products/apple-drink",
+      "name": "Apple Fruit Drink",
+      "position": 14
+    },
+    "content": {
+      "title": "Apple Fruit Drink",
+      "theme": "sippy",
+      "sections": [
+        {
+          "id": "hero",
+          "name": "Product presentation",
+          "fields": {
+            "heading": "Apple Fruit Drink",
+            "flavour": "Apple",
+            "body": "Sippy Apple Fruit Drink brings the delicious taste of apple to every sip. Light, fruity and refreshing."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/apple-drink.webp",
+              "alt": "Sippy Apple Fruit Drink",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/apple.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/apple-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "hero",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "details",
+          "name": "Product information",
+          "fields": {
+            "heading": "Bursting with Apple Goodness",
+            "body": "Sippy Apple Fruit Drink brings the delicious taste of apple to every sip. Light, fruity and refreshing.",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {},
+          "layout": "details",
+          "visible": true,
+          "order": 1,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "flavour-notes",
+          "name": "Flavour notes",
+          "fields": {
+            "item1Title": "Apple",
+            "item1Body": "Soft, sweet and rich in natural goodness.",
+            "item2Title": "Chilled",
+            "item2Body": "Best enjoyed cold for a crisp refresh.",
+            "item3Title": "Refreshing",
+            "item3Body": "Light and fruity for everyday moments.",
+            "item4Title": "Flavour",
+            "item4Body": "A fruity taste made to be enjoyed."
+          },
+          "media": {
+            "fruit": {
+              "src": "/assets/apple.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item1": {
+              "src": "/assets/apple.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item2": {
+              "src": "/assets/reference/benefit-ice.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item3": {
+              "src": "/assets/reference/benefit-leaf.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item4": {
+              "src": "/assets/reference/benefit-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "benefits",
+          "visible": true,
+          "order": 2,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "refreshment",
+          "name": "Your everyday moments",
+          "layout": "story",
+          "order": 3,
+          "visible": true,
+          "fields": {
+            "heading": "Apple, with a fresh outlook.",
+            "body": "Apple Fruit Drink brings a splash of colour to the moments between your plans.",
+            "item1Title": "A pause between plans",
+            "item2Title": "Time with friends",
+            "item3Title": "A change of scene",
+            "item4Title": "A moment of your own",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/apple-drink.webp",
+              "alt": "Sippy Apple Fruit Drink",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/apple.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/apple-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "refreshmentArt": {
+              "src": "/assets/generated/apple-glass.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "splash": {
+              "src": "/assets/orange-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "every-day",
+          "name": "Make every day your own",
+          "layout": "story",
+          "order": 4,
+          "visible": true,
+          "fields": {
+            "heading": "Turn the page. Take an apple break.",
+            "body": "There is more than one way to enjoy the day. Find your moment and make it yours.",
+            "item1Title": "Pick your moment",
+            "item2Title": "Find your favourite",
+            "item3Title": "Bring your own style",
+            "item4Title": "Enjoy the occasion",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/apple-drink.webp",
+              "alt": "Sippy Apple Fruit Drink",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/apple.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/apple-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "refreshmentArt": {
+              "src": "/assets/generated/apple-glass.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "splash": {
+              "src": "/assets/orange-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": true
+  },
+  {
+    "doc": {
+      "id": "mango-drink",
+      "kind": "product",
+      "brand": "sippy",
+      "slug": "products/mango-drink",
+      "name": "Mango Fruit Drink",
+      "position": 15
+    },
+    "content": {
+      "title": "Mango Fruit Drink",
+      "theme": "sippy",
+      "sections": [
+        {
+          "id": "hero",
+          "name": "Product presentation",
+          "fields": {
+            "heading": "Mango Fruit Drink",
+            "flavour": "Mango",
+            "body": "Make a little room for mango fruit drink. A fruity pause for your everyday plans, from a quiet break to time with friends.",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/mango-drink.webp",
+              "alt": "Sippy Mango Fruit Drink",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/mango-cut.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/mango-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "hero",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "details",
+          "name": "Product information",
+          "fields": {
+            "heading": "A moment for Mango",
+            "body": "Make a little room for mango fruit drink. A fruity pause for your everyday plans, from a quiet break to time with friends.",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {},
+          "layout": "details",
+          "visible": true,
+          "order": 1,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "flavour-notes",
+          "name": "Flavour and moments",
+          "layout": "benefits",
+          "order": 2,
+          "visible": true,
+          "fields": {
+            "heading": "Find your flavour moment",
+            "item1Title": "Mango",
+            "item1Body": "A familiar flavour with its own colourful character.",
+            "item2Title": "Take a pause",
+            "item2Body": "Make space for a break in your day.",
+            "item3Title": "Your own rhythm",
+            "item3Body": "Enjoy it your way, wherever the day takes you.",
+            "item4Title": "Share the moment",
+            "item4Body": "Bring a little more character to time together.",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/mango-drink.webp",
+              "alt": "Sippy Mango Fruit Drink",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/mango-cut.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item1": {
+              "src": "/assets/mango-cut.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item2": {
+              "src": "/assets/reference/benefit-ice.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item3": {
+              "src": "/assets/reference/benefit-leaf.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item4": {
+              "src": "/assets/reference/benefit-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "refreshment",
+          "name": "Your everyday moments",
+          "layout": "story",
+          "order": 3,
+          "visible": true,
+          "fields": {
+            "heading": "Mango made for your moment.",
+            "body": "Mango Fruit Drink brings a splash of colour to the moments between your plans.",
+            "item1Title": "A pause between plans",
+            "item2Title": "Time with friends",
+            "item3Title": "A change of scene",
+            "item4Title": "A moment of your own",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/mango-drink.webp",
+              "alt": "Sippy Mango Fruit Drink",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/mango-cut.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/mango-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "refreshmentArt": {
+              "src": "/assets/generated/mango-glass.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "splash": {
+              "src": "/assets/orange-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "every-day",
+          "name": "Make every day your own",
+          "layout": "story",
+          "order": 4,
+          "visible": true,
+          "fields": {
+            "heading": "Bring a little mango to the day.",
+            "body": "There is more than one way to enjoy the day. Find your moment and make it yours.",
+            "item1Title": "Pick your moment",
+            "item2Title": "Find your favourite",
+            "item3Title": "Bring your own style",
+            "item4Title": "Enjoy the occasion",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/mango-drink.webp",
+              "alt": "Sippy Mango Fruit Drink",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/mango-cut.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/mango-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "refreshmentArt": {
+              "src": "/assets/generated/mango-glass.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "splash": {
+              "src": "/assets/orange-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": true
+  },
+  {
+    "doc": {
+      "id": "colada-drink",
+      "kind": "product",
+      "brand": "sippy",
+      "slug": "products/colada-drink",
+      "name": "Mango Colada Fruit Drink",
+      "position": 16
+    },
+    "content": {
+      "title": "Mango Colada Fruit Drink",
+      "theme": "sippy",
+      "sections": [
+        {
+          "id": "hero",
+          "name": "Product presentation",
+          "fields": {
+            "heading": "Mango Colada Fruit Drink",
+            "flavour": "Mango Colada",
+            "body": "Make a little room for mango colada fruit drink. A fruity pause for your everyday plans, from a quiet break to time with friends.",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/colada-drink.webp",
+              "alt": "Sippy Mango Colada Fruit Drink",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/mango-cut.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/colada-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "hero",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "details",
+          "name": "Product information",
+          "fields": {
+            "heading": "A moment for Mango Colada",
+            "body": "Make a little room for mango colada fruit drink. A fruity pause for your everyday plans, from a quiet break to time with friends.",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {},
+          "layout": "details",
+          "visible": true,
+          "order": 1,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "flavour-notes",
+          "name": "Flavour and moments",
+          "layout": "benefits",
+          "order": 2,
+          "visible": true,
+          "fields": {
+            "heading": "Find your flavour moment",
+            "item1Title": "Mango Colada",
+            "item1Body": "A familiar flavour with its own colourful character.",
+            "item2Title": "Take a pause",
+            "item2Body": "Make space for a break in your day.",
+            "item3Title": "Your own rhythm",
+            "item3Body": "Enjoy it your way, wherever the day takes you.",
+            "item4Title": "Share the moment",
+            "item4Body": "Bring a little more character to time together.",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/colada-drink.webp",
+              "alt": "Sippy Mango Colada Fruit Drink",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/mango-cut.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item1": {
+              "src": "/assets/mango-cut.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item2": {
+              "src": "/assets/reference/benefit-ice.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item3": {
+              "src": "/assets/reference/benefit-leaf.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item4": {
+              "src": "/assets/reference/benefit-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "refreshment",
+          "name": "Your everyday moments",
+          "layout": "story",
+          "order": 3,
+          "visible": true,
+          "fields": {
+            "heading": "Mango meets the colada mood.",
+            "body": "Mango Colada Fruit Drink brings a splash of colour to the moments between your plans.",
+            "item1Title": "A pause between plans",
+            "item2Title": "Time with friends",
+            "item3Title": "A change of scene",
+            "item4Title": "A moment of your own",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/colada-drink.webp",
+              "alt": "Sippy Mango Colada Fruit Drink",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/mango-cut.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/colada-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "refreshmentArt": {
+              "src": "/assets/generated/colada-glass.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "splash": {
+              "src": "/assets/orange-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "every-day",
+          "name": "Make every day your own",
+          "layout": "story",
+          "order": 4,
+          "visible": true,
+          "fields": {
+            "heading": "A tropical twist on your day.",
+            "body": "There is more than one way to enjoy the day. Find your moment and make it yours.",
+            "item1Title": "Pick your moment",
+            "item2Title": "Find your favourite",
+            "item3Title": "Bring your own style",
+            "item4Title": "Enjoy the occasion",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/colada-drink.webp",
+              "alt": "Sippy Mango Colada Fruit Drink",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/mango-cut.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/colada-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "refreshmentArt": {
+              "src": "/assets/generated/colada-glass.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "splash": {
+              "src": "/assets/orange-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": true
+  },
+  {
+    "doc": {
+      "id": "tropical-drink",
+      "kind": "product",
+      "brand": "sippy",
+      "slug": "products/tropical-drink",
+      "name": "Tropical Fruit Drink",
+      "position": 17
+    },
+    "content": {
+      "title": "Tropical Fruit Drink",
+      "theme": "sippy",
+      "sections": [
+        {
+          "id": "hero",
+          "name": "Product presentation",
+          "fields": {
+            "heading": "Tropical Fruit Drink",
+            "flavour": "Tropical",
+            "body": "Sippy Tropical Fruit Drink brings together the goodness of tropical fruits in every sip. Light, refreshing, and full of flavor."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/tropical-drink.webp",
+              "alt": "Sippy Tropical Fruit Drink",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/mango-cut.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/tropical-drink-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "hero",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "details",
+          "name": "Product information",
+          "fields": {
+            "heading": "Bursting with Tropical Goodness",
+            "body": "Sippy Tropical Fruit Drink brings together the goodness of tropical fruits in every sip. Light, refreshing, and full of flavor.",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {},
+          "layout": "details",
+          "visible": true,
+          "order": 1,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "flavour-notes",
+          "name": "Flavour notes",
+          "fields": {
+            "item1Title": "Guava",
+            "item1Body": "Soft, sweet and rich in natural goodness.",
+            "item2Title": "Mango",
+            "item2Body": "Tropical sweetness that refreshes",
+            "item3Title": "Orange",
+            "item3Body": "Zesty and juicy for that citrus punch",
+            "item4Title": "And More",
+            "item4Body": "A perfect blend of tropical flavours"
+          },
+          "media": {
+            "fruit": {
+              "src": "/assets/mango-cut.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item1": {
+              "src": "/assets/guava.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item2": {
+              "src": "/assets/mango-top.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item3": {
+              "src": "/assets/orange.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item4": {
+              "src": "/assets/reference/benefit-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "benefits",
+          "visible": true,
+          "order": 2,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "refreshment",
+          "name": "Your everyday moments",
+          "layout": "story",
+          "order": 3,
+          "visible": true,
+          "fields": {
+            "heading": "Let your tropical side out.",
+            "body": "Tropical Fruit Drink brings a splash of colour to the moments between your plans.",
+            "item1Title": "A pause between plans",
+            "item2Title": "Time with friends",
+            "item3Title": "A change of scene",
+            "item4Title": "A moment of your own",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/tropical-drink.webp",
+              "alt": "Sippy Tropical Fruit Drink",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/mango-cut.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/tropical-drink-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "refreshmentArt": {
+              "src": "/assets/generated/tropical-drink-glass.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "splash": {
+              "src": "/assets/orange-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "every-day",
+          "name": "Make every day your own",
+          "layout": "story",
+          "order": 4,
+          "visible": true,
+          "fields": {
+            "heading": "A colourful escape, one sip away.",
+            "body": "There is more than one way to enjoy the day. Find your moment and make it yours.",
+            "item1Title": "Pick your moment",
+            "item2Title": "Find your favourite",
+            "item3Title": "Bring your own style",
+            "item4Title": "Enjoy the occasion",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/tropical-drink.webp",
+              "alt": "Sippy Tropical Fruit Drink",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruit": {
+              "src": "/assets/mango-cut.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "fruitComposition": {
+              "src": "/assets/generated/tropical-drink-fruit.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "refreshmentArt": {
+              "src": "/assets/generated/tropical-drink-glass.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "splash": {
+              "src": "/assets/orange-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": true
+  },
+  {
+    "doc": {
+      "id": "milano-classic",
+      "kind": "product",
+      "brand": "milano",
+      "slug": "products/milano-classic",
+      "name": "Milano Classic",
+      "position": 18
+    },
+    "content": {
+      "title": "Milano Classic",
+      "theme": "milano",
+      "sections": [
+        {
+          "id": "hero",
+          "name": "Product presentation",
+          "fields": {
+            "heading": "CLASSIC ENERGY",
+            "flavour": "CLASSIC",
+            "body": "A bold blend that delivers powerful energy, sharpens focus and keeps you unstoppable."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/brands/milano-can.webp",
+              "alt": "Milano Classic",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "hero",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "flavour-notes",
+          "name": "Flavour and moments",
+          "layout": "benefits",
+          "order": 2,
+          "visible": true,
+          "fields": {
+            "heading": "Make the moment yours",
+            "item1Title": "CLASSIC",
+            "item1Body": "An unmistakable look for your kind of occasion.",
+            "item2Title": "Take a pause",
+            "item2Body": "Make space for a break in your day.",
+            "item3Title": "Your own rhythm",
+            "item3Body": "Enjoy it your way, wherever the day takes you.",
+            "item4Title": "Share the moment",
+            "item4Body": "Bring a little more character to time together.",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/brands/milano-can.webp",
+              "alt": "Milano Classic",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item1": {
+              "src": "/assets/brands/milano-can.webp",
+              "alt": "Milano Classic",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item2": {
+              "src": "/assets/reference/benefit-ice.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item3": {
+              "src": "/assets/reference/benefit-leaf.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item4": {
+              "src": "/assets/reference/benefit-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "refreshment",
+          "name": "Your everyday moments",
+          "layout": "story",
+          "order": 3,
+          "visible": true,
+          "fields": {
+            "heading": "Classic character. Your own rhythm.",
+            "body": "From a change of scene to time with your favourite people, make the occasion your own.",
+            "item1Title": "A pause between plans",
+            "item2Title": "Time with friends",
+            "item3Title": "A change of scene",
+            "item4Title": "A moment of your own",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/brands/milano-can.webp",
+              "alt": "Milano Classic",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "every-day",
+          "name": "Make every day your own",
+          "layout": "story",
+          "order": 4,
+          "visible": true,
+          "fields": {
+            "heading": "Make your next moment Milano.",
+            "body": "There is more than one way to enjoy the day. Find your moment and make it yours.",
+            "item1Title": "Pick your moment",
+            "item2Title": "Find your favourite",
+            "item3Title": "Bring your own style",
+            "item4Title": "Enjoy the occasion",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/brands/milano-can.webp",
+              "alt": "Milano Classic",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": true
+  },
+  {
+    "doc": {
+      "id": "chillup-lemon-lime",
+      "kind": "product",
+      "brand": "chillup",
+      "slug": "products/chillup-lemon-lime",
+      "name": "Lemon & Lime",
+      "position": 19
+    },
+    "content": {
+      "title": "Chillup Lemon & Lime",
+      "theme": "chillup",
+      "sections": [
+        {
+          "id": "hero",
+          "name": "Product presentation",
+          "fields": {
+            "heading": "LEMON & LIME",
+            "flavour": "LEMON & LIME",
+            "body": "Bold lemon lime. Perfectly carbonated. Made to keep you cool, wherever you go."
+          },
+          "media": {
+            "background": {
+              "src": "/assets/brands/chillup-background.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "product": {
+              "src": "/assets/brands/chillup-can.webp",
+              "alt": "Chillup Lemon & Lime",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "layout": "hero",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "flavour-notes",
+          "name": "Flavour and moments",
+          "layout": "benefits",
+          "order": 2,
+          "visible": true,
+          "fields": {
+            "heading": "Make the moment yours",
+            "item1Title": "LEMON & LIME",
+            "item1Body": "An unmistakable look for your kind of occasion.",
+            "item2Title": "Take a pause",
+            "item2Body": "Make space for a break in your day.",
+            "item3Title": "Your own rhythm",
+            "item3Body": "Enjoy it your way, wherever the day takes you.",
+            "item4Title": "Share the moment",
+            "item4Body": "Bring a little more character to time together.",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/brands/chillup-can.webp",
+              "alt": "Chillup Lemon & Lime",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item1": {
+              "src": "/assets/brands/chillup-can.webp",
+              "alt": "Chillup Lemon & Lime",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item2": {
+              "src": "/assets/reference/benefit-ice.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item3": {
+              "src": "/assets/reference/benefit-leaf.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            },
+            "item4": {
+              "src": "/assets/reference/benefit-splash.webp",
+              "alt": "",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "refreshment",
+          "name": "Your everyday moments",
+          "layout": "story",
+          "order": 3,
+          "visible": true,
+          "fields": {
+            "heading": "Lemon, lime and a moment to unwind.",
+            "body": "From a change of scene to time with your favourite people, make the occasion your own.",
+            "item1Title": "A pause between plans",
+            "item2Title": "Time with friends",
+            "item3Title": "A change of scene",
+            "item4Title": "A moment of your own",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/brands/chillup-can.webp",
+              "alt": "Chillup Lemon & Lime",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        },
+        {
+          "id": "every-day",
+          "name": "Make every day your own",
+          "layout": "story",
+          "order": 4,
+          "visible": true,
+          "fields": {
+            "heading": "Bring on the Chillup moment.",
+            "body": "There is more than one way to enjoy the day. Find your moment and make it yours.",
+            "item1Title": "Pick your moment",
+            "item2Title": "Find your favourite",
+            "item3Title": "Bring your own style",
+            "item4Title": "Enjoy the occasion",
+            "editorNote": "Creative copy proposal — review wording before public launch. Ingredients, nutrition and health claims have not been added or verified."
+          },
+          "media": {
+            "product": {
+              "src": "/assets/brands/chillup-can.webp",
+              "alt": "Chillup Lemon & Lime",
+              "fit": "contain",
+              "x": 50,
+              "y": 50
+            }
+          },
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": true
+  },
+  {
+    "doc": {
+      "id": "contact",
+      "kind": "page",
+      "brand": null,
+      "slug": "contact",
+      "name": "Contact",
+      "position": 20
+    },
+    "content": {
+      "title": "Contact",
+      "theme": "neutral",
+      "sections": [
+        {
+          "id": "details",
+          "name": "Approved content",
+          "fields": {
+            "heading": "Contact",
+            "body": ""
+          },
+          "media": {},
+          "layout": "details",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": false
+  },
+  {
+    "doc": {
+      "id": "faq",
+      "kind": "page",
+      "brand": null,
+      "slug": "faq",
+      "name": "FAQ",
+      "position": 21
+    },
+    "content": {
+      "title": "FAQ",
+      "theme": "neutral",
+      "sections": [
+        {
+          "id": "details",
+          "name": "Approved content",
+          "fields": {
+            "heading": "FAQ",
+            "body": ""
+          },
+          "media": {},
+          "layout": "details",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": false
+  },
+  {
+    "doc": {
+      "id": "terms",
+      "kind": "page",
+      "brand": null,
+      "slug": "terms",
+      "name": "Terms & Conditions",
+      "position": 22
+    },
+    "content": {
+      "title": "Terms & Conditions",
+      "theme": "neutral",
+      "sections": [
+        {
+          "id": "details",
+          "name": "Approved content",
+          "fields": {
+            "heading": "Terms & Conditions",
+            "body": ""
+          },
+          "media": {},
+          "layout": "details",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": false
+  },
+  {
+    "doc": {
+      "id": "careers",
+      "kind": "page",
+      "brand": null,
+      "slug": "careers",
+      "name": "Careers",
+      "position": 23
+    },
+    "content": {
+      "title": "Careers",
+      "theme": "neutral",
+      "sections": [
+        {
+          "id": "details",
+          "name": "Approved content",
+          "fields": {
+            "heading": "Careers",
+            "body": ""
+          },
+          "media": {},
+          "layout": "details",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": false
+  },
+  {
+    "doc": {
+      "id": "offices",
+      "kind": "page",
+      "brand": null,
+      "slug": "offices",
+      "name": "Offices",
+      "position": 24
+    },
+    "content": {
+      "title": "Offices",
+      "theme": "neutral",
+      "sections": [
+        {
+          "id": "details",
+          "name": "Approved content",
+          "fields": {
+            "heading": "Offices",
+            "body": ""
+          },
+          "media": {},
+          "layout": "details",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": false
+  },
+  {
+    "doc": {
+      "id": "regulations",
+      "kind": "page",
+      "brand": null,
+      "slug": "regulations",
+      "name": "Regulations",
+      "position": 25
+    },
+    "content": {
+      "title": "Regulations",
+      "theme": "neutral",
+      "sections": [
+        {
+          "id": "details",
+          "name": "Approved content",
+          "fields": {
+            "heading": "Regulations",
+            "body": ""
+          },
+          "media": {},
+          "layout": "details",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": false
+  },
+  {
+    "doc": {
+      "id": "certifications",
+      "kind": "page",
+      "brand": null,
+      "slug": "certifications",
+      "name": "Certifications",
+      "position": 26
+    },
+    "content": {
+      "title": "Certifications",
+      "theme": "neutral",
+      "sections": [
+        {
+          "id": "details",
+          "name": "Approved content",
+          "fields": {
+            "heading": "Certifications",
+            "body": ""
+          },
+          "media": {},
+          "layout": "details",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": false
+  },
+  {
+    "doc": {
+      "id": "permissions",
+      "kind": "page",
+      "brand": null,
+      "slug": "permissions",
+      "name": "Permissions",
+      "position": 27
+    },
+    "content": {
+      "title": "Permissions",
+      "theme": "neutral",
+      "sections": [
+        {
+          "id": "details",
+          "name": "Approved content",
+          "fields": {
+            "heading": "Permissions",
+            "body": ""
+          },
+          "media": {},
+          "layout": "details",
+          "visible": true,
+          "order": 0,
+          "typography": {},
+          "elementTypography": {}
+        }
+      ],
+      "description": "",
+      "visible": true,
+      "typography": {}
+    },
+    "publish": false
+  }
+]

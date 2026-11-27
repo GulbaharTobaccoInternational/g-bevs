@@ -1,0 +1,35 @@
+{
+  "mode": "built-in",
+  "backgrounds": [
+    {
+      "id": "group",
+      "path": "/Users/marketing/Downloads/G-Bevs Website/sippy-homepage/source-assets/reconstructed/group-textless.png",
+      "prompt": "Use case: precise-object-edit. Create a very wide 3:1 panoramic environmental background extension for the supplied three-panel beverage website artwork. Preserve its photographic design language and continuous diagonal neon green separators. Left panel golden sunlit mango orchard and rustic wood floor; middle panel dark green nightclub laser lights and wet green reflective floor; right panel dark blue and gold energetic city rays and amber splash. Remove ALL cartons, cans, packaging, logos and printed words, leaving only the orchard, fruit near lower left edges, nightclub/city environments and splashes. Extend these environmental textures naturally to left and right to make a 3:1 panorama with coherent perspective, same lighting and restrained near-black upper regions. It will sit behind the unchanged original centered artwork. No product containers or brands, no text, no symbols, no interface, no border. Keep original diagonal angle; avoid entirely redesigning the scenery."
+    },
+    {
+      "id": "chillup",
+      "path": "/Users/marketing/Downloads/G-Bevs Website/sippy-homepage/source-assets/reconstructed/chillup-hero-textless.png",
+      "prompt": "Use case: precise-object-edit. Extend the supplied dark green laser-lit beverage scene into a seamless very wide 3:1 panoramic BACKGROUND ONLY for widescreen website side bands. Retain lighting palette, wet reflective green floor, lime juice splash and sparse lime wedges. Remove the can entirely and remove all icons/dividers; no products, containers, words, logos, symbols or interface. Extend green lasers and reflections to both sides naturally, with ample dark negative space on left. Same photographic design language, same floor horizon and perspective. The unchanged supplied original image will be layered over the center, so make the extended left and right scenery very compatible rather than creating a new hero. Landscape 3:1."
+    },
+    {
+      "id": "milano",
+      "path": "/Users/marketing/Downloads/G-Bevs Website/sippy-homepage/source-assets/reconstructed/milano-hero-textless.png",
+      "prompt": "Use case: precise-object-edit. Create a seamless very wide 3:1 panoramic BACKGROUND ONLY extending the supplied black and gold energy beverage artwork. Remove can entirely, remove all icons, dividers and text marks. Preserve original dark futuristic perspective, gold orange light streaks radiating from right-center, subtle reflective gold mist. Extend this scene naturally to left and right, same lighting and sharp photographic quality, left side remains darker for live HTML text. Absolutely no cans, bottles, packaging, words, logos or symbols, no black rectangular painted patches or arbitrary bars. The unchanged original center artwork will be layered on top; this background provides compatible environmental side extensions. Landscape 3:1."
+    }
+  ],
+  "fruit": [
+    {
+      "id": "peach-single",
+      "prompt": "Use case: product-mockup. Asset type: individual floating fruit cutout for a minimalist beverage website slider. Exactly ONE realistic ripe peach with a tiny green leaf, whole rounded peach, velvety golden red skin with a few tiny fresh condensation droplets. No other fruit, no surface, no shadow backdrop, no ice, no pile, no carton, no words. Studio photograph, crisp premium realistic isolated fruit, fills 80 percent square canvas. Genuine transparent alpha background. Front three-quarter angle."
+    },
+    {
+      "id": "green-apple-single",
+      "prompt": "Use case: product-mockup. Asset type: individual floating fruit cutout for a minimalist mixed-fruit nectar website slider. Exactly ONE realistic fresh bright green apple with a short stem and one tiny green leaf, fresh natural condensation, Granny Smith green skin. No peach, no other fruit, no surface, no ice, no piles, no packaging or words. Photorealistic studio photography, crisp premium realistic isolated apple fills 80 percent square canvas, front three-quarter angle. Genuine transparent alpha background."
+    },
+    {
+      "id": "coconut-single",
+      "prompt": "Use case: product-mockup. Asset type: single floating fruit element cutout for a minimalist mango colada beverage website slider. Exactly ONE freshly opened half coconut, fibrous brown shell and smooth white flesh clearly visible, front three-quarter angle. No other fruits, no piles, no surface, no drink, no ice, no packaging or words. Photorealistic crisp premium studio photography, isolated single coconut half fills 75 percent square canvas. Genuine transparent alpha background."
+    }
+  ],
+  "splash": "Use case: precise-object-edit. Asset type: continuous fruit juice splash ribbon for existing premium beverage website. Edit target supplied red splash. Reconstruct at high sharp resolution as a wide horizontal 3:1 image, same realistic strawberry-coral red liquid, smooth glossy highlights, fine suspended spray droplets, a broad thin stream entering from outside the LEFT edge then dipping gracefully near the lower center and curling UP at the RIGHT with a sculptural liquid arc like the reference. The liquid continues beyond BOTH canvas left and right edges so there are no hard cut ends visible inside the ribbon. Most upper-left and upper-center are empty real transparent alpha for live HTML text. Photorealistic frozen high-speed studio juice photography, beautiful translucency, natural liquid physics. Match supplied original hue and shape closely; no fruit, no containers, no text, no symbols, no floor, no background colour or checkerboard. True transparent alpha background."
+}

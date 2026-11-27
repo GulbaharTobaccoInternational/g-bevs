@@ -1,0 +1,36 @@
+src/components/site/ContentContext.tsx:62:      ? `clamp(${Math.min(t.size, 24)}px, calc(${t.size / 12} * var(--site-unit, 12px)), ${t.size}px)`
+src/app/brand-footer.css:9:  max-width: none;
+src/app/brand-footer.css:112:@media (max-width: 900px) {
+src/app/brand-footer.css:129:@media (max-width: 600px) {
+src/components/sippy/EdgeArtwork.tsx:24:          "--edge-fluid-height": `calc(${height / 12} * var(--site-unit))`,
+src/components/sippy/EdgeArtwork.tsx:26:          "--edge-fluid-width": `calc(${width / 12} * var(--site-unit))`,
+src/app/website-shell.css:8:  --site-unit: min(1vw, 12px);
+src/app/website-shell.css:21:  max-width: var(--approved-site-width);
+src/app/brand-reference.css:62:  max-width: none;
+src/app/brand-reference.css:79:  max-width: calc(15 * var(--site-unit));
+src/app/brand-reference.css:85:  max-width: calc(22 * var(--site-unit));
+src/app/brand-reference.css:120:  width: min(285px, calc(calc(100 * var(--site-unit)) - 32px));
+src/app/brand-reference.css:251:  max-width: 100%;
+src/app/brand-reference.css:268:  transform: rotate(-5deg) skew(-7deg);
+src/app/brand-reference.css:312:  transform: skew(-6deg);
+src/app/brand-reference.css:376:  transform: skew(-7deg);
+src/app/brand-reference.css:443:  max-width: 34cqw;
+src/app/brand-reference.css:447:  max-width: 32cqw;
+src/app/brand-reference.css:600:  transform: none;
+src/app/brand-reference.css:767:  max-width: none;
+src/app/brand-reference.css:821:  transform: rotate(-12deg) skew(-12deg);
+src/app/brand-reference.css:898:@media (max-width: 1050px) and (min-width: 701px) {
+src/app/brand-reference.css:945:@media (max-width: 900px) and (min-width: 701px) {
+src/app/brand-reference.css:956:@media (max-width: 700px) {
+src/app/brand-reference.css:968:    max-width: none;
+src/app/brand-reference.css:973:    max-width: none;
+src/app/brand-reference.css:1036:    transform: none;
+src/app/brand-reference.css:1059:    max-width: none;
+src/app/brand-reference.css:1063:    max-width: none;
+src/app/brand-reference.css:1145:    transform: none;
+src/app/brand-reference.css:1202:    max-width: none;
+src/app/brand-reference.css:1213:    max-width: none;
+src/app/brand-reference.css:1224:    max-width: none;
+src/app/brand-reference.css:1339:    transform: translateX(50%);
+src/app/brand-reference.css:1390:    max-width: 50%;
+src/app/brand-reference.css:1407:@media (max-width: 700px) {

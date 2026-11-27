@@ -1,0 +1,16 @@
+[data-droplet-motion-ready] .droplet-hit {
+  pointer-events: none;
+}
+[data-droplet-motion-ready]
+  :is(.droplet, .detail-droplet, [data-water-droplet]):not(
+    [data-droplet-safe="true"]
+  ),
+[data-droplet-state="gone"] {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .droplet.is-falling img {
+    animation: none !important;
+  }
+}

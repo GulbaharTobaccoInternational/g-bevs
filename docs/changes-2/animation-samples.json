@@ -1,0 +1,1442 @@
+[
+  {
+    "elapsedMs": 111,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 0.145576,
+        "transform": "matrix(0.965823, 0, 0, 0.965823, 0, 32.4681)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 149,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 0.427734,
+        "transform": "matrix(0.977109, 0, 0, 0.977109, 0, 21.7461)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 175,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 0.542944,
+        "transform": "matrix(0.981718, 0, 0, 0.981718, 0, 17.3681)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 199,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 0.64067,
+        "transform": "matrix(0.985627, 0, 0, 0.985627, 0, 13.6545)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 222,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 0.71423,
+        "transform": "matrix(0.988569, 0, 0, 0.988569, 0, 10.8593)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0.154465,
+        "transform": "matrix(0.661786, 0, 0, 0.661786, 0, 23.675)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 246,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 0.771648,
+        "transform": "matrix(0.990866, 0, 0, 0.990866, 0, 8.67739)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0.30866,
+        "transform": "matrix(0.723464, 0, 0, 0.723464, 0, 19.3575)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 271,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 0.81681,
+        "transform": "matrix(0.992672, 0, 0, 0.992672, 0, 6.96122)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0.439604,
+        "transform": "matrix(0.775842, 0, 0, 0.775842, 0, 15.6911)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 294,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 0.84945,
+        "transform": "matrix(0.993978, 0, 0, 0.993978, 0, 5.72088)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0.5368,
+        "transform": "matrix(0.81472, 0, 0, 0.81472, 0, 12.9696)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 315,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 0.877873,
+        "transform": "matrix(0.995115, 0, 0, 0.995115, 0, 4.64081)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0.62138,
+        "transform": "matrix(0.848552, 0, 0, 0.848552, 0, 10.6014)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 338,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 0.901565,
+        "transform": "matrix(0.996063, 0, 0, 0.996063, 0, 3.74052)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0.690975,
+        "transform": "matrix(0.87639, 0, 0, 0.87639, 0, 8.65271)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 364,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 0.920347,
+        "transform": "matrix(0.996814, 0, 0, 0.996814, 0, 3.02682)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0.745284,
+        "transform": "matrix(0.898113, 0, 0, 0.898113, 0, 7.13205)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 386,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 0.935002,
+        "transform": "matrix(0.9974, 0, 0, 0.9974, 0, 2.46993)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0.787122,
+        "transform": "matrix(0.914849, 0, 0, 0.914849, 0, 5.96059)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 411,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 0.947849,
+        "transform": "matrix(0.997914, 0, 0, 0.997914, 0, 1.98173)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0.823502,
+        "transform": "matrix(0.929401, 0, 0, 0.929401, 0, 4.94194)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 442,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 0.958594,
+        "transform": "matrix(0.998344, 0, 0, 0.998344, 0, 1.57342)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0.853853,
+        "transform": "matrix(0.941541, 0, 0, 0.941541, 0, 4.09213)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 478,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 0.974195,
+        "transform": "matrix(0.998968, 0, 0, 0.998968, 0, 0.980581)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0.898322,
+        "transform": "matrix(0.959329, 0, 0, 0.959329, 0, 2.84699)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0.14883,
+        "transform": "matrix(0.659532, 0, 0, 0.659532, 0, 23.8328)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 512,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 0.980055,
+        "transform": "matrix(0.999202, 0, 0, 0.999202, 0, 0.757928)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0.915437,
+        "transform": "matrix(0.966175, 0, 0, 0.966175, 0, 2.36776)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0.304411,
+        "transform": "matrix(0.721764, 0, 0, 0.721764, 0, 19.4765)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 549,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 0.988783,
+        "transform": "matrix(0.999551, 0, 0, 0.999551, 0, 0.426229)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0.942081,
+        "transform": "matrix(0.976832, 0, 0, 0.976832, 0, 1.62173)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0.540011,
+        "transform": "matrix(0.816004, 0, 0, 0.816004, 0, 12.8797)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 586,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 0.9933,
+        "transform": "matrix(0.999732, 0, 0, 0.999732, 0, 0.254596)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0.957084,
+        "transform": "matrix(0.982834, 0, 0, 0.982834, 0, 1.20165)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0.659348,
+        "transform": "matrix(0.863739, 0, 0, 0.863739, 0, 9.53825)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 620,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 0.996355,
+        "transform": "matrix(0.999854, 0, 0, 0.999854, 0, 0.138514)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0.968441,
+        "transform": "matrix(0.987376, 0, 0, 0.987376, 0, 0.883661)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0.7418,
+        "transform": "matrix(0.89672, 0, 0, 0.89672, 0, 7.2296)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 655,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 0.998405,
+        "transform": "matrix(0.999936, 0, 0, 0.999936, 0, 0.0606248)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0.977531,
+        "transform": "matrix(0.991012, 0, 0, 0.991012, 0, 0.629139)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0.803568,
+        "transform": "matrix(0.921427, 0, 0, 0.921427, 0, 5.50008)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 697,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 0.99962,
+        "transform": "matrix(0.999985, 0, 0, 0.999985, 0, 0.0144504)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0.985012,
+        "transform": "matrix(0.994005, 0, 0, 0.994005, 0, 0.419665)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0.852612,
+        "transform": "matrix(0.941045, 0, 0, 0.941045, 0, 4.12686)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0,
+        "transform": "matrix(0.6, 0, 0, 0.6, 0, 28)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 753,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0.993113,
+        "transform": "matrix(0.997245, 0, 0, 0.997245, 0, 0.192837)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0.906442,
+        "transform": "matrix(0.962577, 0, 0, 0.962577, 0, 2.61963)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0.346461,
+        "transform": "matrix(0.738584, 0, 0, 0.738584, 0, 18.2991)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 800,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0.997034,
+        "transform": "matrix(0.998814, 0, 0, 0.998814, 0, 0.0830444)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0.935669,
+        "transform": "matrix(0.974267, 0, 0, 0.974267, 0, 1.80128)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0.567803,
+        "transform": "matrix(0.827121, 0, 0, 0.827121, 0, 12.1015)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 846,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0.999147,
+        "transform": "matrix(0.999659, 0, 0, 0.999659, 0, 0.0238793)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0.955985,
+        "transform": "matrix(0.982394, 0, 0, 0.982394, 0, 1.23242)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0.704073,
+        "transform": "matrix(0.881629, 0, 0, 0.881629, 0, 8.28596)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 897,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 0.999985,
+        "transform": "matrix(0.999994, 0, 0, 0.999994, 0, 0.000415695)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0.97187,
+        "transform": "matrix(0.988748, 0, 0, 0.988748, 0, 0.787631)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0.799551,
+        "transform": "matrix(0.91982, 0, 0, 0.91982, 0, 5.61258)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 941,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0.982692,
+        "transform": "matrix(0.993077, 0, 0, 0.993077, 0, 0.484627)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0.86065,
+        "transform": "matrix(0.94426, 0, 0, 0.94426, 0, 3.90179)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 990,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0.989966,
+        "transform": "matrix(0.995987, 0, 0, 0.995987, 0, 0.280945)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0.901584,
+        "transform": "matrix(0.960634, 0, 0, 0.960634, 0, 2.75564)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 1038,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0.995231,
+        "transform": "matrix(0.998092, 0, 0, 0.998092, 0, 0.133528)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0.933221,
+        "transform": "matrix(0.973288, 0, 0, 0.973288, 0, 1.86981)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 1082,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0.998261,
+        "transform": "matrix(0.999304, 0, 0, 0.999304, 0, 0.0486945)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0.954903,
+        "transform": "matrix(0.981961, 0, 0, 0.981961, 0, 1.26273)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 1133,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 0.999732,
+        "transform": "matrix(0.999893, 0, 0, 0.999893, 0, 0.00751747)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0.970573,
+        "transform": "matrix(0.988229, 0, 0, 0.988229, 0, 0.823954)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 1176,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0.981394,
+        "transform": "matrix(0.992557, 0, 0, 0.992557, 0, 0.520977)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 1223,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0.989602,
+        "transform": "matrix(0.995841, 0, 0, 0.995841, 0, 0.291134)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 1251,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0.992487,
+        "transform": "matrix(0.996995, 0, 0, 0.996995, 0, 0.21035)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 1288,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0.995812,
+        "transform": "matrix(0.998325, 0, 0, 0.998325, 0, 0.117277)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 1328,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0.998498,
+        "transform": "matrix(0.999399, 0, 0, 0.999399, 0, 0.0420533)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 1376,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 0.999839,
+        "transform": "matrix(0.999936, 0, 0, 0.999936, 0, 0.00450339)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 1424,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 1472,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 1516,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 1550,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 1589,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 1636,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 1682,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 1729,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 1776,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 1809,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 1844,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  },
+  {
+    "elapsedMs": 1883,
+    "elements": [
+      {
+        "animation": "0.65s cubic-bezier(0.2, 0.8, 0.2, 1) both slider-pack-in",
+        "class": "slider-pack",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.12s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-1",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.38s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-2",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "animation": "0.7s cubic-bezier(0.15, 0.8, 0.25, 1) 0.62s both slider-fruit-in",
+        "class": "slider-fruit-enter slider-fruit-3",
+        "opacity": 1,
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ],
+    "page": "/en/products/mango-nectar"
+  }
+]

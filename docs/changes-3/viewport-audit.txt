@@ -1,0 +1,297 @@
+src/app/premium-sippy.css:69:    700 clamp(29px, 3vw, 43px)/1.1 Georgia,
+src/app/premium-sippy.css:288:  font-size: clamp(20px, 3vw, 38px);
+src/app/premium-sippy.css:296:    font-size: 9cqw;
+src/app/premium-sippy.css:301:    font-size: 5cqw;
+src/app/premium-sippy.css:305:    font-size: 5cqw;
+src/app/premium-sippy.css:309:    font-size: 3.4cqw;
+src/app/premium-sippy.css:314:    font-size: 2.1cqw;
+src/app/premium-sippy.css:317:    font-size: 1.8cqw;
+src/app/premium-sippy.css:411:  font-size: clamp(50px, 6vw, 82px);
+src/app/premium-sippy.css:415:  font-size: clamp(35px, 4.5vw, 60px);
+src/app/premium-sippy.css:419:  font-size: clamp(27px, 3vw, 44px);
+src/app/premium-sippy.css:423:  font-size: clamp(24px, 3vw, 38px);
+src/app/premium-sippy.css:515:  mask-image: linear-gradient(to right, #000 0 72%, transparent 98%);
+src/app/premium-sippy.css:528:.premium-refreshment .premium-splash { width:100%; left:0; mask-image:linear-gradient(to right,transparent,#000 12% 62%,transparent 94%); }
+src/app/november.css:271:  inset: 26px clamp(18px, 3vw, 58px) auto auto;
+src/app/november.css:336:  height: clamp(52px, 6vw, 95px);
+src/app/november.css:339:  mask-image: linear-gradient(transparent, #000 30%);
+src/app/november.css:346:    right: calc((1200px - 100vw) / 2 + clamp(18px, 3vw, 58px));
+src/app/november.css:356:    font-size: clamp(56px, 5.6vw, 78px);
+src/app/november.css:367:    font-size: clamp(36px, 4vw, 52px);
+src/app/november.css:487:  height: min(820px, 90svh);
+src/app/november.css:494:  width: clamp(100px, 13vw, 170px);
+src/app/november.css:500:  width: clamp(160px, 18vw, 290px);
+src/app/november.css:505:  width: clamp(90px, 13vw, 190px);
+src/app/november.css:509:  left: calc(50% - min(28vw, 400px));
+src/app/november.css:513:  left: calc(50% + min(10vw, 160px));
+src/app/november.css:517:  left: calc(50% + min(15vw, 230px));
+src/app/november.css:521:  font-size: clamp(70px, 9vw, 150px);
+src/app/november.css:524:  width: clamp(44px, 5vw, 70px);
+src/app/november.css:525:  height: clamp(44px, 5vw, 70px);
+src/app/november.css:534:  font-size: clamp(28px, 3.3vw, 46px);
+src/app/november.css:537:  font-size: clamp(16px, 1.8vw, 23px);
+src/app/november.css:546:  font-size: clamp(21px, 2.3vw, 32px);
+src/app/november.css:549:  font-size: clamp(14px, 1.4vw, 18px);
+src/app/november.css:553:  height: clamp(110px, 14vw, 175px);
+src/app/november.css:587:  font-size: clamp(26px, 3vw, 40px);
+src/app/november.css:688:    400 clamp(28px, 3vw, 44px)/1.18 Prata,
+src/app/november.css:724:  height: min(760px, 83svh);
+src/app/november.css:851:    height: calc(185px + 69.833cqw);
+src/app/november.css:863:    height: 80svh;
+src/app/november.css:1031:    height: 100svh;
+src/app/november.css:1045:  mask-image: linear-gradient(to right, #000 0 41%, transparent 46%);
+src/app/november.css:1050:  mask-image: linear-gradient(to right, transparent 59%, #000 65%);
+src/app/sippy-refinements.css:9:  width: clamp(var(--drop-min-width, 28px), 5vw, var(--drop-max-width, 54px));
+src/app/sippy-refinements.css:27:  width: clamp(160px, 18vw, 290px);
+src/app/reference.css:49:  min-height: 100svh;
+src/app/reference.css:97:    400 3.25cqw/1 Gruppo,
+src/app/reference.css:109:    400 5.2cqw/0.72 "Permanent Marker",
+src/app/reference.css:173:    600 1.55cqw/1 Inter,
+src/app/reference.css:204:  max-height: 9cqw;
+src/app/reference.css:210:  max-width: 9.25cqw;
+src/app/reference.css:211:  max-height: 7cqw;
+src/app/reference.css:216:  max-width: 15.1cqw;
+src/app/reference.css:217:  max-height: 2.67cqw;
+src/app/reference.css:220:  gap: 2cqw;
+src/app/reference.css:344:  font-size: 5.5cqw;
+src/app/reference.css:350:  font-size: 7cqw;
+src/app/reference.css:358:  font-size: 1.7cqw;
+src/app/reference.css:369:  font-size: 1.22cqw;
+src/app/reference.css:373:  font-size: 1.5cqw;
+src/app/reference.css:375:  margin-top: 0.5cqw;
+src/app/reference.css:391:  font-size: 7.2cqw;
+src/app/reference.css:396:    400 19.6cqw/0.79 "Permanent Marker",
+src/app/reference.css:398:  letter-spacing: -0.4cqw;
+src/app/reference.css:401:  font-size: 8.4cqw;
+src/app/reference.css:403:  margin-top: 1cqw;
+src/app/reference.css:410:    400 1.75cqw/1.4 Arial,
+src/app/reference.css:440:  font-size: 5.2cqw;
+src/app/reference.css:444:    400 6.1cqw/0.9 "Permanent Marker",
+src/app/reference.css:452:    400 1.75cqw/1.4 Arial,
+src/app/reference.css:475:  height: 10.2cqw;
+src/app/reference.css:479:    400 1.38cqw/1.25 Arial,
+src/app/reference.css:484:    400 1.35cqw/1.45 Arial,
+src/app/reference.css:486:  margin-top: 0.7cqw;
+src/app/reference.css:504:  font-size: 6cqw;
+src/app/reference.css:508:    400 13cqw/0.82 "Permanent Marker",
+src/app/reference.css:515:  font-size: 1.6cqw;
+src/app/reference.css:523:    600 1.15cqw/1.3 Arial,
+src/app/reference.css:528:    400 0.85cqw/1.3 Arial,
+src/app/reference.css:553:  font-size: 3.2cqw;
+src/app/reference.css:559:  font-size: 1.5cqw;
+src/app/reference.css:562:  gap: 1.6cqw;
+src/app/reference.css:565:  font-size: 1.4cqw;
+src/app/reference.css:568:  font-size: 1.2cqw;
+src/app/reference.css:588:  font-size: 8.3cqw;
+src/app/reference.css:593:  font-size: 12.8cqw;
+src/app/reference.css:596:  letter-spacing: -0.25cqw;
+src/app/reference.css:601:  font-size: 1.72cqw;
+src/app/reference.css:604:  margin-top: 2cqw;
+src/app/reference.css:605:  margin-left: 3.1cqw;
+src/app/reference.css:611:  font-size: 1.63cqw;
+src/app/reference.css:619:  font-size: 1.42cqw;
+src/app/reference.css:645:  gap: 1.5cqw;
+src/app/reference.css:649:  font-size: 12.5cqw;
+src/app/reference.css:657:  font-size: 4.2cqw;
+src/app/reference.css:666:  font-size: 2.05cqw;
+src/app/reference.css:683:  font-size: 1.7cqw;
+src/app/reference.css:687:  font-size: 1.45cqw;
+src/app/reference.css:702:  font-size: 4.4cqw;
+src/app/reference.css:710:  font-size: 1.6cqw;
+src/app/reference.css:724:  font-size: 2.1cqw;
+src/app/reference.css:733:  font-size: 1.4cqw;
+src/app/reference.css:735:  margin-top: 1cqw;
+src/app/reference.css:746:  font-size: 1.65cqw;
+src/app/reference.css:758:  font-size: 4.3cqw;
+src/app/reference.css:766:  font-size: 1.5cqw;
+src/app/reference.css:796:  width: 13.92cqw;
+src/app/reference.css:797:  height: 6.79cqw;
+src/app/reference.css:832:  gap: 7cqw;
+src/app/reference.css:839:    900 8.92cqw/1.2 Poppins,
+src/app/reference.css:907:  width: 5.5cqw;
+src/app/reference.css:908:  height: 5.5cqw;
+src/app/reference.css:927:    400 3.83cqw/1.2 Prata,
+src/app/reference.css:930:  margin: 0 0 1.7cqw;
+src/app/reference.css:934:    400 2.33cqw/1.4 Poppins,
+src/app/reference.css:953:  height: 16.4cqw;
+src/app/reference.css:957:  margin: 0 auto 1.5cqw;
+src/app/reference.css:965:    400 3.33cqw/1.2 "Tilt Warp",
+src/app/reference.css:967:  margin: 0 0 0.8cqw;
+src/app/reference.css:972:    400 1.75cqw/1.2 Poppins,
+src/app/reference.css:1022:  border-radius: 3cqw;
+src/app/reference.css:1039:    700 3.8cqw/1.1 Georgia,
+src/app/reference.css:1050:    400 1.75cqw/1.65 Arial,
+src/app/reference.css:1085:  font-size: 3.7cqw;
+src/app/reference.css:1091:  font-size: 1.5cqw;
+src/app/reference.css:1159:    min-height: 100svh;
+src/app/reference.css:1162:    height: 15cqw;
+src/app/reference.css:1180:    max-width: 15cqw;
+src/app/reference.css:1181:    max-height: 11cqw;
+src/app/reference.css:1184:    max-width: 24cqw;
+src/app/reference.css:1185:    max-height: 5cqw;
+src/app/reference.css:1199:    font-size: 2.1cqw;
+src/app/reference.css:1202:    font-size: 1.6cqw;
+src/app/reference.css:1206:    font-size: 2cqw;
+src/app/reference.css:1212:    font-size: 1.7cqw;
+src/app/reference.css:1216:    font-size: 1.6cqw;
+src/app/reference.css:1223:    font-size: 1.6cqw;
+src/app/reference.css:1229:    font-size: 1.3cqw;
+src/app/reference.css:1232:    font-size: 1.1cqw;
+src/app/reference.css:1235:    font-size: 5cqw;
+src/app/reference.css:1238:    font-size: 3cqw;
+src/app/reference.css:1245:    font-size: 3cqw;
+src/app/reference.css:1248:    font-size: 2.6cqw;
+src/app/reference.css:1251:    font-size: 2.8cqw;
+src/app/reference.css:1258:    width: 25cqw;
+src/app/reference.css:1259:    height: 12.2cqw;
+src/app/reference.css:1299:    font-size: 15cqw;
+src/app/reference.css:1306:    font-size: 7.3cqw;
+src/app/reference.css:1310:    font-size: 4cqw;
+src/app/reference.css:1319:    height: 27cqw;
+src/app/reference.css:1323:    font-size: 6.5cqw;
+src/app/reference.css:1327:    font-size: 3.7cqw;
+src/app/reference.css:1346:    font-size: 3.9cqw;
+src/app/reference.css:1349:    font-size: 2cqw;
+src/app/reference.css:1353:    font-size: 1.65cqw;
+src/app/reference.css:1379:  font-size: 3.8cqw;
+src/app/reference.css:1383:  font-size: 1.7cqw;
+src/app/reference.css:1395:  clip-path: inset(2.6% 1.1% round 2.7cqw);
+src/app/reference.css:1409:  font-size: 4cqw;
+src/app/reference.css:1426:    400 5.4cqw/1 "Permanent Marker",
+src/app/reference.css:1435:    400 15.1cqw/0.9 "Permanent Marker",
+src/app/reference.css:1437:  letter-spacing: -0.7cqw;
+src/app/reference.css:1444:    400 6.5cqw/1 "Permanent Marker",
+src/app/reference.css:1454:  font-size: 4.1cqw;
+src/app/reference.css:1459:    400 4.9cqw/1.1 "Permanent Marker",
+src/app/reference.css:1461:  letter-spacing: -0.1cqw;
+src/app/reference.css:1468:  font-size: 4.7cqw;
+src/app/reference.css:1472:    400 8.8cqw/1 "Permanent Marker",
+src/app/reference.css:1474:  letter-spacing: -0.4cqw;
+src/app/reference.css:1493:  font-size: 5cqw;
+src/app/reference.css:1496:  font-size: 13.8cqw;
+src/app/reference.css:1499:  font-size: 5.7cqw;
+src/app/reference.css:1502:  margin-top: -1.35cqw;
+src/app/reference.css:1508:  font-size: 1.7cqw;
+src/app/reference.css:1511:  font-size: 1.5cqw;
+src/app/reference.css:1514:  font-size: 2.3cqw;
+src/app/reference.css:1794:  font-size: 1.333cqw;
+src/app/reference.css:1798:  padding-left: 1cqw;
+src/app/reference.css:1799:  line-height: 6cqw;
+src/app/reference.css:1802:  margin-left: 4.5cqw;
+src/components/site/BrandReference.tsx:27:      <div className="br-group-environment" aria-hidden="true">
+src/components/site/BrandReference.tsx:28:        <div className="br-env-sippy" />
+src/components/site/BrandReference.tsx:29:        <div className="br-env-chillup" />
+src/components/site/BrandReference.tsx:30:        <div className="br-env-milano" />
+src/components/site/BrandReference.tsx:31:        <i className="br-group-divider br-divider-first" />
+src/components/site/BrandReference.tsx:32:        <i className="br-group-divider br-divider-second" />
+src/app/brand-reference.css:90:  font-size: 5.5cqw;
+src/app/brand-reference.css:96:  font-size: 7cqw;
+src/app/brand-reference.css:105:    400 1.7cqw/1.45 Arial,
+src/app/brand-reference.css:110:    600 1.22cqw/1.25 Arial,
+src/app/brand-reference.css:115:    400 1.35cqw/1.4 Arial,
+src/app/brand-reference.css:117:  margin-top: 0.5cqw;
+src/app/brand-reference.css:148:  max-width: 15vw;
+src/app/brand-reference.css:154:  max-width: 22vw;
+src/app/brand-reference.css:189:  width: min(285px, calc(100vw - 32px));
+src/app/brand-reference.css:233:  font-size: 5cqw;
+src/app/brand-reference.css:238:    400 13.8cqw/0.95 "Permanent Marker",
+src/app/brand-reference.css:240:  letter-spacing: -0.6cqw;
+src/app/brand-reference.css:244:    400 5.7cqw/1.1 "Permanent Marker",
+src/app/brand-reference.css:246:  margin-top: 1cqw;
+src/app/brand-reference.css:252:  font-size: 1.75cqw;
+src/app/brand-reference.css:276:  font-size: 4.1cqw;
+src/app/brand-reference.css:281:    400 4.9cqw/1.1 "Permanent Marker",
+src/app/brand-reference.css:287:  font-size: 1.75cqw;
+src/app/brand-reference.css:309:  min-height: 10.2cqw;
+src/app/brand-reference.css:313:    600 1.35cqw/1.25 Arial,
+src/app/brand-reference.css:318:    400 1.3cqw/1.45 Arial,
+src/app/brand-reference.css:320:  margin-top: 0.7cqw;
+src/app/brand-reference.css:336:    400 4.7cqw/1 "Permanent Marker",
+src/app/brand-reference.css:341:    400 8.8cqw/1.05 "Permanent Marker",
+src/app/brand-reference.css:348:  font-size: 1.6cqw;
+src/app/brand-reference.css:371:  font-size: 1.3cqw;
+src/app/brand-reference.css:374:  font-size: 1.1cqw;
+src/app/brand-reference.css:389:  font-size: 8.3cqw;
+src/app/brand-reference.css:395:    italic 900 12.8cqw/0.85 "Barlow Condensed",
+src/app/brand-reference.css:397:  letter-spacing: -0.25cqw;
+src/app/brand-reference.css:405:    600 1.72cqw/1.3 "Barlow Condensed",
+src/app/brand-reference.css:408:  margin-top: 3cqw;
+src/app/brand-reference.css:409:  margin-left: 3.1cqw;
+src/app/brand-reference.css:412:  max-width: 34cqw;
+src/app/brand-reference.css:417:  font-size: 1.7cqw;
+src/app/brand-reference.css:427:    600 1.5cqw/1.25 "Barlow Condensed",
+src/app/brand-reference.css:448:  gap: 1.5cqw;
+src/app/brand-reference.css:452:    italic 800 12.5cqw/1 "Barlow Condensed",
+src/app/brand-reference.css:458:  font-size: 4.2cqw;
+src/app/brand-reference.css:467:  font-size: 2.05cqw;
+src/app/brand-reference.css:486:    600 1.65cqw/1.2 "Barlow Condensed",
+src/app/brand-reference.css:491:    400 1.35cqw/1.35 "Barlow Condensed",
+src/app/brand-reference.css:501:  font-size: 4.4cqw;
+src/app/brand-reference.css:509:  font-size: 1.6cqw;
+src/app/brand-reference.css:523:  font-size: 2.1cqw;
+src/app/brand-reference.css:532:  font-size: 1.4cqw;
+src/app/brand-reference.css:534:  margin-top: 1cqw;
+src/app/brand-reference.css:545:  font-size: 1.65cqw;
+src/app/brand-reference.css:557:  font-size: 4.3cqw;
+src/app/brand-reference.css:565:  font-size: 1.5cqw;
+src/app/brand-reference.css:577:  font-size: 4.4cqw;
+src/app/brand-reference.css:581:  font-size: 8.5cqw;
+src/app/brand-reference.css:585:  font-size: 4.2cqw;
+src/app/brand-reference.css:589:  font-size: 3.4cqw;
+src/app/brand-reference.css:592:  font-size: 4.5cqw;
+src/app/brand-reference.css:596:  font-size: 3.8cqw;
+src/app/brand-reference.css:599:  font-size: 6cqw;
+src/app/brand-reference.css:603:  font-size: 1.85cqw;
+src/app/brand-reference.css:609:  font-size: 1.55cqw;
+src/app/brand-reference.css:615:  font-size: 1.4cqw;
+src/app/brand-reference.css:619:  font-size: 4.4cqw;
+src/app/brand-reference.css:623:  font-size: 9cqw;
+src/app/brand-reference.css:627:  font-size: 2.2cqw;
+src/app/brand-reference.css:629:  margin-top: 3cqw;
+src/app/brand-reference.css:636:  font-size: 9cqw;
+src/app/brand-reference.css:640:  font-size: 3.2cqw;
+src/app/brand-reference.css:643:  font-size: 2cqw;
+src/app/brand-reference.css:649:  font-size: 3.5cqw;
+src/app/brand-reference.css:666:  font-size: clamp(26px, 3.2cqw, 40px);
+src/app/brand-reference.css:721:  --br-unit: min(100vw, 1200px);
+src/app/brand-reference.css:722:  --br-env-height: max(100svh, calc(var(--br-unit) * 0.6666667));
+src/app/brand-reference.css:725:  --br-x1-end: calc(var(--br-x1) - var(--br-env-height) * 0.2655);
+src/app/brand-reference.css:726:  --br-x2-end: calc(var(--br-x2) - var(--br-env-height) * 0.27);
+src/app/brand-reference.css:727:  min-height: var(--br-env-height);
+src/app/brand-reference.css:732:.br-group-environment {
+src/app/brand-reference.css:738:.br-group-environment > div {
+src/app/brand-reference.css:744:.br-env-sippy {
+src/app/brand-reference.css:750:.br-env-chillup {
+src/app/brand-reference.css:761:.br-env-milano {
+src/app/brand-reference.css:767:.br-group-divider {
+src/app/brand-reference.css:811:    400 3.25cqw/1 Gruppo,
+src/app/brand-reference.css:818:  font-size: 3cqw;
+src/app/brand-reference.css:826:    400 4cqw/0.85 "Permanent Marker",
+src/app/brand-reference.css:836:  font-size: 3.2cqw;
+src/app/brand-reference.css:908:    mask-image:
+src/app/brand-reference.css:916:    mask-image: linear-gradient(
+src/app/brand-reference.css:925:    mask-image: linear-gradient(
+src/app/brand-reference.css:964:  .br-group-environment {
+src/app/brand-reference.css:968:    min-height: 100svh;
+src/app/brand-reference.css:1027:    font-size: clamp(20px, 5.5vw, 32px);
+src/app/brand-reference.css:1030:    font-size: clamp(43px, 11vw, 70px);
+src/app/brand-reference.css:1034:    font-size: clamp(22px, 5.4vw, 34px);
+src/app/brand-reference.css:1038:    font-size: clamp(27px, 7.5vw, 45px);
+src/app/brand-reference.css:1041:    font-size: clamp(47px, 12.5vw, 77px);
+src/app/brand-reference.css:1346:    margin-top: 0.8cqw;
+src/app/brand-reference.css:1352:    font-size: 1.65cqw;
+src/app/faithful-sippy.css:3:  height: min(800px, 100svh);
+src/app/faithful-sippy.css:38:  width: clamp(170px, 18.5vw, 265px);
+src/app/faithful-sippy.css:46:  width: clamp(95px, 13vw, 165px);
+src/app/faithful-sippy.css:96:  font-size: clamp(65px, 8.92vw, 128px);
+src/app/faithful-sippy.css:104:  width: clamp(44px, 5.5vw, 68px);
+src/app/faithful-sippy.css:105:  height: clamp(44px, 5.5vw, 68px);
+src/app/faithful-sippy.css:139:  max-width: calc(100vw - 32px);
+src/app/faithful-sippy.css:160:  max-width: calc(100vw - 32px);
+src/app/faithful-sippy.css:189:    height: 82svh;
+src/app/faithful-sippy.css:260:    700 clamp(28px, 3.1vw, 42px)/1.12 Georgia,
+src/app/faithful-sippy.css:293:  mask-image: linear-gradient(to right, #000 0 38%, transparent 45%);
+src/app/faithful-sippy.css:374:  mask-image: linear-gradient(to right, transparent 58%, #000 63%);
+src/app/faithful-sippy.css:614:    width: 100vw;
+src/app/faithful-sippy.css:625:    width: 100vw;
+src/app/faithful-sippy.css:626:    left: calc((100% - 100vw) / 2);

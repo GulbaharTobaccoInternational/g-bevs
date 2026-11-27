@@ -1,18 +1,31 @@
 import fs from "node:fs/promises";
+import { existsSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
-const directory = new URL("../source-assets/", import.meta.url);
+const directory =
+  process.env.GBEVS_SOURCE_ASSETS ||
+  [
+    new URL("../source-assets/", import.meta.url),
+    new URL("../../sippy-homepage-archive/source-assets/", import.meta.url),
+  ]
+    .map((url) => fileURLToPath(url))
+    .find(existsSync);
+if (!directory) {
+  throw new Error(
+    "Set GBEVS_SOURCE_ASSETS to the folder with the artwork masters.",
+  );
+}
 const outputDirectory = new URL("../public/assets/", import.meta.url);
 const report = [];
 for (const file of await fs.readdir(directory)) {
   if (!file.endsWith(".png")) continue;
-  const source = new URL(file, directory);
+  const source = path.join(directory, file);
   const target = new URL(file.replace(".png", ".webp"), outputDirectory);
   const before = (await fs.stat(source)).size;
-  const metadata = await sharp(fileURLToPath(source)).metadata();
+  const metadata = await sharp(source).metadata();
   const limit = file === "landscape.png" ? 2400 : 2048;
-  await sharp(fileURLToPath(source))
+  await sharp(source)
     .resize({
       width: limit,
       height: limit,

@@ -1,0 +1,501 @@
+# G-BEVS — MILANO ENERGY DRINK
+## FINAL MASTER PROMPT — FULL AUTONOMOUS REBUILD + RESPONSIVE DESIGN + SIMPLIFIED CMS
+
+You are continuing the existing G-Bevs Next.js application.
+
+**CURRENT DEVELOPMENT SCOPE: MILANO ENERGY DRINK ONLY.**
+
+The user has prepared a new set of separated assets and redesigned reference compositions. Your assignment is to implement the complete Milano experience in one autonomous development run.
+
+Do not stop after planning. Build, run, inspect, correct and test the complete implementation.
+
+Do not create a new project.
+
+---
+
+# 1. MOST IMPORTANT — REFERENCE PRIORITY
+
+The user has deliberately modified the original Milano design.
+
+These modifications include:
+
+- Font families
+- Typography sizes
+- Heading positions
+- Text alignment
+- Product positioning
+- Decorative elements
+- Relative spacing
+- Overall section compositions
+
+**The redesigned PDF is the primary visual authority.**
+
+The original Framer website may be used as a secondary reference for understanding existing functionality or page structure, but it must NOT override the new PDF design.
+
+Reference website:
+
+https://sippy.framer.website/milano
+
+Do not attempt to reproduce the old site's exact positioning or fonts when they differ from the new reference.
+
+The new assets and PDF take precedence.
+
+**Do not inspect screen recordings. They are not required for this task.**
+
+---
+
+# 2. PROVIDED FILES
+
+Locate the folder:
+
+`G-Bevs Recreated Files`
+
+Inspect all files and subfolders.
+
+Expected contents:
+
+- Backgrounds
+- Fonts
+- Cans
+- Icons
+- Reference PDFs
+
+Primary reference:
+
+`Milano Can reference PDF.pdf`
+
+Visually inspect all eight pages:
+
+| Page | Section | Language |
+|---|---|---|
+| 1 | Own the Energy | English |
+| 2 | Own the Energy | Pashto |
+| 3 | Classic Energy | English |
+| 4 | Classic Energy | Pashto |
+| 5 | Two Sides of Energy | English |
+| 6 | Two Sides of Energy | Pashto |
+| 7 | Energy in Motion | English |
+| 8 | Energy in Motion | Pashto |
+
+Render the PDF pages as high-resolution images and examine their actual visual content.
+
+Do not rely only on extracted PDF text.
+
+Identify the correct background, product can, font and icon assets for every section.
+
+Preserve the original files.
+
+---
+
+# 3. BUILD ALL FOUR MILANO SECTIONS
+
+## Section 1 — Own the Energy
+
+References: PDF pages 1–2.
+
+Reconstruct:
+
+- Milano logo
+- Main heading
+- Gold and white typography
+- Gold accent and slogan
+- Supporting description
+- Four feature icons and labels
+- Angled Milano Classic can
+- Original background artwork
+
+Use the newly supplied fonts and text positioning.
+
+Keep icons, labels and underline elements correctly grouped.
+
+For Pashto and Dari, use RTL text without moving or distorting the background and can.
+
+## Section 2 — Classic Energy
+
+References: PDF pages 3–4.
+
+Reconstruct:
+
+- Large angled product can
+- Outlined `01`
+- Heading
+- Gold underline
+- Description
+- Three feature groups
+- Correctly positioned dividers
+
+The `01`, heading and underline must behave as one coordinated visual group.
+
+Use CSS Grid to maintain consistent feature alignment.
+
+## Section 3 — Two Sides of Energy
+
+References: PDF pages 5–6.
+
+Reconstruct:
+
+- Main promotional heading
+- Supporting copy
+- Classic can
+- Green Power can
+- Product-specific text
+- Gold and green decorative effects
+- Contact CTA
+
+Ensure each product's heading and description remain associated with the correct can.
+
+The CTA text and arrow must be aligned inside one button.
+
+## Section 4 — Energy in Motion
+
+References: PDF pages 7–8.
+
+Reconstruct:
+
+- Main heading
+- Supporting text
+- Progressive multi-can composition
+- Original energy effects
+- Directional arrow
+
+Preserve the relative can sizes, rotation, spacing and hierarchy shown in the PDF.
+
+All text must remain editable.
+
+---
+
+# 4. RESPONSIVE DESIGN — MANDATORY
+
+**The new PDF establishes the intended desktop design, but the finished Milano website must be genuinely responsive.**
+
+Do not recreate the PDF as one fixed-size canvas.
+
+## Large desktop screens
+
+Use a centred maximum-width website shell.
+
+When the viewport exceeds the approved site width:
+
+- Keep the website centred.
+- Show black/dark backgrounds on either side.
+- Preserve the PDF's intended artwork proportions.
+- Do not stretch or enlarge the entire composition.
+- Do not distort product images.
+
+## Medium and smaller screens
+
+Create appropriate responsive layouts for laptop, tablet and mobile.
+
+You are authorized to:
+
+- Reorganize text groups
+- Resize products proportionally
+- Adjust padding and margins
+- Stack content where necessary
+- Change feature-grid column counts
+- Adapt heading sizes
+- Reposition decorative elements within their sections
+
+However:
+
+- Preserve the design identity.
+- Preserve product visibility.
+- Keep text readable.
+- Do not arbitrarily change fonts.
+- Do not introduce unrelated graphics.
+- Do not allow text to overlap cans.
+- Do not crop essential content.
+
+Use CSS Grid, Flexbox, logical properties and responsive typography.
+
+Avoid arbitrary fixed positioning for headings and icons.
+
+## Test viewports
+
+- 1920 × 1080
+- 1440 × 900
+- 1280 × 800
+- 1024 × 768
+- 768 × 1024
+- 430 × 932
+- 390 × 844
+- 375 × 812
+
+The PDF may not show mobile designs. Create suitable mobile adaptations that remain visually consistent with the new reference.
+
+---
+
+# 5. MULTILINGUAL SUPPORT
+
+Implement:
+
+- English — LTR
+- Dari — RTL
+- Pashto — RTL
+
+Use the English and Pashto wording from the PDF.
+
+For Dari, reuse existing approved translations where available. Generate appropriate Dari translations for missing content.
+
+Dari and Pashto share a related writing system but are separate languages. Do not copy Pashto wording into Dari.
+
+Use appropriate supplied or compatible fonts for each language.
+
+Preserve the PDF's composition and typography hierarchy.
+
+Switching languages must not arbitrarily move:
+
+- Product cans
+- Backgrounds
+- Logos
+- Header controls
+- Decorative artwork
+
+Decorative accent lines must remain aligned with their associated text.
+
+Allow translated text to wrap naturally.
+
+Prevent RTL overlaps and clipping.
+
+---
+
+# 6. TEMPORARY MILANO-ONLY WEBSITE
+
+During this development phase, only Milano should be publicly accessible.
+
+Requirements:
+
+- Make `/` display or redirect to Milano.
+- Temporarily disable the hamburger menu.
+- Hide navigation to Sippy and Chillup.
+- Restrict direct public access to unfinished brand routes.
+- Keep English/Dari/Pashto selection functional.
+- Keep `/admin` available to authorized users.
+
+Do not delete other brand components, routes, images or database records.
+
+Make the restrictions reversible through a centralized configuration such as `MILANO_ONLY_MODE`.
+
+---
+
+# 7. SIMPLIFIED MILANO CMS
+
+The CMS must be extremely easy for nontechnical employees.
+
+**Ordinary users should be allowed to edit only text and typography.**
+
+Do not expose image replacement, background management, arbitrary positioning, complex layout controls or technical database settings.
+
+Reuse the existing authentication, database and publishing system.
+
+## Editing interface
+
+Use a large live preview with a simple side panel.
+
+Desktop proportions:
+
+- Approximately 75% preview
+- Approximately 25% editor controls
+
+Include a full-screen preview option.
+
+The preview must render the actual Milano frontend components using draft content.
+
+## Editor flow
+
+1. Log in.
+2. Open Milano editor directly.
+3. Select a section.
+4. Select English, Dari or Pashto.
+5. Edit text.
+6. Adjust typography.
+7. See changes immediately in the preview.
+8. Save Draft.
+9. Publish, if authorized.
+
+## Section order
+
+1. Own the Energy
+2. Classic Energy
+3. Two Sides of Energy
+4. Energy in Motion
+
+## Text controls
+
+- Headings
+- Subheadings
+- Descriptions
+- Feature labels
+- Feature descriptions
+- CTA labels
+
+## Typography controls
+
+- Font family
+- Font size
+- Font weight
+- Line height
+- Text alignment
+- Letter spacing, where appropriate
+
+Provide safe defaults and a Reset Typography function.
+
+Hide advanced controls unless needed.
+
+All edits must persist in the actual CMS database.
+
+Do not create a fake editor that stores data only in browser state.
+
+---
+
+# 8. USE PROPER LAYOUT ENGINEERING
+
+The previous reconstruction suffered from misaligned icons, text, underlines and dividers.
+
+Prevent these issues structurally.
+
+Use:
+
+- CSS Grid for features and multi-column layouts
+- Flexbox for icon/text groups
+- Consistent spacing tokens
+- Proper container padding
+- Predictable margins
+- CSS logical properties for RTL
+- Responsive typography
+
+Decorative images may use absolute positioning when appropriate.
+
+**Do not independently position related text and icons using unrelated pixel offsets.**
+
+Group each related element within one layout component.
+
+Avoid broad CSS overrides that damage other sections.
+
+Scope the new styles to Milano.
+
+---
+
+# 9. MANDATORY VISUAL QUALITY ASSURANCE
+
+Do not judge success using build checks alone.
+
+For each section:
+
+1. Render the new PDF reference at high resolution.
+2. Open the locally rebuilt section.
+3. Capture a screenshot at matching dimensions.
+4. Compare against the PDF.
+5. Identify differences in fonts, scale, positioning and spacing.
+6. Correct the implementation.
+7. Capture and inspect the revised version.
+
+Verify:
+
+- Correct background
+- Correct can asset
+- Correct typography
+- Heading position
+- Icon alignment
+- Divider placement
+- Accent-line positioning
+- Padding and margins
+- Responsive behaviour
+- RTL readability
+- Text-to-artwork separation
+
+Use Playwright or equivalent browser tools to check bounding boxes and unintended overlaps.
+
+Actually inspect the screenshots.
+
+Do not claim visual fidelity solely because there is no horizontal overflow.
+
+Test all three languages at desktop, tablet and mobile widths.
+
+---
+
+# 10. COMPLETE EVERYTHING IN ONE AUTONOMOUS RUN
+
+The user is unavailable for routine follow-up questions.
+
+Proceed through the entire development scope autonomously.
+
+Execution order:
+
+**Stage 1 — Audit**
+- Existing Next.js project
+- New asset folders
+- All eight PDF pages
+- Current CMS architecture
+- Available fonts and backgrounds
+
+**Stage 2 — Rebuild frontend**
+- Own the Energy
+- Classic Energy
+- Two Sides of Energy
+- Energy in Motion
+
+**Stage 3 — Multilingual implementation**
+- English
+- Pashto
+- Dari
+- RTL corrections
+
+**Stage 4 — Responsive implementation**
+- Desktop
+- Laptop
+- Tablet
+- Mobile
+
+**Stage 5 — Simplify Milano CMS**
+- Text and typography only
+- Large live preview
+- Save Draft
+- Publishing
+
+**Stage 6 — Temporary access restrictions**
+- Milano only
+- Hamburger disabled
+- Unfinished brand routes restricted
+
+**Stage 7 — Final QA**
+- Visual comparisons
+- Responsive tests
+- Translation checks
+- CMS editing
+- Publishing
+- TypeScript
+- Production build
+
+Do not stop between stages for routine approval.
+
+If an external dependency is unavailable, document the blocker and continue with independent tasks.
+
+Do not make destructive changes or deploy publicly without explicit authorization.
+
+---
+
+# 11. FINAL ACCEPTANCE CRITERIA
+
+The assignment is complete when:
+
+- Milano is the only publicly available brand experience.
+- All four sections are reconstructed.
+- The new PDF design is followed.
+- Updated fonts and positioning are respected.
+- Supplied backgrounds, cans and icons are used correctly.
+- English, Dari and Pashto work.
+- RTL layouts remain visually balanced.
+- The entire Milano website is responsive.
+- The website remains centred with dark side backgrounds on larger screens.
+- The Milano CMS is simple and text/typography-focused.
+- Large live preview works.
+- Draft saving and publishing work.
+- All major visual alignment issues are corrected.
+- Existing Sippy and Chillup code/data remain untouched.
+- Visual screenshots have been inspected.
+- Production build succeeds.
+
+Provide a concise final summary of completed work, verified tests and any remaining limitations.
+
+**BEGIN NOW. REBUILD THE COMPLETE MILANO EXPERIENCE USING `G-Bevs Recreated Files`, THE NEW EIGHT-PAGE PDF AND THE EXISTING APPLICATION. WORK THROUGH ALL STAGES AUTONOMOUSLY.**

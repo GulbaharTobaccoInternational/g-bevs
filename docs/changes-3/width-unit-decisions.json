@@ -1,0 +1,385 @@
+[
+  {
+    "file": "src/app/globals.css",
+    "changes": [
+      {
+        "line": 655,
+        "value": "6.75vw"
+      },
+      {
+        "line": 659,
+        "value": "4.667vw"
+      },
+      {
+        "line": 663,
+        "value": "2.167vw"
+      },
+      {
+        "line": 666,
+        "value": "2vw"
+      },
+      {
+        "line": 811,
+        "value": "6.4vw"
+      },
+      {
+        "line": 821,
+        "value": "4.3vw"
+      },
+      {
+        "line": 830,
+        "value": "2.25vw"
+      },
+      {
+        "line": 1046,
+        "value": "28vw"
+      },
+      {
+        "line": 1123,
+        "value": "10.8vw"
+      },
+      {
+        "line": 1127,
+        "value": "7.6vw"
+      },
+      {
+        "line": 1131,
+        "value": "3.5vw"
+      },
+      {
+        "line": 1192,
+        "value": "5.8vw"
+      },
+      {
+        "line": 1264,
+        "value": "69.833vw"
+      },
+      {
+        "line": 1321,
+        "value": "5.431vw"
+      },
+      {
+        "line": 1365,
+        "value": "-4vw"
+      },
+      {
+        "line": 1371,
+        "value": "-4vw"
+      },
+      {
+        "line": 1377,
+        "value": "22vw"
+      }
+    ],
+    "decision": "Bound former viewport-width artwork/text/spacing/menu units to the shared 1200px canvas. Height units and responsive media queries retained."
+  },
+  {
+    "file": "src/app/site.css",
+    "changes": [
+      {
+        "line": 135,
+        "value": "4vw"
+      },
+      {
+        "line": 137,
+        "value": "100vw"
+      },
+      {
+        "line": 145,
+        "value": "4.4vw"
+      },
+      {
+        "line": 151,
+        "value": "8.8vw"
+      },
+      {
+        "line": 162,
+        "value": "5.6vw"
+      },
+      {
+        "line": 166,
+        "value": "2.6vw"
+      },
+      {
+        "line": 171,
+        "value": "1.6vw"
+      },
+      {
+        "line": 189,
+        "value": "65vw"
+      },
+      {
+        "line": 356,
+        "value": "3.3vw"
+      },
+      {
+        "line": 446,
+        "value": "3vw"
+      },
+      {
+        "line": 526,
+        "value": "3.5vw"
+      },
+      {
+        "line": 576,
+        "value": "11vw"
+      },
+      {
+        "line": 623,
+        "value": "4vw"
+      },
+      {
+        "line": 800,
+        "value": "17vw"
+      },
+      {
+        "line": 1003,
+        "value": "6vw"
+      },
+      {
+        "line": 1010,
+        "value": "4.5vw"
+      },
+      {
+        "line": 1151,
+        "value": "80vw"
+      }
+    ],
+    "decision": "Bound former viewport-width artwork/text/spacing/menu units to the shared 1200px canvas. Height units and responsive media queries retained."
+  },
+  {
+    "file": "src/app/reference.css",
+    "changes": [],
+    "decision": "Bound former viewport-width artwork/text/spacing/menu units to the shared 1200px canvas. Height units and responsive media queries retained."
+  },
+  {
+    "file": "src/app/november.css",
+    "changes": [
+      {
+        "line": 271,
+        "value": "3vw"
+      },
+      {
+        "line": 336,
+        "value": "6vw"
+      },
+      {
+        "line": 346,
+        "value": "100vw"
+      },
+      {
+        "line": 346,
+        "value": "3vw"
+      },
+      {
+        "line": 356,
+        "value": "5.6vw"
+      },
+      {
+        "line": 367,
+        "value": "4vw"
+      },
+      {
+        "line": 494,
+        "value": "13vw"
+      },
+      {
+        "line": 500,
+        "value": "18vw"
+      },
+      {
+        "line": 505,
+        "value": "13vw"
+      },
+      {
+        "line": 509,
+        "value": "28vw"
+      },
+      {
+        "line": 513,
+        "value": "10vw"
+      },
+      {
+        "line": 517,
+        "value": "15vw"
+      },
+      {
+        "line": 521,
+        "value": "9vw"
+      },
+      {
+        "line": 524,
+        "value": "5vw"
+      },
+      {
+        "line": 525,
+        "value": "5vw"
+      },
+      {
+        "line": 534,
+        "value": "3.3vw"
+      },
+      {
+        "line": 537,
+        "value": "1.8vw"
+      },
+      {
+        "line": 546,
+        "value": "2.3vw"
+      },
+      {
+        "line": 549,
+        "value": "1.4vw"
+      },
+      {
+        "line": 553,
+        "value": "14vw"
+      },
+      {
+        "line": 587,
+        "value": "3vw"
+      },
+      {
+        "line": 688,
+        "value": "3vw"
+      }
+    ],
+    "decision": "Bound former viewport-width artwork/text/spacing/menu units to the shared 1200px canvas. Height units and responsive media queries retained."
+  },
+  {
+    "file": "src/app/sippy-refinements.css",
+    "changes": [
+      {
+        "line": 9,
+        "value": "5vw"
+      },
+      {
+        "line": 27,
+        "value": "18vw"
+      }
+    ],
+    "decision": "Bound former viewport-width artwork/text/spacing/menu units to the shared 1200px canvas. Height units and responsive media queries retained."
+  },
+  {
+    "file": "src/app/premium-sippy.css",
+    "changes": [
+      {
+        "line": 69,
+        "value": "3vw"
+      },
+      {
+        "line": 288,
+        "value": "3vw"
+      },
+      {
+        "line": 411,
+        "value": "6vw"
+      },
+      {
+        "line": 415,
+        "value": "4.5vw"
+      },
+      {
+        "line": 419,
+        "value": "3vw"
+      },
+      {
+        "line": 423,
+        "value": "3vw"
+      }
+    ],
+    "decision": "Bound former viewport-width artwork/text/spacing/menu units to the shared 1200px canvas. Height units and responsive media queries retained."
+  },
+  {
+    "file": "src/app/faithful-sippy.css",
+    "changes": [
+      {
+        "line": 38,
+        "value": "18.5vw"
+      },
+      {
+        "line": 46,
+        "value": "13vw"
+      },
+      {
+        "line": 96,
+        "value": "8.92vw"
+      },
+      {
+        "line": 104,
+        "value": "5.5vw"
+      },
+      {
+        "line": 105,
+        "value": "5.5vw"
+      },
+      {
+        "line": 139,
+        "value": "100vw"
+      },
+      {
+        "line": 160,
+        "value": "100vw"
+      },
+      {
+        "line": 260,
+        "value": "3.1vw"
+      },
+      {
+        "line": 614,
+        "value": "100vw"
+      },
+      {
+        "line": 625,
+        "value": "100vw"
+      },
+      {
+        "line": 626,
+        "value": "100vw"
+      }
+    ],
+    "decision": "Bound former viewport-width artwork/text/spacing/menu units to the shared 1200px canvas. Height units and responsive media queries retained."
+  },
+  {
+    "file": "src/app/brand-reference.css",
+    "changes": [
+      {
+        "line": 148,
+        "value": "15vw"
+      },
+      {
+        "line": 154,
+        "value": "22vw"
+      },
+      {
+        "line": 189,
+        "value": "100vw"
+      },
+      {
+        "line": 721,
+        "value": "100vw"
+      },
+      {
+        "line": 1027,
+        "value": "5.5vw"
+      },
+      {
+        "line": 1030,
+        "value": "11vw"
+      },
+      {
+        "line": 1034,
+        "value": "5.4vw"
+      },
+      {
+        "line": 1038,
+        "value": "7.5vw"
+      },
+      {
+        "line": 1041,
+        "value": "12.5vw"
+      }
+    ],
+    "decision": "Bound former viewport-width artwork/text/spacing/menu units to the shared 1200px canvas. Height units and responsive media queries retained."
+  }
+]

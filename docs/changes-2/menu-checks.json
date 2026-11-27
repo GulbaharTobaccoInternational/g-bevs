@@ -1,0 +1,62 @@
+[
+  {
+    "locale": "fa-AF",
+    "page": "sippy",
+    "bottom": 282.86614990234375,
+    "h": 812,
+    "right": 359,
+    "w": 375,
+    "x": 111,
+    "y": 69.86614990234375
+  },
+  {
+    "locale": "fa-AF",
+    "page": "chillup",
+    "bottom": 311,
+    "h": 812,
+    "right": 359,
+    "w": 375,
+    "x": 74,
+    "y": 70
+  },
+  {
+    "locale": "fa-AF",
+    "page": "milano",
+    "bottom": 311,
+    "h": 812,
+    "right": 359,
+    "w": 375,
+    "x": 74,
+    "y": 70
+  },
+  {
+    "locale": "ps-AF",
+    "page": "sippy",
+    "bottom": 282.80863189697266,
+    "h": 812,
+    "right": 359,
+    "w": 375,
+    "x": 111,
+    "y": 69.80863189697266
+  },
+  {
+    "locale": "ps-AF",
+    "page": "chillup",
+    "bottom": 311,
+    "h": 812,
+    "right": 359,
+    "w": 375,
+    "x": 74,
+    "y": 70
+  },
+  {
+    "locale": "ps-AF",
+    "page": "milano",
+    "bottom": 311,
+    "h": 812,
+    "right": 359,
+    "w": 375,
+    "x": 74,
+    "y": 70
+  }
+]

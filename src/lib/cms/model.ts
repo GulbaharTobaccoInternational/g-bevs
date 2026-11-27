@@ -151,7 +151,11 @@ export function translationProgress(source: Content, target: Content) {
   for (const s of source.sections) {
     const t = target.sections.find((x) => x.id === s.id);
     for (const [k, v] of Object.entries(s.fields))
-      if (s.id !== "fonts" && !/(href|url|destination)$/i.test(k))
+      if (
+        s.id !== "fonts" &&
+        k !== "editorNote" &&
+        !/(href|url|destination)$/i.test(k)
+      )
         add(v, t?.fields[k]);
     for (const [k, v] of Object.entries(s.media)) add(v.alt, t?.media[k]?.alt);
   }
@@ -170,7 +174,11 @@ export function blankTranslation(source: Content): Content {
     s.typography = {};
     s.elementTypography = {};
     for (const k of Object.keys(s.fields))
-      if (s.id !== "fonts" && !/(href|url|destination)$/i.test(k))
+      if (
+        s.id !== "fonts" &&
+        k !== "editorNote" &&
+        !/(href|url|destination)$/i.test(k)
+      )
         s.fields[k] = "";
     for (const m of Object.values(s.media)) m.alt = "";
   }

@@ -1,0 +1,22 @@
+../G bevs website elements/Website Screenshots/Sippy/Product Page/Screen Recording 2026-09-23 at 6.15.42 PM.mov
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '../G bevs website elements/Website Screenshots/Sippy/Product Page/Screen Recording 2026-09-23 at 6.15.42 PM.mov':
+  Metadata:
+    major_brand     : qt  
+    minor_version   : 0
+    compatible_brands: qt  
+    creation_time   : 2026-09-23T14:16:58.000000Z
+    com.apple.quicktime.author: ReplayKitRecording
+    com.apple.quicktime.full-frame-rate-playback-intent: 1
+  Duration: 00:01:15.52, start: 0.000000, bitrate: 11211 kb/s
+  Stream #0:0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1196x876, 11189 kb/s, 50.89 fps, 300 tbr, 600 tbn (default)
+    Metadata:
+      creation_time   : 2026-09-23T14:16:58.000000Z
+      handler_name    : Core Media Video
+      vendor_id       : [0][0][0][0]
+      encoder         : H.264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 101 kb/s (default)
+    Metadata:
+      creation_time   : 2026-09-23T14:16:58.000000Z
+      handler_name    : Core Media Audio
+      vendor_id       : [0][0][0][0]
+At least one output file must be specified

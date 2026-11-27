@@ -6,11 +6,16 @@ import type { SiteData } from "../site/ContentContext";
 export function Preview({
   data,
   section,
+  onSelectSection,
 }: {
   data: SiteData;
   section: string;
+  onSelectSection?: (section: string) => void;
 }) {
   const ref = useRef<HTMLIFrameElement>(null);
+  const windowRef = useRef<HTMLDivElement>(null);
+  const [area, setArea] = useState({ width: 960, height: 720 });
+  const lastSelection = useRef("");
   const [target, setTarget] = useState<HTMLElement | null>(null),
     [size, setSize] = useState(1440),
     [warning, setWarning] = useState(false);
@@ -26,7 +31,10 @@ export function Preview({
       const selected = doc.querySelector(`[data-section="${section}"]`);
       if (selected) {
         (selected as HTMLElement).style.outline = "3px dashed #b59a57";
-        selected.scrollIntoView({ block: "center" });
+        const selection = `${data.document.id}:${data.locale}:${section}`;
+        if (lastSelection.current !== selection)
+          selected.scrollIntoView({ block: "center" });
+        lastSelection.current = selection;
       }
       setWarning(
         [...doc.querySelectorAll("h1,h2,h3,p")].some(
@@ -36,10 +44,39 @@ export function Preview({
     }, 200);
     return () => clearTimeout(id);
   }, [data, section, target]);
+  useEffect(() => {
+    const element = windowRef.current;
+    if (!element) return;
+    const observer = new ResizeObserver(([entry]) =>
+      setArea({
+        width: entry.contentRect.width,
+        height: entry.contentRect.height,
+      }),
+    );
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, []);
+  useEffect(() => {
+    if (window.matchMedia("(max-width: 600px)").matches) setSize(390);
+  }, []);
+  useEffect(() => {
+    const doc = target?.ownerDocument;
+    if (!doc || !onSelectSection) return;
+    const select = (event: MouseEvent) => {
+      const element = event.target as HTMLElement;
+      const selected = element.closest<HTMLElement>("[data-section]");
+      event.preventDefault();
+      event.stopPropagation();
+      if (selected?.dataset.section) onSelectSection(selected.dataset.section);
+    };
+    doc.addEventListener("click", select, true);
+    return () => doc.removeEventListener("click", select, true);
+  }, [target, onSelectSection]);
+  const scale = Math.min(1, area.width / size);
   return (
-    <section className="cms-preview">
+    <section className="cms-preview" id="cms-preview">
       <div className="preview-toolbar">
-        <strong>Live draft preview</strong>
+        <strong>Live preview</strong>
         <select
           aria-label="Preview device"
           value={size}
@@ -51,23 +88,23 @@ export function Preview({
         </select>
       </div>
       <p>
-        Changes here are private until published. Dashed outline marks the
-        selected section.
+        Click a section here to edit it. The outline shows your selection. Only
+        you can see these changes until you publish.
       </p>
       {warning && (
         <p className="cms-warning">
           Text may overflow. Review the font size or shorten this wording.
         </p>
       )}
-      <div className="preview-window">
+      <div className="preview-window" ref={windowRef}>
         <iframe
           ref={ref}
           src="/admin/preview-shell"
           title="Private page preview"
           style={{
             width: size,
-            height: size === 390 ? 844 : 900,
-            transform: `scale(${Math.min(1, 440 / size)})`,
+            height: Math.ceil(area.height / scale),
+            transform: `scale(${scale})`,
             transformOrigin: "top left",
           }}
           onLoad={() => {

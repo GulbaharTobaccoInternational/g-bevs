@@ -1,0 +1,29 @@
+{
+  "typescript": "passed",
+  "productionBuild": "passed",
+  "tests": {
+    "passed": 18,
+    "failed": 0
+  },
+  "httpSmoke": {
+    "localizedRoutes": 18,
+    "restrictedBrands": "pass",
+    "localeRedirects": "pass",
+    "authentication": "pass",
+    "csrf": "pass",
+    "privatePreviews": "pass",
+    "sitemap": "Milano only",
+    "editions": 84,
+    "publishedMilanoEditions": 3,
+    "servedFilesMatchingLocalBytes": 147,
+    "testTextRestored": true
+  },
+  "responsive": {
+    "cases": 24,
+    "issues": []
+  },
+  "allEightReferencePagesAndOverlaysVisuallyReviewed": true,
+  "maximumCanBoxErrorExceptProportionallyPreservedSecondMotionCanPx": 0.0244,
+  "CMSContentSavedOrPublishedDuringCorrection": false,
+  "pushedOrDeployed": false
+}

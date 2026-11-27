@@ -1,0 +1,245 @@
+"use client";
+import { type CSSProperties } from "react";
+import { LanguageLinks, typographyStyle, useSite } from "./ContentContext";
+import type { Section } from "@/lib/cms/model";
+
+const root = "/assets/milano-2026/";
+function Can({ name, className = "" }: { name: string; className?: string }) {
+  return (
+    <img
+      className={`m-can ${className}`}
+      src={`${root}${name}-can.webp`}
+      alt={
+        name === "green" ? "Milano Green Power" : "Milano Classic Energy Drink"
+      }
+      draggable={false}
+    />
+  );
+}
+function Text({
+  section,
+  field,
+  as: Tag = "p",
+  className = "",
+}: {
+  section: Section;
+  field: string;
+  as?: "p" | "h1" | "h2" | "h3" | "span";
+  className?: string;
+}) {
+  const data = useSite();
+  const text = section.fields[field];
+  if (!text) return null;
+  const style: CSSProperties = typographyStyle(
+    {
+      ...data.content.typography,
+      ...section.typography,
+      ...section.elementTypography[field],
+    },
+    data.fonts,
+  );
+  return (
+    <Tag
+      className={className}
+      data-content={`${section.id}.${field}`}
+      style={style}
+    >
+      {text}
+    </Tag>
+  );
+}
+function Icon({ n }: { n: number }) {
+  return (
+    <img
+      className="m-icon"
+      src={`${root}icon-${n}.svg`}
+      alt=""
+      aria-hidden="true"
+    />
+  );
+}
+function Heading({
+  section,
+  hero = false,
+}: {
+  section: Section;
+  hero?: boolean;
+}) {
+  return (
+    <div className={`m-heading ${hero ? "m-hero-heading" : ""}`}>
+      <Text section={section} field="eyebrow" className="m-eyebrow" />
+      <Text section={section} field="heading" as={hero ? "h1" : "h2"} />
+    </div>
+  );
+}
+export function Milano() {
+  const data = useSite();
+  const sections = ["hero", "classic", "two-sides", "motion"]
+    .map((id) => data.content.sections.find((s) => s.id === id))
+    .filter((s): s is Section => !!s?.visible);
+  const direction = data.locale === "en" ? "ltr" : "rtl";
+  return (
+    <main className="milano-new" data-locale={data.locale} dir="ltr">
+      {sections.map((section) => (
+        <section
+          key={section.id}
+          id={section.id}
+          data-section={section.id}
+          className={`m-section m-${section.id}`}
+        >
+          {section.id === "hero" && (
+            <>
+              <header className="m-header">
+                <a
+                  href={`/${data.requestedLocale}/milano`}
+                  aria-label="Milano home"
+                >
+                  <img src="/assets/reference/milano-logo.webp" alt="Milano" />
+                </a>
+                <LanguageLinks fixedLabels />
+              </header>
+              <div className="m-hero-copy" dir={direction}>
+                <Heading section={section} hero />
+                <div className="m-slogan">
+                  <Icon n={1} />
+                  <Text section={section} field="subtitle" />
+                </div>
+                <Text section={section} field="body" className="m-body" />
+                <div className="m-hero-features">
+                  {[2, 3, 4, 6].map((n, i) => (
+                    <article className="m-hero-feature" key={n}>
+                      <Icon n={n} />
+                      <Text section={section} field={`benefit${i + 1}`} />
+                    </article>
+                  ))}
+                </div>
+              </div>
+              <Can name="hero" className="m-hero-can" />
+            </>
+          )}
+          {section.id === "classic" && (
+            <>
+              <Can name="classic" className="m-classic-can" />
+              <div className="m-classic-copy" dir={direction}>
+                <div className="m-classic-title">
+                  <div className="m-number-group">
+                    <Text
+                      section={section}
+                      field="eyebrow"
+                      className="m-number"
+                    />
+                    <span className="m-rule" />
+                  </div>
+                  <Text section={section} field="heading" as="h2" />
+                </div>
+                <Text section={section} field="body" className="m-body" />
+                <div className="m-classic-features" dir="ltr">
+                  {[2, 7, 5].map((n, i) => (
+                    <article key={n} dir={direction}>
+                      <Icon n={n} />
+                      <Text
+                        section={section}
+                        field={`benefit${i + 1}`}
+                        as="h3"
+                      />
+                      <Text
+                        section={section}
+                        field={`benefit${i + 1}Body`}
+                        className="m-feature-body"
+                      />
+                    </article>
+                  ))}
+                </div>
+              </div>
+            </>
+          )}
+          {section.id === "two-sides" && (
+            <>
+              <div className="m-promo" dir={direction}>
+                <Heading section={section} />
+                <Text section={section} field="body" className="m-body" />
+                <a className="m-contact-button" href="#contact">
+                  <Text section={section} field="cta" as="span" />
+                  <svg
+                    viewBox="0 0 30 24"
+                    width="24"
+                    height="20"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M0 12h27M17 2l10 10-10 10"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                    />
+                  </svg>
+                </a>
+              </div>
+              {(
+                [
+                  ["classic", "black"],
+                  ["green", "green"],
+                ] as const
+              ).map(([key, can]) => (
+                <div className={`m-variant m-variant-${key}`} key={key}>
+                  <div className="m-variant-copy" dir={direction}>
+                    <Text section={section} field={key} as="h3" />
+                    <Text
+                      section={section}
+                      field={`${key}Body`}
+                      className="m-body"
+                    />
+                    <span className="m-rule" />
+                  </div>
+                  <Can name={can} />
+                </div>
+              ))}
+            </>
+          )}
+          {section.id === "motion" && (
+            <>
+              <div className="m-motion-copy" dir={direction}>
+                <Heading section={section} />
+                <Text section={section} field="body" className="m-body" />
+              </div>
+              <div
+                className="m-motion-cans"
+                aria-label="Five Milano Classic cans increasing in size"
+              >
+                {[1, 2, 3, 4, 5].map((n) => (
+                  <img
+                    key={n}
+                    src={`${root}motion-can.webp`}
+                    className="m-motion-can"
+                    alt={n === 5 ? "Milano Classic Energy Drink" : ""}
+                    aria-hidden={n !== 5}
+                  />
+                ))}
+              </div>
+            </>
+          )}
+        </section>
+      ))}
+      <footer className="m-footer" id="contact">
+        <img src="/assets/reference/milano-logo.webp" alt="Milano" />
+        <div>
+          {(() => {
+            const f = data.settings.sections.find(
+              (s) => s.id === "identity",
+            )?.fields;
+            return (
+              <>
+                {f?.email && <a href={`mailto:${f.email}`}>{f.email}</a>}
+                {f?.phone && (
+                  <a href={`tel:${f.phone.replace(/[^+0-9]/g, "")}`}>
+                    {f.phone}
+                  </a>
+                )}
+              </>
+            );
+          })()}
+        </div>
+      </footer>
+    </main>
+  );
+}

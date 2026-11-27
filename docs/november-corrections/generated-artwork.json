@@ -1,0 +1,90 @@
+[
+  {
+    "id": "tropical-nectar",
+    "kind": "fruit",
+    "source": "/Users/marketing/.codex/generated_images/01a13e01-f620-7e13-b653-31ad20e8c74d/exec-e7c610a1-4045-457f-9abf-c7b75328b2c3.png",
+    "prompt": "green grapes, a crisp green pear, orange wedges, red raspberries, ripe strawberries and dark purple mixed berries"
+  },
+  {
+    "id": "peach",
+    "kind": "fruit",
+    "source": "/Users/marketing/.codex/generated_images/01a13e01-f620-7e13-b653-31ad20e8c74d/exec-aeed2eeb-f3fe-4c83-8139-ffd98286a51e.png",
+    "prompt": "velvety ripe yellow-red peaches, one sliced peach showing golden flesh and its brown stone, tiny natural green leaves"
+  },
+  {
+    "id": "apple",
+    "kind": "fruit",
+    "source": "/Users/marketing/.codex/generated_images/01a13e01-f620-7e13-b653-31ad20e8c74d/exec-04a00eb9-189a-438f-9705-4d61bb7e2eaf.png",
+    "prompt": "shiny red apples, a sliced apple with cream-coloured flesh, a few green leaves"
+  },
+  {
+    "id": "guava",
+    "kind": "fruit",
+    "source": "/Users/marketing/.codex/generated_images/01a13e01-f620-7e13-b653-31ad20e8c74d/exec-b68c6406-0344-4906-99ad-3bd7ab699a3f.png",
+    "prompt": "fresh pale-green guavas, cut guavas with vivid pink centres and tiny seeds, a few green leaves"
+  },
+  {
+    "id": "orange",
+    "kind": "fruit",
+    "source": "/Users/marketing/.codex/generated_images/01a13e01-f620-7e13-b653-31ad20e8c74d/exec-637fc538-01ec-4680-b555-36311beea090.png",
+    "prompt": "ripe whole oranges and freshly cut orange halves and wedges, a few natural green leaves"
+  },
+  {
+    "id": "mango",
+    "kind": "fruit",
+    "source": "/Users/marketing/.codex/generated_images/01a13e01-f620-7e13-b653-31ad20e8c74d/exec-118b5186-86fa-4147-b758-1e7cc75f4634.png",
+    "prompt": "ripe golden mangoes, mango cheeks cut into juicy cubes, sliced golden flesh, a few mango leaves"
+  },
+  {
+    "id": "colada",
+    "kind": "fruit",
+    "source": "/Users/marketing/.codex/generated_images/01a13e01-f620-7e13-b653-31ad20e8c74d/exec-1e1996b5-19f0-4ed9-b436-2bd34525dc8e.png",
+    "prompt": "ripe golden mango, mango cubes and a freshly opened brown coconut with white flesh, green leaves"
+  },
+  {
+    "id": "tropical-drink",
+    "kind": "fruit",
+    "source": "/Users/marketing/.codex/generated_images/01a13e01-f620-7e13-b653-31ad20e8c74d/exec-92231f4c-a0e6-45fe-87d8-60292067f1b6.png",
+    "prompt": "golden mango cheeks, pale-green guava halves with pink centres and bright orange halves, green leaves"
+  },
+  {
+    "id": "tropical-nectar",
+    "kind": "glass",
+    "source": "/Users/marketing/.codex/generated_images/01a13e01-f620-7e13-b653-31ad20e8c74d/exec-5330d488-8967-4536-aaf1-4bb645ab26ff.png"
+  },
+  {
+    "id": "peach",
+    "kind": "glass",
+    "source": "/Users/marketing/.codex/generated_images/01a13e01-f620-7e13-b653-31ad20e8c74d/exec-1d7b90c0-4bb0-4962-bc9b-61727db9d573.png"
+  },
+  {
+    "id": "apple",
+    "kind": "glass",
+    "source": "/Users/marketing/.codex/generated_images/01a13e01-f620-7e13-b653-31ad20e8c74d/exec-c9560e73-a912-4649-8d53-4aded0ea8b86.png"
+  },
+  {
+    "id": "guava",
+    "kind": "glass",
+    "source": "/Users/marketing/.codex/generated_images/01a13e01-f620-7e13-b653-31ad20e8c74d/exec-12878c2b-7ba6-47c8-aa48-467bb643da07.png"
+  },
+  {
+    "id": "orange",
+    "kind": "glass",
+    "source": "/Users/marketing/.codex/generated_images/01a13e01-f620-7e13-b653-31ad20e8c74d/exec-096be7a4-c7dc-4c03-aa74-df1ef06ef76f.png"
+  },
+  {
+    "id": "mango",
+    "kind": "glass",
+    "source": "/Users/marketing/.codex/generated_images/01a13e01-f620-7e13-b653-31ad20e8c74d/exec-34ad520a-62e8-4813-8d91-e0cd1ea072c0.png"
+  },
+  {
+    "id": "colada",
+    "kind": "glass",
+    "source": "/Users/marketing/.codex/generated_images/01a13e01-f620-7e13-b653-31ad20e8c74d/exec-f20b6074-be34-4193-aba8-41be53de1389.png"
+  },
+  {
+    "id": "tropical-drink",
+    "kind": "glass",
+    "source": "/Users/marketing/.codex/generated_images/01a13e01-f620-7e13-b653-31ad20e8c74d/exec-079d6957-6e33-4a90-9fe2-dc0dee077d6a.png"
+  }
+]

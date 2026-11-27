@@ -2,11 +2,11 @@
 
 ## Everyday editing
 
-1. Sign in at `/admin`. Choose a brand card or open Pages / Products and choose an item.
+1. Sign in at `/admin`. Choose a brand card, Edit Website or Manage Products, then choose an item.
 2. Choose English, Dari or Pashto. The CMS interface stays English. Translation fields show the English source underneath.
-3. Select a section. Edit its headline, descriptions, labels, links, visibility or display order. The dashed outline in the preview identifies the selected section.
-4. Open an image slot to choose an existing image or upload a replacement. Add an image description, choose contain/crop, and adjust the focal point. Review low-resolution, aspect-ratio and transparency warnings. Original Sippy decorative positions remain design-controlled.
-5. Open Typography & language. Apply changes to the page, section or individual text field. Font family, weight, size, line height, letter spacing and alignment are available. Restore inherited typography removes the local override.
+3. Select a section from the ordered list or click it in the large preview. Edit its headline, descriptions or labels. The dashed outline identifies the selected section. Only text rendered by the Sippy product presentation is shown to ordinary content managers.
+4. Open Font & text style to select the font, size and alignment for the page, section or individual text field. Advanced text settings contain weight, line height and letter spacing. Restore original text style removes the local override.
+5. Administrators can expand Administrator settings for images, links, visibility, display order and technical configuration. Ordinary content managers do not see those controls or the Images & Fonts module. Original Sippy decorative positions remain design-controlled.
 6. Choose Desktop, Tablet or Mobile in Live draft preview. The preview shows unsaved changes and is only accessible to authenticated staff.
 7. Save draft, or Send for review. Neither changes the public website. Cancel changes asks before discarding local edits. Navigating away with unsaved changes is guarded.
 8. An authorized publisher selects Publish after saving. A successful publish switches the public revision immediately. Validation errors leave the existing public version in place.
@@ -25,7 +25,7 @@ Language buttons keep visitors on the equivalent page. Until that language is pu
 
 ## Products, pages and navigation
 
-Use + New product or + New page to create a draft with a stable URL. Select the brand and design theme, then fill the content and image slots. Product collection order is in Page & SEO. Publish to make it public; Unpublish archives the current edition without deleting its revisions. Existing URLs are stable rather than silently renamed.
+Administrators can add a product or page to create a draft with a stable URL. Select the brand and design theme, then fill the content and image slots under Administrator settings. Publish to make it public; Unpublish archives the current edition without deleting its revisions. Existing URLs are stable rather than silently renamed.
 
 Navigation supports additional links, display order and visibility. Footer links and approved business contact fields live in Website settings. Contact/legal templates are initially unpublished; publish approved content before adding links to them. The Sippy hero uses its original nine-product composition; large catalogue expansion needs layout review, although product pages also expose the full related-product collection.
 
@@ -43,4 +43,4 @@ Revision history lists saves and publishes. Restore copies the selected revision
 - Content Editor: edit authorized content, save drafts, submit for review and restore into drafts.
 - Publisher: editor capabilities plus publish/unpublish authorized content.
 
-Brand restrictions are enforced on the server. An empty brand selection means all brands and shared content. A scoped user cannot edit global navigation/settings or unrelated drafts. The media/font library is shared by the editorial team. Disabling a user invalidates their sessions; the current administrator cannot disable or demote themselves.
+Brand restrictions are enforced on the server. An empty brand selection means all brands and shared content. A scoped user cannot edit global navigation/settings or unrelated drafts. The media/font library is managed by administrators; verified fonts remain selectable by content managers. Disabling a user invalidates their sessions; the current administrator cannot disable or demote themselves.

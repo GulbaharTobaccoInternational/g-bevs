@@ -1,0 +1,38 @@
+- link:
+  - /url: ./
+- link:
+  - /url: ./
+- link:
+  - /url: ./chillup
+- link "Dari":
+  - /url: ./milano-dari
+  - paragraph: Dari
+- link "Pashto":
+  - /url: ./chillup-pasto
+  - paragraph: Pashto
+- link "English":
+  - /url: ./milano
+  - paragraph: English
+- paragraph: Home
+- paragraph: Products
+- paragraph: Contact
+- paragraph: FAQ
+- paragraph: Terms & Conditions
+- paragraph: Careers
+- paragraph: Offices
+- paragraph: Regulations
+- paragraph: Certifications
+- paragraph: Permissions
+- paragraph: Product information
+- paragraph: Preservatives
+- paragraph: Content
+- paragraph: Graph
+- paragraph: Sitemap
+- paragraph: 00 11 22 33 44 55
+- paragraph: contact@g-bevs.com
+- link:
+  - /url: ./
+- link "Create a free website with Framer, the website builder loved by startups, designers and agencies.":
+  - /url: https://www.framer.com
+  - paragraph: Create a free website with Framer, the website builder loved by startups, designers and agencies.
+- iframe [id="__framer-editorbar"]

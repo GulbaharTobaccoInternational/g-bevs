@@ -1,23 +1,21 @@
+import { requestUser } from "@/lib/cms/request-user";
+import { ACCESS_COOKIE, sharedAccessEnabled } from "@/lib/site-access/session";
 import { cookies } from "next/headers";
 import { z } from "zod";
-import {
-  checkOrigin,
-  getUser,
-  hashToken,
-  HttpError,
-  login,
-} from "@/lib/cms/auth";
+import { checkOrigin, hashToken, HttpError, login } from "@/lib/cms/auth";
 import { database } from "@/lib/cms/db";
 export const runtime = "nodejs";
 export async function GET() {
   return Response.json(
-    { user: await getUser((await cookies()).get("g-bevs-session")?.value) },
+    { user: await requestUser() },
     { headers: { "Cache-Control": "no-store" } },
   );
 }
 export async function POST(request: Request) {
   try {
     checkOrigin(request);
+    if (sharedAccessEnabled())
+      throw new HttpError(403, "Use the website access code.");
     const value = z
       .object({
         email: z.email().max(254),
@@ -57,6 +55,7 @@ export async function DELETE(request: Request) {
         await database()
       ).query("DELETE FROM sessions WHERE token_hash=$1", [hashToken(token)]);
     jar.delete("g-bevs-session");
+    if (sharedAccessEnabled()) jar.delete(ACCESS_COOKIE);
     return Response.json({ ok: true });
   } catch {
     return Response.json({ error: "Unable to sign out." }, { status: 403 });

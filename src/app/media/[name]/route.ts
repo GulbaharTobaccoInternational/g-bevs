@@ -1,15 +1,12 @@
-import { cookies } from "next/headers";
-import { getUser, HttpError } from "@/lib/cms/auth";
+import { requestUser } from "@/lib/cms/request-user";
+import { HttpError } from "@/lib/cms/auth";
 import { readUpload } from "@/lib/cms/uploads";
 export async function GET(
   _request: Request,
   { params }: { params: Promise<{ name: string }> },
 ) {
   try {
-    const m = await readUpload(
-      (await params).name,
-      await getUser((await cookies()).get("g-bevs-session")?.value),
-    );
+    const m = await readUpload((await params).name, await requestUser());
     return new Response(new Uint8Array(m.data), {
       headers: {
         "Content-Type": m.mime,

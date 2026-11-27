@@ -2,7 +2,12 @@
 import { useEffect } from "react";
 import { ContentProvider, type SiteData } from "./ContentContext";
 import { SippyHome } from "../sippy/SippyHome";
-import { BrandPage, LandingPage, ProductPage } from "./BrandPages";
+import { BrandPage, ProductPage } from "./BrandPages";
+import { DropletMotion } from "./DropletMotion";
+import { ReferenceProductPage } from "./ReferencePages";
+import { ReferenceLanding, ReferenceBrandPage } from "./BrandReference";
+import { WebsiteShell } from "./WebsiteShell";
+import { Milano } from "./Milano";
 export function PublicRenderer({ data }: { data: SiteData }) {
   useEffect(() => {
     if (window.location.pathname.startsWith("/admin")) return;
@@ -16,11 +21,8 @@ export function PublicRenderer({ data }: { data: SiteData }) {
     data.settings.sections.find((s) => s.id === "identity")?.fields || {};
   return (
     <ContentProvider data={data}>
-      <div
-        lang={data.locale}
-        dir={data.locale === "en" ? "ltr" : "rtl"}
-        className={data.locale === "en" ? "locale-en" : "locale-rtl"}
-      >
+      <WebsiteShell brand={data.document.brand} locale={data.locale}>
+        {data.document.brand === "sippy" && <DropletMotion />}
         {data.preview && (
           <div className="preview-banner">
             {f.draftNotice || "Draft preview"}
@@ -31,16 +33,24 @@ export function PublicRenderer({ data }: { data: SiteData }) {
             {f.translationNotice}
           </aside>
         )}
-        {data.document.id === "home" ? (
-          <LandingPage />
+        {data.document.id === "milano-home" ? (
+          <Milano />
+        ) : data.document.id === "home" ? (
+          <ReferenceLanding />
         ) : data.document.id === "sippy-home" ? (
           <SippyHome />
         ) : data.document.kind === "product" ? (
-          <ProductPage />
+          data.document.brand === "sippy" ? (
+            <ReferenceProductPage />
+          ) : (
+            <ProductPage />
+          )
+        ) : ["chillup-home", "milano-home"].includes(data.document.id) ? (
+          <ReferenceBrandPage />
         ) : (
           <BrandPage />
         )}
-      </div>
+      </WebsiteShell>
     </ContentProvider>
   );
 }

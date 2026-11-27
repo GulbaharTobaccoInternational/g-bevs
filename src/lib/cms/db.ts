@@ -44,6 +44,8 @@ export function database(): Promise<Database> {
         },
       };
     } else {
+      if (process.env.VERCEL)
+        throw new Error("A persistent DATABASE_URL is required on Vercel.");
       const dir =
         process.env.CMS_DATA_DIR ||
         path.join(process.cwd(), ".data", "postgres");

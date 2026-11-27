@@ -1,5 +1,5 @@
-import { cookies } from "next/headers";
-import { checkOrigin, getUser, HttpError } from "@/lib/cms/auth";
+import { requestUser } from "@/lib/cms/request-user";
+import { checkOrigin, HttpError } from "@/lib/cms/auth";
 import {
   deleteUpload,
   limitedForm,
@@ -8,7 +8,7 @@ import {
 } from "@/lib/cms/uploads";
 export const runtime = "nodejs";
 async function user() {
-  const u = await getUser((await cookies()).get("g-bevs-session")?.value);
+  const u = await requestUser();
   if (!u) throw new HttpError(401, "Please sign in.");
   return u;
 }

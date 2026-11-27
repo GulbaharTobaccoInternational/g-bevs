@@ -59,14 +59,18 @@ export function typographyStyle(t: Typography, fonts: Font[]): CSSProperties {
     fontFamily: t.font ? fonts.find((f) => f.id === t.font)?.family : undefined,
     fontWeight: t.weight,
     fontSize: t.size
-      ? `clamp(${Math.min(t.size, 24)}px, ${t.size / 12}vw, ${t.size}px)`
+      ? `clamp(${Math.min(t.size, 24)}px, calc(${t.size / 12} * var(--site-unit, 12px)), ${t.size}px)`
       : undefined,
     lineHeight: t.lineHeight,
     letterSpacing: t.spacing !== undefined ? `${t.spacing}px` : undefined,
     textAlign: t.align,
   };
 }
-export function useTextStyle(sectionId: string, field?: string) {
+export function useTextStyle(
+  sectionId: string,
+  field?: string,
+  useLanguageFont = true,
+) {
   const d = useSite(),
     s = d.content.sections.find((x) => x.id === sectionId);
   const languageFont = d.settings.sections.find((x) => x.id === "fonts")
@@ -76,7 +80,7 @@ export function useTextStyle(sectionId: string, field?: string) {
   return typographyStyle(
     {
       ...d.settings.typography,
-      ...(languageFont ? { font: languageFont } : {}),
+      ...(useLanguageFont && languageFont ? { font: languageFont } : {}),
       ...d.brand?.typography,
       ...d.content.typography,
       ...s?.typography,
@@ -93,21 +97,43 @@ export function Copy({
   field,
   as: Tag = "span",
   className = "",
+  numeric = false,
+  naturalWrap = false,
 }: {
   section: string;
   field: string;
   as?: "span" | "h1" | "h2" | "h3" | "p";
   className?: string;
+  numeric?: boolean;
+  naturalWrap?: boolean;
 }) {
   const s = useSection(section);
-  const style = useTextStyle(section, field);
+  const data = useSite();
+  const style = useTextStyle(section, field, !numeric);
+  // A numeric design marker keeps its display face across languages. A field's
+  // explicit font selection still takes precedence over that design default.
+  if (numeric) {
+    const selectedFont = typographyStyle(
+      s?.elementTypography[field] || {},
+      data.fonts,
+    ).fontFamily;
+    style.fontFamily = selectedFont?.includes("Noto Naskh Arabic")
+      ? undefined
+      : selectedFont;
+  }
+  const text = numeric
+    ? s?.fields[field].replace(/[\u0660-\u0669\u06f0-\u06f9]/g, (digit) =>
+        String(digit.charCodeAt(0) % 16),
+      )
+    : s?.fields[field];
   return s?.visible && s.fields[field] ? (
     <Tag
       className={className}
-      style={{ whiteSpace: "pre-line", ...style }}
+      style={{ whiteSpace: naturalWrap ? "normal" : "pre-line", ...style }}
       data-content={`${section}.${field}`}
+      data-numeric={numeric || undefined}
     >
-      {s.fields[field]}
+      {text}
     </Tag>
   ) : null;
 }
@@ -190,7 +216,9 @@ export function Media({
     />
   ) : null;
 }
-export function LanguageLinks() {
+export function LanguageLinks({
+  fixedLabels = false,
+}: { fixedLabels?: boolean } = {}) {
   const d = useSite();
   const labels =
     d.navigation.sections.find((s) => s.id === "labels")?.fields || {};
@@ -203,7 +231,7 @@ export function LanguageLinks() {
           aria-current={l === d.requestedLocale ? "page" : undefined}
           lang={l}
         >
-          {labels[["english", "dari", "pashto"][i]] ||
+          {(!fixedLabels && labels[["english", "dari", "pashto"][i]]) ||
             ["English", "Dari", "Pashto"][i]}
         </a>
       ))}

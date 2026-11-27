@@ -1,0 +1,548 @@
+[
+  {
+    "documentId": "sippy-home",
+    "sectionId": "benefits",
+    "field": "leaf",
+    "locale": "en",
+    "value": "Your daily pause",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "No Artificial\nSweeteners"
+    ],
+    "originalValue": "No Artificial\nSweeteners"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "benefits",
+    "field": "flask",
+    "locale": "en",
+    "value": "Full of flavour",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "No Artificial\nFlavours"
+    ],
+    "originalValue": "No Artificial\nFlavours"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "benefits",
+    "field": "fruit",
+    "locale": "en",
+    "value": "Fruit-inspired character",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Made with\nReal Fruit"
+    ],
+    "originalValue": "Made with\nReal Fruit"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "benefits",
+    "field": "carton",
+    "locale": "en",
+    "value": "A handy pack",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "200 ml Convenient\nPack"
+    ],
+    "originalValue": "200 ml Convenient\nPack"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "real-fruit",
+    "field": "heading",
+    "locale": "en",
+    "value": "Fruit-inspired\ncharacter",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Real\nFruit"
+    ],
+    "originalValue": "Real\nFruit"
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "real-fruit",
+    "field": "body",
+    "locale": "en",
+    "value": "A colourful fruity taste in every sip.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Made with carefully selected fruits to deliver\na naturally delicious taste in every sip."
+    ],
+    "originalValue": "Made with carefully selected fruits to deliver\na naturally delicious taste in every sip."
+  },
+  {
+    "documentId": "sippy-home",
+    "sectionId": "natural-flavour",
+    "field": "subtitle",
+    "locale": "en",
+    "value": "Fruity Flavour",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Natural Flavour"
+    ],
+    "originalValue": "Natural Flavour"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "hero",
+    "field": "body",
+    "locale": "en",
+    "value": "Bold character. Your own rhythm. Milano for the moments you make your own.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Milano Energy Drink is crafted to fuel your mind and body with the perfect boost of caffeine, taurine and B-vitamins."
+    ],
+    "originalValue": "Milano Energy Drink is crafted to fuel your mind and body with the perfect boost of caffeine, taurine and B-vitamins."
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "hero",
+    "field": "benefit1",
+    "locale": "en",
+    "value": "YOUR OWN PACE",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "INSTANT ENERGY"
+    ],
+    "originalValue": "INSTANT ENERGY"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "hero",
+    "field": "benefit2",
+    "locale": "en",
+    "value": "YOUR NEXT MOMENT",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "ENHANCED FOCUS"
+    ],
+    "originalValue": "ENHANCED FOCUS"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "hero",
+    "field": "benefit3",
+    "locale": "en",
+    "value": "KEEP MOVING",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "BOOSTS PERFORMANCE"
+    ],
+    "originalValue": "BOOSTS PERFORMANCE"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "hero",
+    "field": "benefit4",
+    "locale": "en",
+    "value": "DISTINCTIVE STYLE",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "PREMIUM QUALITY"
+    ],
+    "originalValue": "PREMIUM QUALITY"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "classic",
+    "field": "body",
+    "locale": "en",
+    "value": "A bold companion for your own kind of moment.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "A bold blend that delivers powerful energy, sharpens focus and keeps you unstoppable."
+    ],
+    "originalValue": "A bold blend that delivers powerful energy, sharpens focus and keeps you unstoppable."
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "classic",
+    "field": "benefit1",
+    "locale": "en",
+    "value": "CHARACTER",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "CAFFEINE"
+    ],
+    "originalValue": "CAFFEINE"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "classic",
+    "field": "benefit2",
+    "locale": "en",
+    "value": "MOMENTS",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "TAURINE"
+    ],
+    "originalValue": "TAURINE"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "classic",
+    "field": "benefit3",
+    "locale": "en",
+    "value": "STYLE",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "B-VITAMINS"
+    ],
+    "originalValue": "B-VITAMINS"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "classic",
+    "field": "benefit1Body",
+    "locale": "en",
+    "value": "Bold by design",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "For instant boost"
+    ],
+    "originalValue": "For instant boost"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "classic",
+    "field": "benefit2Body",
+    "locale": "en",
+    "value": "For your kind of day",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "For endurance"
+    ],
+    "originalValue": "For endurance"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "classic",
+    "field": "benefit3Body",
+    "locale": "en",
+    "value": "Make it yours",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "For daily energy"
+    ],
+    "originalValue": "For daily energy"
+  },
+  {
+    "documentId": "milano-home",
+    "sectionId": "two-sides",
+    "field": "greenBody",
+    "locale": "en",
+    "value": "Clean lines.\nBold character.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Clean. Strong.\nNaturally energizing."
+    ],
+    "originalValue": "Clean. Strong.\nNaturally energizing."
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "benefit1",
+    "locale": "en",
+    "value": "LEMON & LIME",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "NO ARTIFICIAL\nCOLOURS"
+    ],
+    "originalValue": "NO ARTIFICIAL\nCOLOURS"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "benefit1Body",
+    "locale": "en",
+    "value": "A citrus moment",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Only natural flavours"
+    ],
+    "originalValue": "Only natural flavours"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "benefit2",
+    "locale": "en",
+    "value": "DISTINCTIVE\nFLAVOUR",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "QUALITY\nINGREDIENTS"
+    ],
+    "originalValue": "QUALITY\nINGREDIENTS"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "benefit2Body",
+    "locale": "en",
+    "value": "A citrus moment",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Selected with care"
+    ],
+    "originalValue": "Selected with care"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "benefit3",
+    "locale": "en",
+    "value": "YOUR\nMOMENT",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "TRUSTED\nBRAND"
+    ],
+    "originalValue": "TRUSTED\nBRAND"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "benefit3Body",
+    "locale": "en",
+    "value": "For the occasions you make",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Loved by thousands"
+    ],
+    "originalValue": "Loved by thousands"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "benefit4",
+    "locale": "en",
+    "value": "TAKE A\nPAUSE",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "RECYCLABLE\nCAN"
+    ],
+    "originalValue": "RECYCLABLE\nCAN"
+  },
+  {
+    "documentId": "chillup-home",
+    "sectionId": "citrus",
+    "field": "benefit4Body",
+    "locale": "en",
+    "value": "Make time for yourself",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Better for tomorrow"
+    ],
+    "originalValue": "Better for tomorrow"
+  },
+  {
+    "documentId": "guava-nectar",
+    "sectionId": "flavour-notes",
+    "field": "item1Body",
+    "locale": "en",
+    "value": "An everyday pause with a fruity character.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Soft, sweet and rich in natural goodness."
+    ],
+    "originalValue": "Soft, sweet and rich in natural goodness."
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "flavour-notes",
+    "field": "item1Body",
+    "locale": "en",
+    "value": "An everyday pause with a fruity character.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Soft, sweet and rich in natural goodness."
+    ],
+    "originalValue": "Soft, sweet and rich in natural goodness."
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "refreshment",
+    "field": "item4Title",
+    "locale": "en",
+    "value": "Full mango character",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Less sugar, full mango taste"
+    ],
+    "originalValue": "Less sugar, full mango taste"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "every-day",
+    "field": "item1Title",
+    "locale": "en",
+    "value": "A fruity moment",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Real Fruit Goodness"
+    ],
+    "originalValue": "Real Fruit Goodness"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "every-day",
+    "field": "item2Title",
+    "locale": "en",
+    "value": "Full of flavour",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "No Artificial Additives"
+    ],
+    "originalValue": "No Artificial Additives"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "every-day",
+    "field": "item3Title",
+    "locale": "en",
+    "value": "A fruity moment",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Refreshing & Light"
+    ],
+    "originalValue": "Refreshing & Light"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "every-day",
+    "field": "item4Title",
+    "locale": "en",
+    "value": "Made for your moments",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Hydrating & Energizing"
+    ],
+    "originalValue": "Hydrating & Energizing"
+  },
+  {
+    "documentId": "mango-nectar",
+    "sectionId": "every-day",
+    "field": "item5Title",
+    "locale": "en",
+    "value": "A handy pack",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "200 ml Convenient Pack"
+    ],
+    "originalValue": "200 ml Convenient Pack"
+  },
+  {
+    "documentId": "apple-drink",
+    "sectionId": "flavour-notes",
+    "field": "item1Body",
+    "locale": "en",
+    "value": "An everyday pause with a fruity character.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Soft, sweet and rich in natural goodness."
+    ],
+    "originalValue": "Soft, sweet and rich in natural goodness."
+  },
+  {
+    "documentId": "tropical-drink",
+    "sectionId": "flavour-notes",
+    "field": "item1Body",
+    "locale": "en",
+    "value": "An everyday pause with a fruity character.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "Soft, sweet and rich in natural goodness."
+    ],
+    "originalValue": "Soft, sweet and rich in natural goodness."
+  },
+  {
+    "documentId": "milano-classic",
+    "sectionId": "hero",
+    "field": "body",
+    "locale": "en",
+    "value": "A bold companion for your own kind of moment.",
+    "source": "ai-corrected",
+    "reviewStatus": "needs-review",
+    "sourceReference": "Neutral creative replacement; factual verification required for original claim",
+    "initialValues": [
+      "A bold blend that delivers powerful energy, sharpens focus and keeps you unstoppable."
+    ],
+    "originalValue": "A bold blend that delivers powerful energy, sharpens focus and keeps you unstoppable."
+  }
+]

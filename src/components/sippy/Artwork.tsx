@@ -31,6 +31,16 @@ export function Artwork({
   const replacement = useAsset(asset),
     compact = useAsset(compactAsset || ""),
     link = useLocalLink();
+  // Upgrade only the original decorative defaults; keep CMS replacements intact.
+  const sharperDefaults: Record<string, string> = {
+    "bottom-splash.webp": "/assets/reference/bottom-splash-crisp.webp",
+    "pink-splash.webp": "/assets/reference/pink-splash-hires.webp",
+  };
+  const src =
+    sharperDefaults[asset] &&
+    (!replacement || replacement.src === `/assets/${asset}`)
+      ? sharperDefaults[asset]
+      : replacement?.src || `/assets/${asset}`;
   const placement = {
     "--art-design-x": `${x}px`,
     "--art-design-width": `${width}px`,
@@ -49,7 +59,7 @@ export function Artwork({
         />
       )}
       <img
-        src={replacement?.src || `/assets/${asset}`}
+        src={src}
         alt={replacement?.alt || alt}
         style={{
           objectFit: replacement?.fit,

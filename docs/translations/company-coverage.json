@@ -1,0 +1,1062 @@
+[
+  {
+    "page": 1,
+    "widget": "Paragraph-6auUjeB-DW",
+    "mappingName": "byJG7i0WM",
+    "originalValue": "بهتری ميوه هاى استوايى\n \nدرهر بار نوشیدن\nترکیبی گوارا از میوەهای دست چین استوایی، موزون در هر زمان\n",
+    "targetSection": "sippy-home/intro",
+    "importedFields": [
+      "sippy-home/intro/heading/fa-AF",
+      "sippy-home/intro/subtitle/fa-AF",
+      "sippy-home/intro/body/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 1,
+    "widget": "Paragraph-XdnDJnn-XP",
+    "mappingName": "MUzTKsA8b",
+    "originalValue": "له هرځل کوټ سره \nد استوایي میوو خوند\n پر لاس راټولوشویو استوایي مېوو څخه جوړ شوی تازه او خوندور ترکیب، په هر مهال کې غوره.\n",
+    "targetSection": "sippy-home/intro",
+    "importedFields": [
+      "sippy-home/intro/heading/ps-AF",
+      "sippy-home/intro/subtitle/ps-AF",
+      "sippy-home/intro/body/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 1,
+    "widget": "Paragraph-PL6HcvFV5r",
+    "mappingName": "pmdPIqLIh",
+    "originalValue": "بدون ذایقه و طعم هاى مصنوعى\nتهيه شده از ميوه های طبیعی برای لذت بیشتر سرد بنوشید \n در قطی ٢٠٠ ميلى ليترى مناسب.\n",
+    "targetSection": "sippy-home/benefits",
+    "importedFields": [
+      "sippy-home/benefits/snow/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 1,
+    "widget": "Paragraph-MDV2_kjIGC",
+    "mappingName": "gANyB-dvF",
+    "originalValue": "پرته له خوږوالې\n پرته له مصنوعي خوند \n\nله اصلي مېوو څخه جوړ شوی\nسوړحالت کې یې وڅښۍ\nپه ۲۰۰ ملي لیتره مناسبې قوطۍ کې \n",
+    "targetSection": "sippy-home/benefits",
+    "importedFields": [
+      "sippy-home/benefits/snow/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 1,
+    "widget": "Paragraph-mtXNUr-JVT",
+    "mappingName": "ODzm4Gcce",
+    "originalValue": "ميوه‌های واقعی \nطراوت واقعى\nتهيه شده از ميوه های طبیعی، تا طعم طبيعى و دلپذيری در هر بار نوشیدن به ارمغان بیاورد.\n",
+    "targetSection": "sippy-home/real-fruit",
+    "importedFields": [
+      "sippy-home/real-fruit/subtitle/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 1,
+    "widget": "Paragraph-OERR_3L-O2",
+    "mappingName": "cRdzpHC2_",
+    "originalValue": "سوچه مېوې\nسوچه تازه والې \nله غوره مېوو څخه جوړ شوی، ترڅو په هره کوټ کې طبیعي او خوندور خوند وړاندې کړي.\n",
+    "targetSection": "sippy-home/real-fruit",
+    "importedFields": [
+      "sippy-home/real-fruit/subtitle/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 2,
+    "widget": "Paragraph-3HYALjL8gz",
+    "mappingName": "X8GJO434J",
+    "originalValue": "سرشار از ذایقه طبيعى\n\nهر قطی سرشار از ذایقه میوه های تازه است كه نشاط و تازه‌گی میبخشند.\n",
+    "targetSection": "sippy-home/natural-flavour",
+    "importedFields": [
+      "sippy-home/natural-flavour/heading/fa-AF",
+      "sippy-home/natural-flavour/body/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 2,
+    "widget": "Paragraph-DipbqDlHWz",
+    "mappingName": "plHjr8_Pz",
+    "originalValue": " له طبیعي خوندونو ډکه\nهره قطی د خوږو مېوو له خوندونو نه ډکه له یوه ریښتنې تازه والې سره.",
+    "targetSection": "sippy-home/natural-flavour",
+    "importedFields": [
+      "sippy-home/natural-flavour/heading/ps-AF",
+      "sippy-home/natural-flavour/body/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 2,
+    "widget": "Paragraph-uV1CiI_-MQ",
+    "mappingName": "Vy2m3Ax7R",
+    "originalValue": "مناسب \nبراى هر زمان\n\nچه در خانه باشيد وچه در بیرون، Sippy انتخابى عالی برای طراوت شماست.\n",
+    "targetSection": "sippy-home/every-moment",
+    "importedFields": [
+      "sippy-home/every-moment/heading/fa-AF",
+      "sippy-home/every-moment/subtitle/fa-AF",
+      "sippy-home/every-moment/body/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 2,
+    "widget": "Paragraph-cp2iMjtCbg",
+    "mappingName": "7e5qcj8Yj",
+    "originalValue": " هر مهال \nمناسب\n\nکه په کور کې یاست او که د کور نه بهر، Sippy ستاسو لپاره د تازه‌ والي غوره انتخاب دی.\n",
+    "targetSection": "sippy-home/every-moment",
+    "importedFields": [
+      "sippy-home/every-moment/heading/ps-AF",
+      "sippy-home/every-moment/subtitle/ps-AF",
+      "sippy-home/every-moment/body/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 3,
+    "widget": "Paragraph-CnlaZJ4C6C",
+    "mappingName": "KOyo0DCYR",
+    "originalValue": "سرشار از طعم ام\n\nجوس ام  Sippy طعم خالص و واقعی ام را در هر بار نوشیدن به شما هدیه میدهد. گوارا،‌ ميوه یی و نشاط بخش.\n",
+    "targetSection": "mango-nectar/details",
+    "importedFields": [
+      "mango-nectar/hero/body/fa-AF",
+      "mango-nectar/details/heading/fa-AF",
+      "mango-nectar/details/body/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 3,
+    "widget": "Paragraph-br_z06foKk",
+    "mappingName": "Q7TR7-NLH",
+    "originalValue": "د ام له خوند نه ډک\nد Sippy ام جوس په هر کوټ کې د ام واقعی او استوایي خوند درکوي. خوندور، مېوه‌ ييز او تازه کوونکی.\n",
+    "targetSection": "mango-nectar/details",
+    "importedFields": [
+      "mango-nectar/hero/body/ps-AF",
+      "mango-nectar/details/heading/ps-AF",
+      "mango-nectar/details/body/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 3,
+    "widget": "Paragraph-kZA3WSMQGN",
+    "mappingName": "-UtCKD_w_",
+    "originalValue": "ام: گوارا، لذیذ وسرشار از خواص طبيعى.\n\nسرد: برای لذت بیشتر، سرد بنوشید.\nنشاط بخش: قابل هضم وميوه یی، مناسب هر لحظه روز.\nذایقه: لذت طعم میوه های طبیعی\n",
+    "targetSection": "mango-nectar/flavour-notes",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 3,
+    "widget": "Paragraph-GrDbL0q5QH",
+    "mappingName": "h0LEfMAMy",
+    "originalValue": "ام: ګوارا، خوندور او له طبیعي خواصو څخه ډک.\nیخ:  د خوندور احساس لپاره په یخ حالت کې وڅښئ.\nتازه کوونکی:  شفاف او مېوه‌ ييز، مناسب د هرې ورځې د شېبو لپاره.\nخوند: یو خوندور مېوه‌ ييز خوند \n",
+    "targetSection": "mango-nectar/flavour-notes",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 3,
+    "widget": "Paragraph-GgEbZzrSUj",
+    "mappingName": "ieFlqmDEM",
+    "originalValue": "مناسب  درهر وقت روز \nموزون  در زمان حرکت و تحرک\nذایقه عالى ام، دلخوا هر خانواده\nشكر كمتر، طعم خالص ام\n",
+    "targetSection": "mango-nectar/refreshment",
+    "importedFields": [
+      "mango-nectar/refreshment/item1Title/fa-AF",
+      "mango-nectar/refreshment/item2Title/fa-AF",
+      "mango-nectar/refreshment/item3Title/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 3,
+    "widget": "Paragraph-zqMM1c2gYY",
+    "mappingName": "iwl3Xdo2m",
+    "originalValue": "د ورځې د هر وخت لپاره مناسب\nد تګ را تګ پر مهال مناسب\nد ام غوره خوند چې ټوله کورنۍ یې خوښوي\nلږه خوږوالی ، د ام بشپړ خوند\n",
+    "targetSection": "mango-nectar/refreshment",
+    "importedFields": [
+      "mango-nectar/refreshment/item1Title/ps-AF",
+      "mango-nectar/refreshment/item2Title/ps-AF",
+      "mango-nectar/refreshment/item3Title/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 3,
+    "widget": "Paragraph-2rbxNGvhWz",
+    "mappingName": "mzt0VB-xN",
+    "originalValue": "طراوت هماهنگ با زندگی شما",
+    "targetSection": "mango-nectar/refreshment",
+    "importedFields": [
+      "mango-nectar/refreshment/heading/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 3,
+    "widget": "Paragraph-Cj71h9emsF",
+    "mappingName": "r4cHgp074",
+    "originalValue": "د تازه والې خوند ستاسی له ژوند سره سم",
+    "targetSection": "mango-nectar/refreshment",
+    "importedFields": [
+      "mango-nectar/refreshment/heading/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 4,
+    "widget": "Paragraph-xcaaLYEdK_",
+    "mappingName": "C1QlEi71e",
+    "originalValue": "طعم واقعى ميوه\nبدون افزودنی های مصنوعى\nطراوت بخش و قابل هضم\nآبرسان و انرژی بخش\nدر قطی های ٢٠٠ملى ليترى مناسب \n",
+    "targetSection": "mango-nectar/every-day",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 4,
+    "widget": "Paragraph-RCJ4_Bi_nN",
+    "mappingName": "Nn_hhQ5h4",
+    "originalValue": "د مېوو ریښتنې خوند\nله مصنوعي ترکیباتو پرته\nسپک او تازه کوونکې\nاوبه او انرژی پوره کوونکې\nپه ۲۰۰ ملی لیتره مناسبه قوطی کې    \n",
+    "targetSection": "mango-nectar/every-day",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 4,
+    "widget": "Paragraph-8-R5w4pGrA",
+    "mappingName": "MOpvdJoI6",
+    "originalValue": "مناسب براى شما\nبهتر براى هر روز\n",
+    "targetSection": "mango-nectar/every-day",
+    "importedFields": [
+      "mango-nectar/every-day/heading/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 4,
+    "widget": "Paragraph-87Zv92aeQK",
+    "mappingName": "oRz8sfpDJ",
+    "originalValue": "ستاسی لپاره غوره\nد هرې ورځې لپاره بهتره\n",
+    "targetSection": "mango-nectar/every-day",
+    "importedFields": [
+      "mango-nectar/every-day/heading/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 5,
+    "widget": "Paragraph-NSLCmXXRAV",
+    "mappingName": "D9ao4nUsc",
+    "originalValue": "زندگى كن\nخوش باش\nپرشور زندگي كن\n",
+    "targetSection": "chillup-home/hero",
+    "importedFields": [
+      "chillup-home/hero/eyebrow/fa-AF",
+      "chillup-home/hero/heading/fa-AF",
+      "chillup-home/hero/subtitle/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 5,
+    "widget": "Paragraph-xwNHW9q3gR",
+    "mappingName": "h-gF-kA0R",
+    "originalValue": "ژوند وکړه \nخوشحاله اوسه\nپه میرانه ژوند وکړه\n",
+    "targetSection": "chillup-home/hero",
+    "importedFields": [
+      "chillup-home/hero/eyebrow/ps-AF",
+      "chillup-home/hero/heading/ps-AF",
+      "chillup-home/hero/subtitle/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 5,
+    "widget": "Paragraph-gaSmWc3CRy",
+    "mappingName": "TmHOG6c8f",
+    "originalValue": "نوشيدنى گازدار و طراوت بخش با طعم درشت لیمو",
+    "targetSection": "chillup-home/hero",
+    "importedFields": [
+      "chillup-home/hero/body/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 5,
+    "widget": "Paragraph-IWpss_vl90",
+    "mappingName": "SpSqh5CqA",
+    "originalValue": "ګازلرونکی، تازه کوونکی د لیمو خوندورې ذایقې سره.",
+    "targetSection": "chillup-home/hero",
+    "importedFields": [
+      "chillup-home/hero/body/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 5,
+    "widget": "Paragraph-4216BSmbMS",
+    "mappingName": "t9nJ4mmE8",
+    "originalValue": "طعم طراوت بخش\nگازدار و انرژی زا\nساخته شده برای ارمش\n",
+    "targetSection": "chillup-home/hero",
+    "importedFields": [
+      "chillup-home/hero/benefit1/fa-AF",
+      "chillup-home/hero/benefit2/fa-AF",
+      "chillup-home/hero/benefit3/fa-AF",
+      "chillup-home/pure/side1Title/fa-AF",
+      "chillup-home/pure/side2Title/fa-AF",
+      "chillup-home/pure/side3Title/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 5,
+    "widget": "Paragraph-ZljBqt-rno",
+    "mappingName": "IzfQoJ79u",
+    "originalValue": "تازه خوند\nانرژي ورکوونکی ګاز \nد ارام لپاره جوړ شوی",
+    "targetSection": "chillup-home/hero",
+    "importedFields": [
+      "chillup-home/hero/benefit1/ps-AF",
+      "chillup-home/hero/benefit2/ps-AF",
+      "chillup-home/hero/benefit3/ps-AF",
+      "chillup-home/pure/side1Title/ps-AF",
+      "chillup-home/pure/side2Title/ps-AF",
+      "chillup-home/pure/side3Title/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 5,
+    "widget": "Paragraph-FI0jc2GyVZ",
+    "mappingName": "-uW-6Rbph",
+    "originalValue": "یك طعم\nسردی خالص\n",
+    "targetSection": "chillup-home/pure",
+    "importedFields": [
+      "chillup-home/pure/eyebrow/fa-AF",
+      "chillup-home/pure/heading/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 5,
+    "widget": "Paragraph-1napcb3EPh",
+    "mappingName": "k8qnHMiA3",
+    "originalValue": "یو خوند\nخالص ارمښت\n",
+    "targetSection": "chillup-home/pure",
+    "importedFields": [
+      "chillup-home/pure/eyebrow/ps-AF",
+      "chillup-home/pure/heading/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 5,
+    "widget": "Paragraph-QYvT7qkn56",
+    "mappingName": "hXNTcmP2i",
+    "originalValue": "طعم درشت لیمو \nدارای گاز مناسب\nساخته شده براى آرامش شما در هر مکان.\n",
+    "targetSection": "chillup-home/pure",
+    "importedFields": [
+      "chillup-home/pure/body/fa-AF",
+      "chillup-lemon-lime/hero/body/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 5,
+    "widget": "Paragraph-A5q9NPYHod",
+    "mappingName": "VA7rmw0ti",
+    "originalValue": "غښتلی لمیو (لمین لیم) \nپه کره \nتوګه ګازداره شوی ترڅو په هرځاې کې ستاسې آرمښت  وساستی ",
+    "targetSection": "chillup-home/pure",
+    "importedFields": [
+      "chillup-home/pure/body/ps-AF",
+      "chillup-lemon-lime/hero/body/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 5,
+    "widget": "Paragraph-PCqyK5YCyN",
+    "mappingName": "8pYXy4P7M",
+    "originalValue": "دارای گاز مناسب\nطعم درشت لیمو \nسرد بنوشید\n",
+    "targetSection": "chillup-home/pure",
+    "importedFields": [
+      "chillup-home/pure/benefit1/fa-AF",
+      "chillup-home/pure/benefit2/fa-AF",
+      "chillup-home/pure/benefit3/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 5,
+    "widget": "Paragraph-KVdQOMMgQf",
+    "mappingName": "c02rarWZ-",
+    "originalValue": "په سمه توګه ګارداره شوی\nد لیمو کره خوند\nد یخ سره یی وکاروي",
+    "targetSection": "chillup-home/pure",
+    "importedFields": [
+      "chillup-home/pure/benefit1/ps-AF",
+      "chillup-home/pure/benefit2/ps-AF",
+      "chillup-home/pure/benefit3/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 6,
+    "widget": "Paragraph-vavUBsnLb1",
+    "mappingName": "Gl04xNZDs",
+    "originalValue": "ذایقه طراوت بخش\nطعم قوی لیمو و آسان با یک اختتام مانگار \n\nگاز انرژى‌بخش\nحباب هايي كه به هر لحظه شما\nانرژى مى بخشند.\n\nساخته شده براى آرامی\nچه در مهمانى باشيد و چه دريك\nخانه، چیلاپ همراه\nشماست.\n",
+    "targetSection": "chillup-home/pure",
+    "importedFields": [
+      "chillup-home/pure/side1Body/fa-AF",
+      "chillup-home/pure/side2Body/fa-AF",
+      "chillup-home/pure/side3Body/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 6,
+    "widget": "Paragraph-c-YWUBzPzA",
+    "mappingName": "WL5pgh_Kz",
+    "originalValue": "\nتازه کوونکی خوند\nتیز لیمويي خوند د تازه او او خوندور پای سره\n\nانرژي داره ګاز\nحبابونه چې ستاسې هرې شېبې ته انرژی وربخښي \n\nد یخوالي لپاره جوړ شوی\nکه په میلمستیا کې او یا هم کوم بل ځای \n چیل اپ له تاسو سره دی.\n",
+    "targetSection": "chillup-home/pure",
+    "importedFields": [
+      "chillup-home/pure/side1Body/ps-AF",
+      "chillup-home/pure/side2Body/ps-AF",
+      "chillup-home/pure/side3Body/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 6,
+    "widget": "Paragraph-qXWKdpJQFF",
+    "mappingName": "3Li9GgiqM",
+    "originalValue": "تجربه استفاده از چیل اپ",
+    "targetSection": "chillup-home/moments (superseded by September campaign)",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 6,
+    "widget": "Paragraph-FKOyAxwpvN",
+    "mappingName": "bEcGD5KU6",
+    "originalValue": "د چیل اپ د استعمال تجربه",
+    "targetSection": "chillup-home/moments (superseded by September campaign)",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 6,
+    "widget": "Paragraph-QuJ4GjR5RE",
+    "mappingName": "JFXA-UBqi",
+    "originalValue": "",
+    "targetSection": "chillup-home/moments (superseded by September campaign)",
+    "importedFields": [],
+    "status": "Empty company field; AI completion used"
+  },
+  {
+    "page": 6,
+    "widget": "Paragraph-lWjLCqXs5g",
+    "mappingName": "1b7e8WsmM",
+    "originalValue": "",
+    "targetSection": "chillup-home/moments (superseded by September campaign)",
+    "importedFields": [],
+    "status": "Empty company field; AI completion used"
+  },
+  {
+    "page": 6,
+    "widget": "Paragraph-BgyR8lgDD8",
+    "mappingName": "QbUOrPxdi",
+    "originalValue": "",
+    "targetSection": "chillup-home/moments (superseded by September campaign)",
+    "importedFields": [],
+    "status": "Empty company field; AI completion used"
+  },
+  {
+    "page": 6,
+    "widget": "Paragraph-duO1P9z7tw",
+    "mappingName": "K9fK0V1tV",
+    "originalValue": "",
+    "targetSection": "chillup-home/moments (superseded by September campaign)",
+    "importedFields": [],
+    "status": "Empty company field; AI completion used"
+  },
+  {
+    "page": 6,
+    "widget": "Paragraph-VantrRKlh-",
+    "mappingName": "kAwwT3UfZ",
+    "originalValue": "",
+    "targetSection": "chillup-home/moments (superseded by September campaign)",
+    "importedFields": [],
+    "status": "Empty company field; AI completion used"
+  },
+  {
+    "page": 6,
+    "widget": "Paragraph-_8QgWno77o",
+    "mappingName": "1DR4-gtyl",
+    "originalValue": "",
+    "targetSection": "chillup-home/moments (superseded by September campaign)",
+    "importedFields": [],
+    "status": "Empty company field; AI completion used"
+  },
+  {
+    "page": 6,
+    "widget": "Paragraph-DZSC5J-TUj",
+    "mappingName": "NvbIR-yWV",
+    "originalValue": "",
+    "targetSection": "chillup-home/moments (superseded by September campaign)",
+    "importedFields": [],
+    "status": "Empty company field; AI completion used"
+  },
+  {
+    "page": 6,
+    "widget": "Paragraph-PPIma9lip3",
+    "mappingName": "OOsEwE9BA",
+    "originalValue": "",
+    "targetSection": "chillup-home/moments (superseded by September campaign)",
+    "importedFields": [],
+    "status": "Empty company field; AI completion used"
+  },
+  {
+    "page": 7,
+    "widget": "Paragraph-Yn4pmk6uGG",
+    "mappingName": "l9WwSd8wd",
+    "originalValue": "",
+    "targetSection": "chillup-home/moments (superseded by September campaign)",
+    "importedFields": [],
+    "status": "Empty company field; AI completion used"
+  },
+  {
+    "page": 7,
+    "widget": "Paragraph-sFutiYKP8q",
+    "mappingName": "RRiymaq3Y",
+    "originalValue": "",
+    "targetSection": "chillup-home/moments (superseded by September campaign)",
+    "importedFields": [],
+    "status": "Empty company field; AI completion used"
+  },
+  {
+    "page": 7,
+    "widget": "Paragraph-Y79yO-HE5D",
+    "mappingName": "ue_5kY386",
+    "originalValue": "آرام زندگی كن. پرشور زندگی کن",
+    "targetSection": "chillup-home/moments (superseded by September campaign)",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 7,
+    "widget": "Paragraph-uuWr_hVje4",
+    "mappingName": "z0PnVUgmt",
+    "originalValue": "آرامه ژوند وکړه ،ځواکمن ژوند وکړه",
+    "targetSection": "chillup-home/moments (superseded by September campaign)",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 7,
+    "widget": "Paragraph-iYfvuP44QM",
+    "mappingName": "rWY86u7Z7",
+    "originalValue": " موجی از ستروس \nتركيبى طراوت بخش از ليمو كه حواس شما را بيدار مینماید.\n",
+    "targetSection": "chillup-home/citrus",
+    "importedFields": [
+      "chillup-home/citrus/eyebrow/fa-AF",
+      "chillup-home/citrus/heading/fa-AF",
+      "chillup-home/citrus/body/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 7,
+    "widget": "Paragraph-Je3cfrAUp_",
+    "mappingName": "p0Pv3QhGa",
+    "originalValue": "د ستروس څپه\nد لیمو یو تازه کوونکې ترکیب چې ستاسی احساس را ویښوي",
+    "targetSection": "chillup-home/citrus",
+    "importedFields": [
+      "chillup-home/citrus/eyebrow/ps-AF",
+      "chillup-home/citrus/heading/ps-AF",
+      "chillup-home/citrus/body/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 7,
+    "widget": "Paragraph-PC67iKfP3M",
+    "mappingName": "tzooASi3S",
+    "originalValue": "بدون رنگ هاى مصنوعى تنها ذایقه های طبيعى",
+    "targetSection": "chillup-home/citrus",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 7,
+    "widget": "Paragraph-qRaZpCtuoe",
+    "mappingName": "uxZYo1zfC",
+    "originalValue": "د مصنوعی رنګونه پرته\nیواځې طبیعی ذایقی\n",
+    "targetSection": "chillup-home/citrus",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 7,
+    "widget": "Paragraph-dpYpqX7aZ0",
+    "mappingName": "ZA-4vEU5-",
+    "originalValue": "ترکیبات باكيفيت\nانتخاب دقیق",
+    "targetSection": "chillup-home/citrus",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 7,
+    "widget": "Paragraph-gspIGAyd3u",
+    "mappingName": "RKHeZ_Vzz",
+    "originalValue": "با کیفیته ترکیبات\nکره توګه غوره شوی",
+    "targetSection": "chillup-home/citrus",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 7,
+    "widget": "Paragraph-XjKZJVzohX",
+    "mappingName": "XO048BeLr",
+    "originalValue": "برند مورد اعتماد\nمحبوب هزاران فرد\n",
+    "targetSection": "chillup-home/citrus",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 7,
+    "widget": "Paragraph-CH0lacVY3M",
+    "mappingName": "QsyAXCfIR",
+    "originalValue": "با اعتماده براند \nد رزګونو خلکو خوښ",
+    "targetSection": "chillup-home/citrus",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 7,
+    "widget": "Paragraph-r6kIANmU2C",
+    "mappingName": "tnilQ8lwa",
+    "originalValue": "سازگار با محیط زیست برای آینده بهتر",
+    "targetSection": "chillup-home/citrus",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 7,
+    "widget": "Paragraph-XWoDoErojQ",
+    "mappingName": "i3Gd_JWAF",
+    "originalValue": "د چاپیریال سره سم \nد یوه ښه سبا لپاره ",
+    "targetSection": "chillup-home/citrus",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 8,
+    "widget": "Paragraph-o4wAbFw4Rc",
+    "mappingName": "hDpiQGf3r",
+    "originalValue": "دارای گاز مناسب براى حس تازه و پر طراوت",
+    "targetSection": "chillup-home/citrus",
+    "importedFields": [
+      "chillup-home/citrus/benefit5Body/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 8,
+    "widget": "Paragraph-59p6y0q-fi",
+    "mappingName": "7nnsysOO0",
+    "originalValue": "بشپړ توګه ګازداره شوي \n  د یوه تازه کوونکي احساس او خوند لپاره",
+    "targetSection": "chillup-home/citrus",
+    "importedFields": [
+      "chillup-home/citrus/benefit5Body/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 9,
+    "widget": "Paragraph-E9iZR85Adn",
+    "mappingName": "CSazc8cEN",
+    "originalValue": "انرژی را از آن خود نماید",
+    "targetSection": "milano-home/hero",
+    "importedFields": [
+      "milano-home/hero/eyebrow/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 9,
+    "widget": "Paragraph-UNcNXvH95T",
+    "mappingName": "0lLhCE4iG",
+    "originalValue": "انرژی خپله کړۍ",
+    "targetSection": "milano-home/hero",
+    "importedFields": [
+      "milano-home/hero/eyebrow/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 9,
+    "widget": "Paragraph-y66QihBEa-",
+    "mappingName": "R8eDM2fVA",
+    "originalValue": "هر لحظه قدرت",
+    "targetSection": "milano-home/hero",
+    "importedFields": [
+      "milano-home/hero/subtitle/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 9,
+    "widget": "Paragraph--aHW1Fttiq",
+    "mappingName": "kn6B2mG9t",
+    "originalValue": "هر مهال ځواک",
+    "targetSection": "milano-home/hero",
+    "importedFields": [
+      "milano-home/hero/subtitle/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 9,
+    "widget": "Paragraph-4XgtbxdNOj",
+    "mappingName": "hVAtPuvSy",
+    "originalValue": "نوشيدنى انرژى زاى میلانو با تركيبى از كافئين، تورين و ويتامين هاى گروه B تهيه شده برای تامین انرژي مورد نياز ذهن و بدن شما.",
+    "targetSection": "milano-home/hero",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 9,
+    "widget": "Paragraph-sqd9H89oFR",
+    "mappingName": "ADn_MUoF7",
+    "originalValue": "د میلانو انرژي به خپل جورښت سره ستاسو ذهن او بدن ته د کافین، تورین او B ویټامینونو د مناسبې انرژۍ په ورکولو سره ځواک ورکوی",
+    "targetSection": "milano-home/hero",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 9,
+    "widget": "Paragraph-jxmOjb_uiH",
+    "mappingName": "64bI0TnFJ",
+    "originalValue": "انرژى فورى",
+    "targetSection": "milano-home/hero",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 9,
+    "widget": "Paragraph-aHNuxaptcw",
+    "mappingName": "awzKmcvSF",
+    "originalValue": "بیړنې انرژی",
+    "targetSection": "milano-home/hero",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 9,
+    "widget": "Paragraph-NdxgpKA8Mp",
+    "mappingName": "1WikWbNzD",
+    "originalValue": "تقویت تمرکز",
+    "targetSection": "milano-home/hero",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 9,
+    "widget": "Paragraph-eNgN0TBCb1",
+    "mappingName": "y_s6GvI0_",
+    "originalValue": "پیاوړي تمرکز",
+    "targetSection": "milano-home/hero",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 9,
+    "widget": "Paragraph-h9dor5nMB8",
+    "mappingName": "JsmXUvwlA",
+    "originalValue": "تقویه کننده عملکرد",
+    "targetSection": "milano-home/hero",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 9,
+    "widget": "Paragraph-8gj3NmO3PT",
+    "mappingName": "vZL0dI5k0",
+    "originalValue": "د فعالیت پیاوړونکې",
+    "targetSection": "milano-home/hero",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 9,
+    "widget": "Paragraph-KuUqaX3zmf",
+    "mappingName": "poubz4G0W",
+    "originalValue": "کیفیت عالی",
+    "targetSection": "milano-home/hero",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 9,
+    "widget": "Paragraph-yuATi_PdaI",
+    "mappingName": "23rKXgQ8S",
+    "originalValue": "اعلی کیفیت",
+    "targetSection": "milano-home/hero",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 10,
+    "widget": "Paragraph-xNqTSk3Xwj",
+    "mappingName": "si0Ghb1vF",
+    "originalValue": "انرژی کلاسیک",
+    "targetSection": "milano-home/classic",
+    "importedFields": [
+      "milano-home/classic/heading/fa-AF",
+      "milano-classic/hero/heading/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 10,
+    "widget": "Paragraph-Fk5n0lFdFS",
+    "mappingName": "XTEJgLN18",
+    "originalValue": "کلاسیک انرژي",
+    "targetSection": "milano-home/classic",
+    "importedFields": [
+      "milano-home/classic/heading/ps-AF",
+      "milano-classic/hero/heading/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 10,
+    "widget": "Paragraph-z90yKLXwYw",
+    "mappingName": "PMu2Y6JiF",
+    "originalValue": "تركيبى بارز كه انرژى پر قدرت فراهم میكند، تمركز را افزايش مى دهد و به شما كمك مى كند بدون توقف به مسير خود ادامه دهيد.",
+    "targetSection": "milano-home/classic",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 10,
+    "widget": "Paragraph-yE5PSoNv2D",
+    "mappingName": "hifDm2YIo",
+    "originalValue": "یو پیاوړی جوړښت کوک  چې تاسې ته یوه غښتلی انرژی ، تیز پام، او نه تمیدونکی حالت درکوي  ",
+    "targetSection": "milano-home/classic",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 10,
+    "widget": "Paragraph-hR7EnQHnaM",
+    "mappingName": "RxgdpCYqz",
+    "originalValue": "كافیين\nبراى افزايش سريع انرژى\n",
+    "targetSection": "milano-home/classic",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 10,
+    "widget": "Paragraph-jGLQ8Veqt7",
+    "mappingName": "YtV0iz5Zk",
+    "originalValue": "کافین د سملاسي انزژی لپاره",
+    "targetSection": "milano-home/classic",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 10,
+    "widget": "Paragraph-21jh-t_gj_",
+    "mappingName": "23llCbw2B",
+    "originalValue": "تورین\nبراى  دوام و استقامت\n",
+    "targetSection": "milano-home/classic",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 10,
+    "widget": "Paragraph-DePklK8pAk",
+    "mappingName": "xmdftRdVA",
+    "originalValue": "تورین د پایښت او تداوم لپاره",
+    "targetSection": "milano-home/classic",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 10,
+    "widget": "Paragraph-VkFymqRkg8",
+    "mappingName": "McM1ROeA2",
+    "originalValue": "ويتامين هاى گروه B\nبراى تأمين انرژى روزمره\n",
+    "targetSection": "milano-home/motion",
+    "importedFields": [
+      "milano-home/motion/heading/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 10,
+    "widget": "Paragraph-OjHLWDxdim",
+    "mappingName": "frv7Q9EoA",
+    "originalValue": "ویټامین B د هرې ورځې د انرژی لپاره",
+    "targetSection": "milano-home/motion",
+    "importedFields": [
+      "milano-home/motion/heading/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 10,
+    "widget": "Paragraph-w1WlnINLph",
+    "mappingName": "0RkQOGPCn",
+    "originalValue": "انرژی  متحرک",
+    "targetSection": "milano-home/motion",
+    "importedFields": [
+      "milano-home/motion/body/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 10,
+    "widget": "Paragraph-bMCzqVYN5K",
+    "mappingName": "3qZ-bld58",
+    "originalValue": "خوځنده انرژي ",
+    "targetSection": "milano-home/motion",
+    "importedFields": [
+      "milano-home/motion/body/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 10,
+    "widget": "Paragraph-weCz_U0GZc",
+    "mappingName": "TWmEp1LWR",
+    "originalValue": "برای افرادیکه هرگز نمی ایستد ، به پیش میروند و پیروز میشوند.",
+    "targetSection": "milano-home/motion",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 10,
+    "widget": "Paragraph-u9cKhFIweb",
+    "mappingName": "A4j5ameAw",
+    "originalValue": "هغو کسانو لپاره چې هېڅکله نه درېږي پر وړاندي ځی او بریا خپلوي.",
+    "targetSection": "milano-home/motion",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 11,
+    "widget": "Paragraph-xRTk9vyLID",
+    "mappingName": "3C6-SVE8x",
+    "originalValue": "دو پهلویی انرژى",
+    "targetSection": "milano-home/two-sides",
+    "importedFields": [
+      "milano-home/two-sides/eyebrow/fa-AF",
+      "milano-home/two-sides/heading/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 11,
+    "widget": "Paragraph-FnJadZ4QbE",
+    "mappingName": "ydShSPRxf",
+    "originalValue": "د انرژی دواړه خواوي",
+    "targetSection": "milano-home/two-sides",
+    "importedFields": [
+      "milano-home/two-sides/eyebrow/ps-AF",
+      "milano-home/two-sides/heading/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 11,
+    "widget": "Paragraph-u_7tGGgXfJ",
+    "mappingName": "wf4NIRA36",
+    "originalValue": "قدرت خود را انتخاب كنيد.همان میلانو؛ انواع متفاوت.",
+    "targetSection": "milano-home/two-sides",
+    "importedFields": [
+      "milano-home/two-sides/body/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 11,
+    "widget": "Paragraph-nXykgwl23L",
+    "mappingName": "7h80n7LI9",
+    "originalValue": "خپل ځواک وټاکئ ،هماغه میلانو خو یوه جلا بیلګه",
+    "targetSection": "milano-home/two-sides",
+    "importedFields": [
+      "milano-home/two-sides/body/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 11,
+    "widget": "Paragraph-Kloe2fYe9D",
+    "mappingName": "ndIfIWuea",
+    "originalValue": "كلاسيك بارز. قدرتمند. توقف ناپذير.",
+    "targetSection": "milano-home/two-sides",
+    "importedFields": [
+      "milano-home/two-sides/classicBody/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 11,
+    "widget": "Paragraph-gW9_4Ks7Ie",
+    "mappingName": "a1ZJx5BDD",
+    "originalValue": "کلاسیک زړور. پیاوړی. نه درېدونکی",
+    "targetSection": "milano-home/two-sides",
+    "importedFields": [
+      "milano-home/two-sides/classicBody/ps-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 11,
+    "widget": "Paragraph-7V1JWm-i9C",
+    "mappingName": "DCAXKFmUh",
+    "originalValue": "قدرت سبز زلال. \nقدرتمند. \nانرژى‌بخش طبيعى.\n",
+    "targetSection": "milano-home/two-sides",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 11,
+    "widget": "Paragraph-lytKWxz7PY",
+    "mappingName": "XYddvmbeh",
+    "originalValue": "شین ځواک روڼ.\nپیاوړی.\nپه طبیعي ډول انرژي بښونکی.\n",
+    "targetSection": "milano-home/two-sides",
+    "importedFields": [],
+    "status": "Retained source; neutral wording or newer September campaign used"
+  },
+  {
+    "page": 11,
+    "widget": "Paragraph-rsgnT8YwGa",
+    "mappingName": "jW_iD5Y90",
+    "originalValue": "تماس با ما",
+    "targetSection": "milano-home/two-sides",
+    "importedFields": [
+      "milano-home/two-sides/button/fa-AF"
+    ],
+    "status": "Mapped company source"
+  },
+  {
+    "page": 11,
+    "widget": "Paragraph-JjhzvHc4UE",
+    "mappingName": "5y7-MhhIM",
+    "originalValue": "زمونږ سره اړیکه",
+    "targetSection": "milano-home/two-sides",
+    "importedFields": [
+      "milano-home/two-sides/button/ps-AF"
+    ],
+    "status": "Mapped company source"
+  }
+]

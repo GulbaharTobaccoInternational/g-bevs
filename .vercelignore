@@ -1,0 +1,22 @@
+# Allow the source files needed for a clean Next.js build.
+/*
+!/package.json
+!/package-lock.json
+!/next.config.ts
+!/next-env.d.ts
+!/tsconfig.json
+!/src/
+!/db/
+!/public/
+
+# The CMS seed imports this translation bundle at build time.
+!/docs/
+/docs/*
+!/docs/translations/
+/docs/translations/*
+!/docs/translations/translations.json
+
+.DS_Store
+*.tsbuildinfo
+*.log
+.env*

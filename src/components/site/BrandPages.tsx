@@ -7,6 +7,7 @@ import {
   useTextStyle,
 } from "./ContentContext";
 import { SiteFooter, SiteHeader } from "./SiteChrome";
+import { CreativePromo } from "./ReferencePages";
 import type { Section } from "@/lib/cms/model";
 function BrandSection({
   section: s,
@@ -268,41 +269,46 @@ export function ProductPage() {
         {d.content.sections
           .filter((s) => s.id !== "hero" && s.visible)
           .sort((a, b) => a.order - b.order)
-          .map((s) => (
-            <section
-              className={`product-detail-section detail-${s.layout} detail-${s.id}`}
-              key={s.id}
-              data-section={s.id}
-            >
-              <Copy section={s.id} field="heading" as="h2" />
-              <Copy section={s.id} field="body" as="p" />
-              <div className="product-detail-items">
-                {[1, 2, 3, 4, 5]
-                  .filter((i) => s.fields[`item${i}Title`])
-                  .map((i) => (
-                    <article key={i}>
-                      <span className="detail-symbol" aria-hidden="true">
-                        {["◉", "❄", "✦", "◇", "▤"][i - 1]}
-                      </span>
-                      <Copy section={s.id} field={`item${i}Title`} as="h3" />
-                      <Copy section={s.id} field={`item${i}Body`} as="p" />
-                    </article>
-                  ))}
-              </div>
-              {s.layout !== "benefits" && (
-                <div className="detail-section-art">
-                  <Media
-                    slot={s.media.product}
-                    className="detail-section-pack"
-                  />
-                  <Media
-                    slot={s.media.fruit}
-                    className="detail-section-fruit"
-                  />
+          .map((s) =>
+            s.layout !== "benefits" ? (
+              <CreativePromo section={s} key={s.id} />
+            ) : (
+              <section
+                className={`product-detail-section detail-${s.layout} detail-${s.id}`}
+                key={s.id}
+                data-section={s.id}
+              >
+                <Copy section={s.id} field="heading" as="h2" />
+                <Copy section={s.id} field="body" as="p" />
+                <div className="product-detail-items">
+                  {[1, 2, 3, 4, 5]
+                    .filter((i) => s.fields[`item${i}Title`])
+                    .map((i) => (
+                      <article key={i}>
+                        <Media
+                          slot={s.media[`item${i}`]}
+                          className="product-feature-illustration"
+                        />
+                        <Copy section={s.id} field={`item${i}Title`} as="h3" />
+                        <Copy section={s.id} field={`item${i}Body`} as="p" />
+                      </article>
+                    ))}
                 </div>
-              )}
-            </section>
-          ))}
+                {s.layout !== "benefits" && (
+                  <div className="detail-section-art">
+                    <Media
+                      slot={s.media.product}
+                      className="detail-section-pack"
+                    />
+                    <Media
+                      slot={s.media.fruit}
+                      className="detail-section-fruit"
+                    />
+                  </div>
+                )}
+              </section>
+            ),
+          )}
         <nav className="related-products">
           {products.map((p) => (
             <a href={link(`/${p.document.slug}`)} key={p.document.id}>

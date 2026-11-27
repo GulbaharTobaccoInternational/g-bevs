@@ -1,7 +1,6 @@
-import { cookies } from "next/headers";
+import { requestUser } from "@/lib/cms/request-user";
 import { notFound, redirect } from "next/navigation";
 import type { Metadata } from "next";
-import { getUser } from "./auth";
 import { fonts, getDraft, getPublished, listDocuments } from "./service";
 import {
   locales,
@@ -11,11 +10,16 @@ import {
   type Locale,
 } from "./model";
 import type { SiteData } from "@/components/site/ContentContext";
+import { MILANO_ONLY_MODE } from "../site-mode";
 export async function loadPage(
   slug: string,
   locale: Locale,
   preview = false,
 ): Promise<SiteData> {
+  if (MILANO_ONLY_MODE && !preview) {
+    if (slug === "home") redirect(`/${locale}/milano`);
+    if (slug !== "milano") notFound();
+  }
   const docs = await listDocuments(),
     doc = docs.find((d) => d.slug === slug);
   if (
@@ -27,9 +31,7 @@ export async function loadPage(
     notFound();
   let content: Content | undefined,
     actualLocale = locale;
-  const user = preview
-    ? await getUser((await cookies()).get("g-bevs-session")?.value)
-    : null;
+  const user = preview ? await requestUser() : null;
   if (preview) {
     if (!user) redirect("/admin");
     if (!permitted(user, doc)) notFound();

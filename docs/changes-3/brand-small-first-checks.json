@@ -1,0 +1,548 @@
+[
+  {
+    "width": 1024,
+    "locale": "en",
+    "id": "chillup",
+    "checks": [
+      {
+        "banners": [
+          {
+            "bottom": 582.421875,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 682.65625,
+        "section": "hero"
+      },
+      {
+        "banners": [
+          {
+            "bottom": 419.09375,
+            "class": "br-benefits",
+            "fits": true
+          },
+          {
+            "bottom": 438.71875,
+            "class": "br-side",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 576.296875,
+        "section": "pure"
+      },
+      {
+        "banners": [
+          {
+            "bottom": 607.84375,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 607.84375,
+        "section": "citrus"
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "locale": "en",
+    "id": "milano",
+    "checks": [
+      {
+        "banners": [
+          {
+            "bottom": 562.75,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 604.234375,
+        "section": "hero"
+      },
+      {
+        "banners": [
+          {
+            "bottom": 493.359375,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 551.5625,
+        "section": "classic"
+      },
+      {
+        "banners": [],
+        "copyFits": true,
+        "frameHeight": 576.640625,
+        "section": "two-sides"
+      },
+      {
+        "banners": [],
+        "copyFits": true,
+        "frameHeight": 466.25,
+        "section": "motion"
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "locale": "ps-AF",
+    "id": "chillup",
+    "checks": [
+      {
+        "banners": [
+          {
+            "bottom": 593.703125,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 682.65625,
+        "section": "hero"
+      },
+      {
+        "banners": [
+          {
+            "bottom": 427.6875,
+            "class": "br-benefits",
+            "fits": true
+          },
+          {
+            "bottom": 438.71875,
+            "class": "br-side",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 576.296875,
+        "section": "pure"
+      },
+      {
+        "banners": [
+          {
+            "bottom": 622.34375,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 622.34375,
+        "section": "citrus"
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "locale": "ps-AF",
+    "id": "milano",
+    "checks": [
+      {
+        "banners": [
+          {
+            "bottom": 562.75,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 604.234375,
+        "section": "hero"
+      },
+      {
+        "banners": [
+          {
+            "bottom": 499.25,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 551.5625,
+        "section": "classic"
+      },
+      {
+        "banners": [],
+        "copyFits": true,
+        "frameHeight": 576.640625,
+        "section": "two-sides"
+      },
+      {
+        "banners": [],
+        "copyFits": true,
+        "frameHeight": 466.25,
+        "section": "motion"
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "locale": "en",
+    "id": "chillup",
+    "checks": [
+      {
+        "banners": [
+          {
+            "bottom": 445.59375,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 512,
+        "section": "hero"
+      },
+      {
+        "banners": [
+          {
+            "bottom": 342.65625,
+            "class": "br-benefits",
+            "fits": true
+          },
+          {
+            "bottom": 410.734375,
+            "class": "br-side",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 432.21875,
+        "section": "pure"
+      },
+      {
+        "banners": [
+          {
+            "bottom": 495.765625,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 495.765625,
+        "section": "citrus"
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "locale": "en",
+    "id": "milano",
+    "checks": [
+      {
+        "banners": [
+          {
+            "bottom": 422.0625,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 453.171875,
+        "section": "hero"
+      },
+      {
+        "banners": [
+          {
+            "bottom": 380.140625,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 413.671875,
+        "section": "classic"
+      },
+      {
+        "banners": [],
+        "copyFits": true,
+        "frameHeight": 432.484375,
+        "section": "two-sides"
+      },
+      {
+        "banners": [],
+        "copyFits": true,
+        "frameHeight": 349.6875,
+        "section": "motion"
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "locale": "ps-AF",
+    "id": "chillup",
+    "checks": [
+      {
+        "banners": [
+          {
+            "bottom": 480.0625,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 512,
+        "section": "hero"
+      },
+      {
+        "banners": [
+          {
+            "bottom": 332.359375,
+            "class": "br-benefits",
+            "fits": true
+          },
+          {
+            "bottom": 371.34375,
+            "class": "br-side",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 432.21875,
+        "section": "pure"
+      },
+      {
+        "banners": [
+          {
+            "bottom": 489.96875,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 489.96875,
+        "section": "citrus"
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "locale": "ps-AF",
+    "id": "milano",
+    "checks": [
+      {
+        "banners": [
+          {
+            "bottom": 422.0625,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 453.171875,
+        "section": "hero"
+      },
+      {
+        "banners": [
+          {
+            "bottom": 409.28125,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 413.671875,
+        "section": "classic"
+      },
+      {
+        "banners": [],
+        "copyFits": true,
+        "frameHeight": 432.484375,
+        "section": "two-sides"
+      },
+      {
+        "banners": [],
+        "copyFits": true,
+        "frameHeight": 349.6875,
+        "section": "motion"
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "locale": "en",
+    "id": "chillup",
+    "checks": [
+      {
+        "banners": [
+          {
+            "bottom": 621.375,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 651.375,
+        "section": "hero"
+      },
+      {
+        "banners": [
+          {
+            "bottom": 529.25,
+            "class": "br-benefits",
+            "fits": true
+          },
+          {
+            "bottom": 755.25,
+            "class": "br-side",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 785.25,
+        "section": "pure"
+      },
+      {
+        "banners": [
+          {
+            "bottom": 863.984375,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 893.984375,
+        "section": "citrus"
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "locale": "en",
+    "id": "milano",
+    "checks": [
+      {
+        "banners": [
+          {
+            "bottom": 705.375,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 735.375,
+        "section": "hero"
+      },
+      {
+        "banners": [
+          {
+            "bottom": 503.25,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 533.25,
+        "section": "classic"
+      },
+      {
+        "banners": [],
+        "copyFits": true,
+        "frameHeight": 783.59375,
+        "section": "two-sides"
+      },
+      {
+        "banners": [],
+        "copyFits": true,
+        "frameHeight": 383.328125,
+        "section": "motion"
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "locale": "ps-AF",
+    "id": "chillup",
+    "checks": [
+      {
+        "banners": [
+          {
+            "bottom": 592.46875,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 622.46875,
+        "section": "hero"
+      },
+      {
+        "banners": [
+          {
+            "bottom": 535.359375,
+            "class": "br-benefits",
+            "fits": true
+          },
+          {
+            "bottom": 777.75,
+            "class": "br-side",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 807.75,
+        "section": "pure"
+      },
+      {
+        "banners": [
+          {
+            "bottom": 910.25,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 940.25,
+        "section": "citrus"
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "locale": "ps-AF",
+    "id": "milano",
+    "checks": [
+      {
+        "banners": [
+          {
+            "bottom": 714.75,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 744.75,
+        "section": "hero"
+      },
+      {
+        "banners": [
+          {
+            "bottom": 533.25,
+            "class": "br-benefits",
+            "fits": true
+          }
+        ],
+        "copyFits": true,
+        "frameHeight": 563.25,
+        "section": "classic"
+      },
+      {
+        "banners": [],
+        "copyFits": true,
+        "frameHeight": 806.3125,
+        "section": "two-sides"
+      },
+      {
+        "banners": [],
+        "copyFits": true,
+        "frameHeight": 388.046875,
+        "section": "motion"
+      }
+    ]
+  }
+]

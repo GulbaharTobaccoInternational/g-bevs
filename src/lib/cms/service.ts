@@ -1,4 +1,5 @@
 import { randomUUID } from "node:crypto";
+import { recordManualTextChanges } from "./translation-metadata";
 import { z } from "zod";
 import { database, type SQL } from "./db";
 import { ensureSeed } from "./seed";
@@ -100,11 +101,13 @@ async function validatePublish(
       "Complete all source text and image descriptions before publishing this language.",
     );
   const source = en.content;
-  for (const section of source.sections.filter((s) => s.visible)) {
+  for (const section of source.sections.filter(
+    (s) => s.visible && s.id !== "fonts",
+  )) {
     const target = content.sections.find((s) => s.id === section.id);
     if (target?.visible)
       for (const [k, v] of Object.entries(section.fields))
-        if (v.trim() && !target.fields[k]?.trim())
+        if (k !== "editorNote" && v.trim() && !target.fields[k]?.trim())
           throw new HttpError(400, `Complete ${target.name}: ${k}.`);
   }
   for (const section of content.sections) {
@@ -163,6 +166,7 @@ export async function saveDraft(
   input: unknown,
   version: number,
   status: "draft" | "review" = "draft",
+  origin: "manual" | "import" = "manual",
 ) {
   await authorize(user, id);
   const content = contentSchema.parse(input);
@@ -189,6 +193,8 @@ export async function saveDraft(
         400,
         "Translations must retain every source section.",
       );
+    if (origin === "manual")
+      await recordManualTextChanges(tx, id, locale, row.content, content);
     await tx.query(
       "UPDATE drafts SET content=$3,version=version+1,status=$4,updated_at=now() WHERE document_id=$1 AND locale=$2",
       [id, locale, JSON.stringify(content), status],
@@ -214,7 +220,11 @@ export async function saveDraft(
           if (!existing) next.sections.push(section);
           else {
             for (const [key, value] of Object.entries(section.fields))
-              if (!(key in existing.fields)) existing.fields[key] = value;
+              if (
+                !(key in existing.fields) ||
+                (key === "editorNote" && !existing.fields[key])
+              )
+                existing.fields[key] = value;
             for (const [key, value] of Object.entries(section.media))
               if (!(key in existing.media)) existing.media[key] = value;
           }
@@ -532,6 +542,15 @@ export async function dashboard(user: User) {
     activity,
     users,
     shared,
+    fieldSources:
+      user.role === "administrator"
+        ? (
+            await db.query(
+              "SELECT * FROM content_field_sources WHERE document_id=ANY($1::text[]) ORDER BY document_id,locale,section_id,field",
+              [ids],
+            )
+          ).rows
+        : [],
     fonts: await fonts(),
   };
 }

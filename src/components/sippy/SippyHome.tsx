@@ -445,11 +445,11 @@ export function SippyHome() {
               >
                 <Artwork
                   asset="bottom-splash.webp"
-                  x={62}
-                  y={695}
-                  width={1874}
-                  height={807}
-                  style={{ rotate: "-17deg" }}
+                  x={-164}
+                  y={775}
+                  width={2100}
+                  height={700}
+                  style={{ rotate: "-12deg" }}
                 />
               </div>
             </ContentLayer>

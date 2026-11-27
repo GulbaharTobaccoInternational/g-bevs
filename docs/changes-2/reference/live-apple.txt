@@ -1,0 +1,61 @@
+- paragraph: Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem IpsumLorem Ipsum Lorem Ipsum Lorem Ipsum Lorem IpsumLorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum Lorem Ipsum
+- paragraph: APPLE
+- paragraph: APPLE
+- paragraph: APPLE
+- paragraph: APPLE
+- paragraph: APPLE
+- paragraph: APPLE
+- paragraph: APPLE
+- paragraph: APPLE
+- paragraph: APPLE
+- paragraph: TROPICAL
+- paragraph: APPLE
+- paragraph: Home
+- paragraph: Products
+- paragraph: Contact
+- paragraph: FAQ
+- paragraph: Terms & Conditions
+- paragraph: Careers
+- paragraph: Offices
+- paragraph: Regulations
+- paragraph: Certifications
+- paragraph: Permissions
+- paragraph: Product information
+- paragraph: Preservatives
+- paragraph: Content
+- paragraph: Graph
+- paragraph: Sitemap
+- paragraph: 00 11 22 33 44 55
+- paragraph: contact@g-bevs.com
+- paragraph: Sippy Apple Fruit Drink brings the delicious taste of apple to every sip. Light, fruity and refreshing.
+- paragraph: Bursting with Apple Goodness
+- paragraph: Apple
+- paragraph:
+  - text: Soft, sweet and rich
+  - text: in natural goodness.
+- paragraph: Chilled
+- paragraph:
+  - text: Best enjoyed cold
+  - text: for a crisp refresh.
+- paragraph: Refreshing
+- paragraph:
+  - text: Light and fruity for
+  - text: everyday moments.
+- paragraph: Flavour
+- paragraph:
+  - text: A fruity taste made to
+  - text: be enjoyed.
+- paragraph: Contact
+- paragraph: Home
+- paragraph: FAQ
+- link:
+  - /url: ./
+- link:
+  - /url: ./sippy-home-english
+- link:
+  - /url: ./sippy-trop
+- link:
+  - /url: ./spiiy-mango
+- link "Create a free website with Framer, the website builder loved by startups, designers and agencies.":
+  - /url: https://www.framer.com
+  - paragraph: Create a free website with Framer, the website builder loved by startups, designers and agencies.

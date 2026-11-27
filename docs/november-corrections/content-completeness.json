@@ -1,0 +1,610 @@
+{
+  "rows": [
+    {
+      "document": "sippy",
+      "locale": "en",
+      "percent": 100,
+      "fields": 3,
+      "published": true
+    },
+    {
+      "document": "sippy",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 3,
+      "published": true
+    },
+    {
+      "document": "sippy",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 3,
+      "published": true
+    },
+    {
+      "document": "chillup",
+      "locale": "en",
+      "percent": 100,
+      "fields": 3,
+      "published": true
+    },
+    {
+      "document": "chillup",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 3,
+      "published": true
+    },
+    {
+      "document": "chillup",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 3,
+      "published": true
+    },
+    {
+      "document": "milano",
+      "locale": "en",
+      "percent": 100,
+      "fields": 3,
+      "published": true
+    },
+    {
+      "document": "milano",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 3,
+      "published": true
+    },
+    {
+      "document": "milano",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 3,
+      "published": true
+    },
+    {
+      "document": "navigation",
+      "locale": "en",
+      "percent": 100,
+      "fields": 17,
+      "published": true
+    },
+    {
+      "document": "navigation",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 17,
+      "published": true
+    },
+    {
+      "document": "navigation",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 17,
+      "published": true
+    },
+    {
+      "document": "settings",
+      "locale": "en",
+      "percent": 100,
+      "fields": 10,
+      "published": true
+    },
+    {
+      "document": "settings",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 10,
+      "published": true
+    },
+    {
+      "document": "settings",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 10,
+      "published": true
+    },
+    {
+      "document": "home",
+      "locale": "en",
+      "percent": 100,
+      "fields": 18,
+      "published": true
+    },
+    {
+      "document": "home",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 18,
+      "published": true
+    },
+    {
+      "document": "home",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 18,
+      "published": true
+    },
+    {
+      "document": "sippy-home",
+      "locale": "en",
+      "percent": 100,
+      "fields": 21,
+      "published": true
+    },
+    {
+      "document": "sippy-home",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 21,
+      "published": true
+    },
+    {
+      "document": "sippy-home",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 21,
+      "published": true
+    },
+    {
+      "document": "milano-home",
+      "locale": "en",
+      "percent": 100,
+      "fields": 35,
+      "published": true
+    },
+    {
+      "document": "milano-home",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 35,
+      "published": true
+    },
+    {
+      "document": "milano-home",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 35,
+      "published": true
+    },
+    {
+      "document": "chillup-home",
+      "locale": "en",
+      "percent": 100,
+      "fields": 49,
+      "published": true
+    },
+    {
+      "document": "chillup-home",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 49,
+      "published": true
+    },
+    {
+      "document": "chillup-home",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 49,
+      "published": true
+    },
+    {
+      "document": "orange-nectar",
+      "locale": "en",
+      "percent": 100,
+      "fields": 31,
+      "published": true
+    },
+    {
+      "document": "orange-nectar",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 31,
+      "published": true
+    },
+    {
+      "document": "orange-nectar",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 31,
+      "published": true
+    },
+    {
+      "document": "peach-nectar",
+      "locale": "en",
+      "percent": 100,
+      "fields": 31,
+      "published": true
+    },
+    {
+      "document": "peach-nectar",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 31,
+      "published": true
+    },
+    {
+      "document": "peach-nectar",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 31,
+      "published": true
+    },
+    {
+      "document": "tropical-nectar",
+      "locale": "en",
+      "percent": 100,
+      "fields": 31,
+      "published": true
+    },
+    {
+      "document": "tropical-nectar",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 31,
+      "published": true
+    },
+    {
+      "document": "tropical-nectar",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 31,
+      "published": true
+    },
+    {
+      "document": "guava-nectar",
+      "locale": "en",
+      "percent": 100,
+      "fields": 29,
+      "published": true
+    },
+    {
+      "document": "guava-nectar",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 29,
+      "published": true
+    },
+    {
+      "document": "guava-nectar",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 29,
+      "published": true
+    },
+    {
+      "document": "mango-nectar",
+      "locale": "en",
+      "percent": 100,
+      "fields": 29,
+      "published": true
+    },
+    {
+      "document": "mango-nectar",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 29,
+      "published": true
+    },
+    {
+      "document": "mango-nectar",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 29,
+      "published": true
+    },
+    {
+      "document": "apple-drink",
+      "locale": "en",
+      "percent": 100,
+      "fields": 29,
+      "published": true
+    },
+    {
+      "document": "apple-drink",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 29,
+      "published": true
+    },
+    {
+      "document": "apple-drink",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 29,
+      "published": true
+    },
+    {
+      "document": "mango-drink",
+      "locale": "en",
+      "percent": 100,
+      "fields": 31,
+      "published": true
+    },
+    {
+      "document": "mango-drink",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 31,
+      "published": true
+    },
+    {
+      "document": "mango-drink",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 31,
+      "published": true
+    },
+    {
+      "document": "colada-drink",
+      "locale": "en",
+      "percent": 100,
+      "fields": 31,
+      "published": true
+    },
+    {
+      "document": "colada-drink",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 31,
+      "published": true
+    },
+    {
+      "document": "colada-drink",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 31,
+      "published": true
+    },
+    {
+      "document": "tropical-drink",
+      "locale": "en",
+      "percent": 100,
+      "fields": 29,
+      "published": true
+    },
+    {
+      "document": "tropical-drink",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 29,
+      "published": true
+    },
+    {
+      "document": "tropical-drink",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 29,
+      "published": true
+    },
+    {
+      "document": "milano-classic",
+      "locale": "en",
+      "percent": 100,
+      "fields": 30,
+      "published": true
+    },
+    {
+      "document": "milano-classic",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 30,
+      "published": true
+    },
+    {
+      "document": "milano-classic",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 30,
+      "published": true
+    },
+    {
+      "document": "chillup-lemon-lime",
+      "locale": "en",
+      "percent": 100,
+      "fields": 30,
+      "published": true
+    },
+    {
+      "document": "chillup-lemon-lime",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 30,
+      "published": true
+    },
+    {
+      "document": "chillup-lemon-lime",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 30,
+      "published": true
+    },
+    {
+      "document": "contact",
+      "locale": "en",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "contact",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "contact",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "faq",
+      "locale": "en",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "faq",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "faq",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "terms",
+      "locale": "en",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "terms",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "terms",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "careers",
+      "locale": "en",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "careers",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "careers",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "offices",
+      "locale": "en",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "offices",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "offices",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "regulations",
+      "locale": "en",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "regulations",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "regulations",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "certifications",
+      "locale": "en",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "certifications",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "certifications",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "permissions",
+      "locale": "en",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "permissions",
+      "locale": "fa-AF",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    },
+    {
+      "document": "permissions",
+      "locale": "ps-AF",
+      "percent": 100,
+      "fields": 2,
+      "published": false
+    }
+  ],
+  "sources": [
+    {
+      "source": "company-pdf",
+      "count": 66
+    },
+    {
+      "source": "company-powerpoint",
+      "count": 14
+    },
+    {
+      "source": "ai-corrected",
+      "count": 148
+    },
+    {
+      "source": "ai-translation",
+      "count": 1290
+    }
+  ]
+}

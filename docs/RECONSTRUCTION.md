@@ -1,3 +1,7 @@
+> Current implementation and validation: [Changes 3 — centered layout and visual correction report](changes-3/validation.md), [page/PDF checklist](changes-3/checklist.md) and [translation audit](TRANSLATION-AUDIT.md). The site now uses one centered 1200px canvas. Earlier reports and the implementation table below are retained as history; their older layout, source-asset and missing-content limitations are superseded by Changes 2 and Changes 3.
+
+> Updated visual correction: [approved-reference reconstruction and validation](visual-correction/validation.md). The report below describes the earlier implementation and is retained as history.
+
 # Reference and editable-artwork map
 
 Reference: `https://sippy.framer.website/`, its three brand pages and the linked Apple, Mango, Guava and Tropical product pages. Supplied screenshots and both screen recordings were inspected. Recording contact-sheet evidence is retained at `docs/screenshots/cms-expansion/recording-frames.png`. The file inventory is in `full-asset-inventory.json`; original and optimized brand asset mappings are in `brand-asset-manifest.json`. Historical Sippy source/output mappings remain in `asset-manifest.json`.

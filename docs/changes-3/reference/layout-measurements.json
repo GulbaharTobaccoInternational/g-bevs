@@ -1,0 +1,131 @@
+[
+  {
+    "name": "group",
+    "bodyBackground": "rgb(0, 0, 0)",
+    "canvases": [
+      {
+        "background": "rgba(0, 0, 0, 0)",
+        "class": "framer-i0wsod",
+        "rect": {
+          "bottom": 800,
+          "height": 800,
+          "left": 360,
+          "right": 1560,
+          "top": 0,
+          "width": 1200,
+          "x": 360,
+          "y": 0
+        }
+      }
+    ],
+    "height": 1080,
+    "path": "/",
+    "width": 1920
+  },
+  {
+    "name": "sippy",
+    "bodyBackground": "rgb(7, 49, 22)",
+    "canvases": [
+      {
+        "background": "rgb(244, 238, 231)",
+        "class": "framer-1rbhuwl",
+        "rect": {
+          "bottom": 7012,
+          "height": 7016,
+          "left": 360,
+          "right": 1560,
+          "top": -4,
+          "width": 1200,
+          "x": 360,
+          "y": -4
+        }
+      },
+      {
+        "background": "rgb(3, 48, 32)",
+        "class": "framer-1y1n4p1",
+        "rect": {
+          "bottom": 7401,
+          "height": 390,
+          "left": 360,
+          "right": 1560,
+          "top": 7011,
+          "width": 1200,
+          "x": 360,
+          "y": 7011
+        }
+      }
+    ],
+    "height": 1080,
+    "path": "/sippy-home-english",
+    "width": 1920
+  },
+  {
+    "name": "chillup",
+    "bodyBackground": "rgb(0, 0, 0)",
+    "canvases": [
+      {
+        "background": "rgba(0, 0, 0, 0)",
+        "class": "framer-1uqkf7z",
+        "rect": {
+          "bottom": 3067,
+          "height": 3067,
+          "left": 360,
+          "right": 1560,
+          "top": 0,
+          "width": 1200,
+          "x": 360,
+          "y": 0
+        }
+      }
+    ],
+    "height": 1080,
+    "path": "/chillup",
+    "width": 1920
+  },
+  {
+    "name": "milano",
+    "bodyBackground": "rgb(0, 0, 0)",
+    "canvases": [
+      {
+        "background": "rgba(0, 0, 0, 0)",
+        "class": "framer-cf2gec",
+        "rect": {
+          "bottom": 2984,
+          "height": 2984,
+          "left": 360,
+          "right": 1560,
+          "top": 0,
+          "width": 1200,
+          "x": 360,
+          "y": 0
+        }
+      }
+    ],
+    "height": 1080,
+    "path": "/milano",
+    "width": 1920
+  },
+  {
+    "name": "apple",
+    "bodyBackground": "rgb(255, 255, 255)",
+    "canvases": [
+      {
+        "background": "rgba(0, 0, 0, 0)",
+        "class": "framer-1td9mno",
+        "rect": {
+          "bottom": 2875,
+          "height": 2875,
+          "left": 360,
+          "right": 1560,
+          "top": 0,
+          "width": 1200,
+          "x": 360,
+          "y": 0
+        }
+      }
+    ],
+    "height": 1080,
+    "path": "/sippy-apple",
+    "width": 1920
+  }
+]

@@ -1,3 +1,15 @@
+import { applyReferenceArtDirection } from "./reference-art-direction";
+import { applyMilano2026, milanoFonts } from "./milano-2026";
+import { applyReferenceContent } from "./reference-content";
+import { applyProductCompletion } from "./product-completion";
+import { applyGeneratedArtwork } from "./generated-artwork";
+import translationData from "../../../docs/translations/translations.json";
+import {
+  recordFieldSource,
+  writeTextField,
+  type TextSourceRecord,
+} from "./translation-metadata";
+import { referenceFonts } from "./reference-fonts";
 import { randomUUID } from "node:crypto";
 import { readdir, stat } from "node:fs/promises";
 import path from "node:path";
@@ -485,9 +497,13 @@ export function initialDocuments(): Array<{
           { heading: name, flavour, body },
           {
             product: img(`/assets/${asset}.webp`, `Sippy ${name}`),
-            fruit: img(
-              `/assets/${asset.includes("apple") ? "apple" : asset.includes("guava") ? "guava" : asset.includes("orange") ? "orange" : "mango-cut"}.webp`,
-            ),
+            ...(["peach-nectar", "tropical-nectar"].includes(asset)
+              ? {}
+              : {
+                  fruit: img(
+                    `/assets/${asset.includes("apple") ? "apple" : asset.includes("guava") ? "guava" : asset.includes("orange") ? "orange" : "mango-cut"}.webp`,
+                  ),
+                }),
           },
           "hero",
         ),
@@ -668,6 +684,12 @@ export function initialDocuments(): Array<{
   );
   for (const id of ["peach-nectar", "tropical-nectar"])
     delete out.find((x) => x.doc.id === id)!.content.sections[0].media.fruit;
+  for (const entry of out) {
+    applyReferenceContent(entry.doc.id, entry.content);
+    applyProductCompletion(entry.doc, entry.content);
+    applyGeneratedArtwork(entry.doc.id, entry.content);
+    applyReferenceArtDirection(entry.doc.id, entry.content);
+  }
   return out;
 }
 const globals = globalThis as unknown as { gBevsSeed?: Promise<void> };
@@ -681,7 +703,7 @@ export function ensureSeed() {
     const sippy = docs.find((x) => x.doc.id === "sippy-home")!;
     const artwork = sippy.content.sections.find((x) => x.id === "artwork")!;
     for (const file of assetFiles.filter(
-      (x) => /\.(webp|svg|webm)$/.test(x) && !x.startsWith("brands/"),
+      (x) => /\.(webp|svg|webm)$/.test(x) && !x.includes("/"),
     ))
       artwork.media[file] = { ...img(`/assets/${file}`), fit: "cover" };
     await db.transaction(async (tx) => {
@@ -696,17 +718,34 @@ export function ensureSeed() {
         );
         for (const locale of locales) {
           const content =
-            locale === "en" ? item.content : blankTranslation(item.content);
+            locale === "en"
+              ? structuredClone(item.content)
+              : blankTranslation(item.content);
+          const textRecords = (translationData as TextSourceRecord[]).filter(
+            (r) => r.documentId === d.id && r.locale === locale,
+          );
+          for (const record of textRecords)
+            writeTextField(
+              content,
+              record.sectionId,
+              record.field,
+              record.value,
+            );
           await tx.query(
             "INSERT INTO drafts(document_id,locale,content,status) VALUES($1,$2,$3,$4)",
             [
               d.id,
               locale,
-              JSON.stringify(content),
-              locale === "en" && item.publish ? "published" : "draft",
+              JSON.stringify(
+                d.id === "milano-home"
+                  ? applyMilano2026(content, locale)
+                  : content,
+              ),
+              item.publish ? "published" : "draft",
             ],
           );
-          if (locale === "en" && item.publish) {
+          for (const record of textRecords) await recordFieldSource(tx, record);
+          if (item.publish) {
             const id = randomUUID();
             await tx.query(
               "INSERT INTO revisions(id,document_id,locale,content,action) VALUES($1,$2,$3,$4,'seed')",
@@ -748,6 +787,8 @@ export function ensureSeed() {
         );
       }
       const fonts = [
+        ...milanoFonts,
+        ...referenceFonts,
         {
           id: "inter",
           name: "Inter",
@@ -783,8 +824,14 @@ export function ensureSeed() {
       ];
       for (const f of fonts)
         await tx.query(
-          "INSERT INTO media(id,name,src,mime,bytes,kind,metadata) VALUES($1,$2,$3,'font/woff2',0,'font',$4)",
-          [f.id, f.name, f.src, JSON.stringify({ ...f, licensed: true })],
+          "INSERT INTO media(id,name,src,mime,bytes,kind,metadata) VALUES($1,$2,$3,$4,0,'font',$5)",
+          [
+            f.id,
+            f.name,
+            f.src,
+            f.src.endsWith(".ttf") ? "font/ttf" : "font/woff2",
+            JSON.stringify({ ...f, licensed: true }),
+          ],
         );
     });
   })());

@@ -1,0 +1,28 @@
+:root {
+  --approved-site-width: 1200px;
+}
+
+.website-backdrop {
+  /* One unit is 1% of the bounded canvas. It also retains the existing mobile
+     proportions without inheriting unrelated nested container dimensions. */
+  --site-unit: min(1vw, 12px);
+  width: 100%;
+  min-width: 0;
+  min-height: 100svh;
+  background: #000;
+}
+
+.website-backdrop.backdrop-sippy {
+  background: #073116;
+}
+
+.website-shell {
+  width: 100%;
+  max-width: var(--approved-site-width);
+  min-width: 0;
+  margin-inline: auto;
+  position: relative;
+  isolation: isolate;
+  container-type: inline-size;
+  overflow: clip;
+}

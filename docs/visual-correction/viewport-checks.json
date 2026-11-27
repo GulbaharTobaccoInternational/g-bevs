@@ -1,0 +1,572 @@
+[
+  {
+    "page": "group",
+    "kind": "reference",
+    "brokenImages": [],
+    "documentWidth": 1920,
+    "height": 1080,
+    "title": "G-Bevs.com",
+    "width": 1920
+  },
+  {
+    "page": "group",
+    "kind": "local",
+    "brokenImages": [],
+    "documentWidth": 1920,
+    "height": 1080,
+    "title": "G-Bevs Beverages",
+    "width": 1920
+  },
+  {
+    "page": "sippy",
+    "kind": "reference",
+    "brokenImages": [],
+    "documentWidth": 1920,
+    "height": 1080,
+    "title": "Sippy Juices",
+    "width": 1920
+  },
+  {
+    "page": "sippy",
+    "kind": "local",
+    "brokenImages": [],
+    "documentWidth": 1920,
+    "height": 1080,
+    "title": "Sippy Juices",
+    "width": 1920
+  },
+  {
+    "page": "mango",
+    "kind": "reference",
+    "brokenImages": [],
+    "documentWidth": 1920,
+    "height": 1080,
+    "title": "Mango Nectar",
+    "width": 1920
+  },
+  {
+    "page": "mango",
+    "kind": "local",
+    "brokenImages": [],
+    "documentWidth": 1920,
+    "height": 1080,
+    "title": "Chaunsa Mango Nectar",
+    "width": 1920
+  },
+  {
+    "page": "chillup",
+    "kind": "reference",
+    "brokenImages": [],
+    "documentWidth": 1920,
+    "height": 1080,
+    "title": "Chillup",
+    "width": 1920
+  },
+  {
+    "page": "chillup",
+    "kind": "local",
+    "brokenImages": [],
+    "documentWidth": 1920,
+    "height": 1080,
+    "title": "Chillup",
+    "width": 1920
+  },
+  {
+    "page": "milano",
+    "kind": "reference",
+    "brokenImages": [],
+    "documentWidth": 1920,
+    "height": 1080,
+    "title": "Milano Energy Drinks",
+    "width": 1920
+  },
+  {
+    "page": "milano",
+    "kind": "local",
+    "brokenImages": [],
+    "documentWidth": 1920,
+    "height": 1080,
+    "title": "Milano Energy Drinks",
+    "width": 1920
+  },
+  {
+    "page": "group",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 1440,
+    "height": 900,
+    "width": 1440
+  },
+  {
+    "page": "group",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 1440,
+    "height": 900,
+    "width": 1440
+  },
+  {
+    "page": "sippy",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 1440,
+    "height": 900,
+    "width": 1440
+  },
+  {
+    "page": "sippy",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 1440,
+    "height": 900,
+    "width": 1440
+  },
+  {
+    "page": "mango",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 1440,
+    "height": 900,
+    "width": 1440
+  },
+  {
+    "page": "mango",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 1440,
+    "height": 900,
+    "width": 1440
+  },
+  {
+    "page": "chillup",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 1440,
+    "height": 900,
+    "width": 1440
+  },
+  {
+    "page": "chillup",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 1440,
+    "height": 900,
+    "width": 1440
+  },
+  {
+    "page": "milano",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 1440,
+    "height": 900,
+    "width": 1440
+  },
+  {
+    "page": "milano",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 1440,
+    "height": 900,
+    "width": 1440
+  },
+  {
+    "page": "group",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 1280,
+    "height": 800,
+    "width": 1280
+  },
+  {
+    "page": "group",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 1280,
+    "height": 800,
+    "width": 1280
+  },
+  {
+    "page": "sippy",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 1280,
+    "height": 800,
+    "width": 1280
+  },
+  {
+    "page": "sippy",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 1280,
+    "height": 800,
+    "width": 1280
+  },
+  {
+    "page": "mango",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 1280,
+    "height": 800,
+    "width": 1280
+  },
+  {
+    "page": "mango",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 1280,
+    "height": 800,
+    "width": 1280
+  },
+  {
+    "page": "chillup",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 1280,
+    "height": 800,
+    "width": 1280
+  },
+  {
+    "page": "chillup",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 1280,
+    "height": 800,
+    "width": 1280
+  },
+  {
+    "page": "milano",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 1280,
+    "height": 800,
+    "width": 1280
+  },
+  {
+    "page": "milano",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 1280,
+    "height": 800,
+    "width": 1280
+  },
+  {
+    "page": "group",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 1024,
+    "height": 768,
+    "width": 1024
+  },
+  {
+    "page": "group",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 1024,
+    "height": 768,
+    "width": 1024
+  },
+  {
+    "page": "sippy",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 1112,
+    "height": 768,
+    "width": 1024
+  },
+  {
+    "page": "sippy",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 1024,
+    "height": 768,
+    "width": 1024
+  },
+  {
+    "page": "mango",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 1024,
+    "height": 768,
+    "width": 1024
+  },
+  {
+    "page": "mango",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 1024,
+    "height": 768,
+    "width": 1024
+  },
+  {
+    "page": "chillup",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 1024,
+    "height": 768,
+    "width": 1024
+  },
+  {
+    "page": "chillup",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 1024,
+    "height": 768,
+    "width": 1024
+  },
+  {
+    "page": "milano",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 1024,
+    "height": 768,
+    "width": 1024
+  },
+  {
+    "page": "milano",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 1024,
+    "height": 768,
+    "width": 1024
+  },
+  {
+    "page": "group",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 768,
+    "height": 1024,
+    "width": 768
+  },
+  {
+    "page": "group",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 768,
+    "height": 1024,
+    "width": 768
+  },
+  {
+    "page": "sippy",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 984,
+    "height": 1024,
+    "width": 768
+  },
+  {
+    "page": "sippy",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 768,
+    "height": 1024,
+    "width": 768
+  },
+  {
+    "page": "mango",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 768,
+    "height": 1024,
+    "width": 768
+  },
+  {
+    "page": "mango",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 768,
+    "height": 1024,
+    "width": 768
+  },
+  {
+    "page": "chillup",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 768,
+    "height": 1024,
+    "width": 768
+  },
+  {
+    "page": "chillup",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 768,
+    "height": 1024,
+    "width": 768
+  },
+  {
+    "page": "milano",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 768,
+    "height": 1024,
+    "width": 768
+  },
+  {
+    "page": "milano",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 768,
+    "height": 1024,
+    "width": 768
+  },
+  {
+    "page": "group",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 390,
+    "height": 844,
+    "width": 390
+  },
+  {
+    "page": "group",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 390,
+    "height": 844,
+    "width": 390
+  },
+  {
+    "page": "sippy",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 795,
+    "height": 844,
+    "width": 390
+  },
+  {
+    "page": "sippy",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 390,
+    "height": 844,
+    "width": 390
+  },
+  {
+    "page": "mango",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 390,
+    "height": 844,
+    "width": 390
+  },
+  {
+    "page": "mango",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 390,
+    "height": 844,
+    "width": 390
+  },
+  {
+    "page": "chillup",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 390,
+    "height": 844,
+    "width": 390
+  },
+  {
+    "page": "chillup",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 390,
+    "height": 844,
+    "width": 390
+  },
+  {
+    "page": "milano",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 390,
+    "height": 844,
+    "width": 390
+  },
+  {
+    "page": "milano",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 390,
+    "height": 844,
+    "width": 390
+  },
+  {
+    "page": "group",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 375,
+    "height": 812,
+    "width": 375
+  },
+  {
+    "page": "group",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 375,
+    "height": 812,
+    "width": 375
+  },
+  {
+    "page": "sippy",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 788,
+    "height": 812,
+    "width": 375
+  },
+  {
+    "page": "sippy",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 375,
+    "height": 812,
+    "width": 375
+  },
+  {
+    "page": "mango",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 375,
+    "height": 812,
+    "width": 375
+  },
+  {
+    "page": "mango",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 375,
+    "height": 812,
+    "width": 375
+  },
+  {
+    "page": "chillup",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 375,
+    "height": 812,
+    "width": 375
+  },
+  {
+    "page": "chillup",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 375,
+    "height": 812,
+    "width": 375
+  },
+  {
+    "page": "milano",
+    "kind": "reference",
+    "brokenImages": 0,
+    "documentWidth": 375,
+    "height": 812,
+    "width": 375
+  },
+  {
+    "page": "milano",
+    "kind": "local",
+    "brokenImages": 0,
+    "documentWidth": 375,
+    "height": 812,
+    "width": 375
+  }
+]

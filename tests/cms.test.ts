@@ -13,6 +13,7 @@ import {
   login,
 } from "../src/lib/cms/auth";
 import { ensureSeed } from "../src/lib/cms/seed";
+import { recordFieldSource } from "../src/lib/cms/translation-metadata";
 import {
   archive,
   createDocument,
@@ -25,6 +26,7 @@ import {
   upsertUser,
 } from "../src/lib/cms/service";
 import {
+  blankTranslation,
   contentSchema,
   translationProgress,
   type User,
@@ -65,6 +67,35 @@ before(async () => {
   ).user;
   scoped = (await login("scoped@example.test", "Strong-Test-Password-2026"))
     .user;
+});
+test("fresh seed prepopulates complete language editions with traceable sources", async () => {
+  const snapshot = await dashboard(admin);
+  for (const doc of snapshot.documents) {
+    const english = snapshot.drafts.find(
+      (d) => d.document_id === doc.id && d.locale === "en",
+    )!;
+    for (const locale of ["fa-AF", "ps-AF"] as const) {
+      const translated = snapshot.drafts.find(
+        (d) => d.document_id === doc.id && d.locale === locale,
+      )!;
+      assert.equal(
+        translationProgress(english.content, translated.content).percent,
+        100,
+        `${doc.id}/${locale} incomplete`,
+      );
+      if (await getPublished(doc.id, "en"))
+        assert(
+          await getPublished(doc.id, locale),
+          `${doc.id}/${locale} not published`,
+        );
+    }
+  }
+  const sources = snapshot.fieldSources as { source: string }[];
+  for (const source of ["company-pdf", "company-powerpoint", "ai-translation"])
+    assert(
+      sources.some((record) => record.source === source),
+      `Missing provenance for ${source}`,
+    );
 });
 test("bootstrap is single-use; authentication rejects invalid credentials; sessions are server-side", async () => {
   await assert.rejects(
@@ -163,12 +194,14 @@ test("brand permissions protect saving, publishing, revisions and dashboard draf
     (e: unknown) => e instanceof HttpError && e.status === 403,
   );
 });
-test("translations are independent, initially blank, and cannot publish incomplete", async () => {
+test("prefilled translations remain independent and cannot publish incomplete drafts", async () => {
   const en = await getDraft("chillup-home", "en");
   for (const locale of ["fa-AF", "ps-AF"] as const) {
     let d = await getDraft("chillup-home", locale);
-    assert.equal(translationProgress(en.content, d.content).percent, 0);
-    assert.equal(await getPublished("chillup-home", locale), null);
+    assert.equal(translationProgress(en.content, d.content).percent, 100);
+    const publishedBefore = await getPublished("chillup-home", locale);
+    assert(publishedBefore);
+    d.content = blankTranslation(en.content);
     d.content.title = "آزمایش";
     d.content.sections[0].fields.heading = "ازموینه";
     d = await saveDraft(editor, "chillup-home", locale, d.content, d.version);
@@ -176,6 +209,10 @@ test("translations are independent, initially blank, and cannot publish incomple
       (await getDraft("chillup-home", locale)).content.sections[0].fields
         .heading,
       "ازموینه",
+    );
+    assert.deepEqual(
+      (await getPublished("chillup-home", locale))!.content,
+      publishedBefore.content,
     );
     await assert.rejects(
       () => publish(publisher, "chillup-home", locale, d.version),
@@ -186,6 +223,163 @@ test("translations are independent, initially blank, and cannot publish incomple
     (await getDraft("chillup-home", "en")).content.title,
     en.content.title,
   );
+});
+test("editor notes remain editorial metadata and do not block translations", async () => {
+  const doc = await createDocument(admin, {
+    name: "Editorial note fixture",
+    slug: "editorial-note-fixture",
+    kind: "page",
+    brand: null,
+  });
+  let en = await getDraft(doc.id, "en");
+  en.content.sections[0].fields.editorNote =
+    "Creative copy proposal; review before release.";
+  const blank = blankTranslation(en.content);
+  assert.equal(
+    blank.sections[0].fields.editorNote,
+    en.content.sections[0].fields.editorNote,
+  );
+  assert.deepEqual(translationProgress(en.content, blank), {
+    total: 2,
+    done: 0,
+    percent: 0,
+  });
+  en = await saveDraft(editor, doc.id, "en", en.content, en.version);
+  let translated = await getDraft(doc.id, "ps-AF");
+  assert.equal(
+    translated.content.sections[0].fields.editorNote,
+    en.content.sections[0].fields.editorNote,
+  );
+  translated.content.title = "د ازموینې پاڼه";
+  translated.content.sections[0].fields.editorNote = "";
+  translated = await saveDraft(
+    editor,
+    doc.id,
+    "ps-AF",
+    translated.content,
+    translated.version,
+  );
+  await assert.rejects(
+    () => publish(publisher, doc.id, "ps-AF", translated.version),
+    (e: unknown) => e instanceof HttpError && e.status === 400,
+  );
+  translated.content.sections[0].fields.heading = "د ازموینې سرلیک";
+  assert.equal(
+    translationProgress(en.content, translated.content).percent,
+    100,
+  );
+  translated = await saveDraft(
+    editor,
+    doc.id,
+    "ps-AF",
+    translated.content,
+    translated.version,
+  );
+  await publish(publisher, doc.id, "ps-AF", translated.version);
+  assert.equal(
+    (await getPublished(doc.id, "ps-AF"))!.content.sections[0].fields.heading,
+    "د ازموینې سرلیک",
+  );
+});
+test("field provenance changes only for text edits and remains administrator-only", async () => {
+  const doc = await createDocument(admin, {
+    name: "Text provenance fixture",
+    slug: "text-provenance-fixture",
+    kind: "page",
+    brand: null,
+  });
+  const db = await database();
+  const original = "Company supplied original";
+  await recordFieldSource(db, {
+    documentId: doc.id,
+    sectionId: "hero",
+    field: "heading",
+    locale: "en",
+    value: "Text provenance fixture",
+    source: "company-pdf",
+    originalValue: original,
+    sourceReference: "Company PDF, page 1",
+    reviewStatus: "company-provided",
+  });
+  let draft = await getDraft(doc.id, "en");
+  draft.content.sections[0].typography.size = 36;
+  draft = await saveDraft(editor, doc.id, "en", draft.content, draft.version);
+  const company = (
+    await db.query<{ source: string; updated_at: string }>(
+      "SELECT source,updated_at FROM content_field_sources WHERE document_id=$1 AND field='heading'",
+      [doc.id],
+    )
+  ).rows[0];
+  assert.equal(company.source, "company-pdf");
+  assert.equal((await dashboard(editor)).fieldSources.length, 0);
+  assert(
+    (await dashboard(admin)).fieldSources.some(
+      (row: any) => row.document_id === doc.id,
+    ),
+  );
+  draft.content.sections[0].fields.heading = "A newer team edit";
+  draft = await saveDraft(editor, doc.id, "en", draft.content, draft.version);
+  const edited = (
+    await db.query<{
+      source: string;
+      value: string;
+      original_value: string;
+      updated_at: string;
+    }>(
+      "SELECT * FROM content_field_sources WHERE document_id=$1 AND field='heading'",
+      [doc.id],
+    )
+  ).rows[0];
+  assert.equal(edited.source, "manual");
+  assert.equal(edited.value, "A newer team edit");
+  assert.equal(edited.original_value, original);
+  await saveDraft(editor, doc.id, "en", draft.content, draft.version);
+  const unchanged = (
+    await db.query<{ updated_at: string }>(
+      "SELECT updated_at FROM content_field_sources WHERE document_id=$1 AND field='heading'",
+      [doc.id],
+    )
+  ).rows[0];
+  assert.deepEqual(unchanged.updated_at, edited.updated_at);
+});
+test("language font IDs are shared configuration and coverage is still enforced", async () => {
+  const english = await getDraft("settings", "en");
+  const originalFonts = english.content.sections.find((s) => s.id === "fonts")!;
+  assert.deepEqual(
+    blankTranslation(english.content).sections.find((s) => s.id === "fonts")!
+      .fields,
+    originalFonts.fields,
+  );
+  for (const locale of ["fa-AF", "ps-AF"] as const) {
+    let translated = await getDraft("settings", locale);
+    const fontSettings = translated.content.sections.find(
+      (s) => s.id === "fonts",
+    )!;
+    for (const key of Object.keys(fontSettings.fields))
+      fontSettings.fields[key] = "";
+    translated = await saveDraft(
+      admin,
+      "settings",
+      locale,
+      translated.content,
+      translated.version,
+    );
+    translated = await publish(admin, "settings", locale, translated.version);
+    assert(await getPublished("settings", locale));
+    translated.content.sections.find((s) => s.id === "fonts")!.fields.dari =
+      "prata";
+    translated = await saveDraft(
+      admin,
+      "settings",
+      locale,
+      translated.content,
+      translated.version,
+    );
+    await assert.rejects(
+      () => publish(admin, "settings", locale, translated.version),
+      (e: unknown) => e instanceof HttpError && e.status === 400,
+    );
+  }
 });
 test("unsafe destinations, typography and invalid schemas are rejected", async () => {
   const d = await getDraft("sippy-home", "en");
@@ -299,6 +493,7 @@ test("disabled user sessions are revoked and self-demotion is denied", async () 
 test("new source navigation slots appear as blank translation drafts without publishing", async () => {
   const en = await getDraft("navigation", "en");
   const fa = await getDraft("navigation", "fa-AF");
+  const publishedBefore = await getPublished("navigation", "fa-AF");
   const content = structuredClone(en.content);
   content.sections.push({
     id: "new-link",
@@ -322,7 +517,10 @@ test("new source navigation slots appear as blank translation drafts without pub
     synced.content.sections.find((s) => s.id === "new-link")!.fields.href,
     "/en/chillup",
   );
-  assert.equal(await getPublished("navigation", "fa-AF"), null);
+  assert.deepEqual(
+    (await getPublished("navigation", "fa-AF"))?.content,
+    publishedBefore?.content,
+  );
   await assert.rejects(
     () => saveDraft(admin, "navigation", "fa-AF", fa.content, fa.version),
     (e: unknown) => e instanceof HttpError && e.status === 409,

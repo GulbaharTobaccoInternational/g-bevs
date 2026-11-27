@@ -1,0 +1,98 @@
+[
+  {
+    "section": "hero",
+    "locale": "en",
+    "stage": "before",
+    "meanAbsoluteChannelDifference": 25.112831712166127
+  },
+  {
+    "section": "hero",
+    "locale": "en",
+    "stage": "after",
+    "meanAbsoluteChannelDifference": 6.9651783792395685
+  },
+  {
+    "section": "hero",
+    "locale": "ps-AF",
+    "stage": "before",
+    "meanAbsoluteChannelDifference": 25.242859194890908
+  },
+  {
+    "section": "hero",
+    "locale": "ps-AF",
+    "stage": "after",
+    "meanAbsoluteChannelDifference": 7.290117108780065
+  },
+  {
+    "section": "classic",
+    "locale": "en",
+    "stage": "before",
+    "meanAbsoluteChannelDifference": 15.66155380359894
+  },
+  {
+    "section": "classic",
+    "locale": "en",
+    "stage": "after",
+    "meanAbsoluteChannelDifference": 4.626037063967038
+  },
+  {
+    "section": "classic",
+    "locale": "ps-AF",
+    "stage": "before",
+    "meanAbsoluteChannelDifference": 13.769100832701985
+  },
+  {
+    "section": "classic",
+    "locale": "ps-AF",
+    "stage": "after",
+    "meanAbsoluteChannelDifference": 4.380749719918577
+  },
+  {
+    "section": "two-sides",
+    "locale": "en",
+    "stage": "before",
+    "meanAbsoluteChannelDifference": 9.95819986034064
+  },
+  {
+    "section": "two-sides",
+    "locale": "en",
+    "stage": "after",
+    "meanAbsoluteChannelDifference": 4.530054516302349
+  },
+  {
+    "section": "two-sides",
+    "locale": "ps-AF",
+    "stage": "before",
+    "meanAbsoluteChannelDifference": 7.859054426472906
+  },
+  {
+    "section": "two-sides",
+    "locale": "ps-AF",
+    "stage": "after",
+    "meanAbsoluteChannelDifference": 4.449741909841747
+  },
+  {
+    "section": "motion",
+    "locale": "en",
+    "stage": "before",
+    "meanAbsoluteChannelDifference": 21.749607843635754
+  },
+  {
+    "section": "motion",
+    "locale": "en",
+    "stage": "after",
+    "meanAbsoluteChannelDifference": 5.016608065667017
+  },
+  {
+    "section": "motion",
+    "locale": "ps-AF",
+    "stage": "before",
+    "meanAbsoluteChannelDifference": 20.711086478635
+  },
+  {
+    "section": "motion",
+    "locale": "ps-AF",
+    "stage": "after",
+    "meanAbsoluteChannelDifference": 5.475374020986192
+  }
+]

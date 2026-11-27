@@ -1,0 +1,650 @@
+[
+  {
+    "locale": "en",
+    "section": "hero",
+    "can": 1,
+    "reference": {
+      "x": 837.5535278320312,
+      "y": 150.707763671875,
+      "width": 371.02154541015625,
+      "height": 736.3056030273438
+    },
+    "actual": {
+      "x": 837.546875,
+      "y": 150.703125,
+      "width": 371.015625,
+      "height": 736.28125
+    },
+    "delta": {
+      "x": -0.0067,
+      "y": -0.0046,
+      "width": -0.0059,
+      "height": -0.0244
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "en",
+    "section": "classic",
+    "can": 1,
+    "reference": {
+      "x": 139.29946899414062,
+      "y": 74.78173828125,
+      "width": 681.2618103027344,
+      "height": 689.0924682617188
+    },
+    "actual": {
+      "x": 139.296875,
+      "y": 74.78125,
+      "width": 681.25,
+      "height": 689.078125
+    },
+    "delta": {
+      "x": -0.0026,
+      "y": -0.0005,
+      "width": -0.0118,
+      "height": -0.0143
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "en",
+    "section": "two-sides",
+    "can": 1,
+    "reference": {
+      "x": 829.8297729492188,
+      "y": 369.16326904296875,
+      "width": 121.5009765625,
+      "height": 330.0543212890625
+    },
+    "actual": {
+      "x": 829.8125,
+      "y": 369.15625,
+      "width": 121.5,
+      "height": 330.046875
+    },
+    "delta": {
+      "x": -0.0173,
+      "y": -0.007,
+      "width": -0.001,
+      "height": -0.0074
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "en",
+    "section": "two-sides",
+    "can": 2,
+    "reference": {
+      "x": 1374.6107177734375,
+      "y": 368.1754455566406,
+      "width": 122.9560546875,
+      "height": 334.0063171386719
+    },
+    "actual": {
+      "x": 1374.59375,
+      "y": 368.171875,
+      "width": 122.953125,
+      "height": 333.984375
+    },
+    "delta": {
+      "x": -0.017,
+      "y": -0.0036,
+      "width": -0.0029,
+      "height": -0.0219
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "en",
+    "section": "motion",
+    "can": 1,
+    "reference": {
+      "x": 428.19140625,
+      "y": 456.8922424316406,
+      "width": 195.35760498046875,
+      "height": 276.9722595214844
+    },
+    "actual": {
+      "x": 428.19281005859375,
+      "y": 456.890625,
+      "width": 195.3443603515625,
+      "height": 276.961669921875
+    },
+    "delta": {
+      "x": 0.0014,
+      "y": -0.0016,
+      "width": -0.0132,
+      "height": -0.0106
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "en",
+    "section": "motion",
+    "can": 2,
+    "reference": {
+      "x": 520.9190063476562,
+      "y": 381.5982360839844,
+      "width": 261.5863037109375,
+      "height": 365.1376037597656
+    },
+    "actual": {
+      "x": 523.8741455078125,
+      "y": 382.90625,
+      "width": 255.67041015625,
+      "height": 362.484375
+    },
+    "delta": {
+      "x": 2.9551,
+      "y": 1.308,
+      "width": -5.9159,
+      "height": -2.6532
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "en",
+    "section": "motion",
+    "can": 3,
+    "reference": {
+      "x": 654.8502197265625,
+      "y": 291.8856506347656,
+      "width": 330.8321533203125,
+      "height": 469.0440368652344
+    },
+    "actual": {
+      "x": 654.8369750976562,
+      "y": 291.875,
+      "width": 330.81890869140625,
+      "height": 469.0380859375
+    },
+    "delta": {
+      "x": -0.0132,
+      "y": -0.0107,
+      "width": -0.0132,
+      "height": -0.006
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "en",
+    "section": "motion",
+    "can": 4,
+    "reference": {
+      "x": 813.8313598632812,
+      "y": 192.78109741210938,
+      "width": 408.85260009765625,
+      "height": 579.6590881347656
+    },
+    "actual": {
+      "x": 813.8285522460938,
+      "y": 192.765625,
+      "width": 408.8434448242187,
+      "height": 579.6513671875
+    },
+    "delta": {
+      "x": -0.0028,
+      "y": -0.0155,
+      "width": -0.0092,
+      "height": -0.0077
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "en",
+    "section": "motion",
+    "can": 5,
+    "reference": {
+      "x": 983.6964111328125,
+      "y": 84.8614501953125,
+      "width": 493.544189453125,
+      "height": 699.7322998046875
+    },
+    "actual": {
+      "x": 983.6985473632812,
+      "y": 84.859375,
+      "width": 493.5421752929687,
+      "height": 699.731201171875
+    },
+    "delta": {
+      "x": 0.0021,
+      "y": -0.0021,
+      "width": -0.002,
+      "height": -0.0011
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "ps-AF",
+    "section": "hero",
+    "can": 1,
+    "reference": {
+      "x": 837.5535278320312,
+      "y": 150.707763671875,
+      "width": 371.02154541015625,
+      "height": 736.3056030273438
+    },
+    "actual": {
+      "x": 837.546875,
+      "y": 150.703125,
+      "width": 371.015625,
+      "height": 736.28125
+    },
+    "delta": {
+      "x": -0.0067,
+      "y": -0.0046,
+      "width": -0.0059,
+      "height": -0.0244
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "ps-AF",
+    "section": "classic",
+    "can": 1,
+    "reference": {
+      "x": 139.29946899414062,
+      "y": 74.78173828125,
+      "width": 681.2618103027344,
+      "height": 689.0924682617188
+    },
+    "actual": {
+      "x": 139.296875,
+      "y": 74.78125,
+      "width": 681.25,
+      "height": 689.078125
+    },
+    "delta": {
+      "x": -0.0026,
+      "y": -0.0005,
+      "width": -0.0118,
+      "height": -0.0143
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "ps-AF",
+    "section": "two-sides",
+    "can": 1,
+    "reference": {
+      "x": 829.8297729492188,
+      "y": 369.16326904296875,
+      "width": 121.5009765625,
+      "height": 330.0543212890625
+    },
+    "actual": {
+      "x": 829.8125,
+      "y": 369.15625,
+      "width": 121.5,
+      "height": 330.046875
+    },
+    "delta": {
+      "x": -0.0173,
+      "y": -0.007,
+      "width": -0.001,
+      "height": -0.0074
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "ps-AF",
+    "section": "two-sides",
+    "can": 2,
+    "reference": {
+      "x": 1374.6107177734375,
+      "y": 368.1754455566406,
+      "width": 122.9560546875,
+      "height": 334.0063171386719
+    },
+    "actual": {
+      "x": 1374.59375,
+      "y": 368.171875,
+      "width": 122.953125,
+      "height": 333.984375
+    },
+    "delta": {
+      "x": -0.017,
+      "y": -0.0036,
+      "width": -0.0029,
+      "height": -0.0219
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "ps-AF",
+    "section": "motion",
+    "can": 1,
+    "reference": {
+      "x": 428.19140625,
+      "y": 456.8922424316406,
+      "width": 195.35760498046875,
+      "height": 276.9722595214844
+    },
+    "actual": {
+      "x": 428.19281005859375,
+      "y": 456.890625,
+      "width": 195.3443603515625,
+      "height": 276.961669921875
+    },
+    "delta": {
+      "x": 0.0014,
+      "y": -0.0016,
+      "width": -0.0132,
+      "height": -0.0106
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "ps-AF",
+    "section": "motion",
+    "can": 2,
+    "reference": {
+      "x": 520.9190063476562,
+      "y": 381.5982360839844,
+      "width": 261.5863037109375,
+      "height": 365.1376037597656
+    },
+    "actual": {
+      "x": 523.8741455078125,
+      "y": 382.90625,
+      "width": 255.67041015625,
+      "height": 362.484375
+    },
+    "delta": {
+      "x": 2.9551,
+      "y": 1.308,
+      "width": -5.9159,
+      "height": -2.6532
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "ps-AF",
+    "section": "motion",
+    "can": 3,
+    "reference": {
+      "x": 654.8502197265625,
+      "y": 291.8856506347656,
+      "width": 330.8321533203125,
+      "height": 469.0440368652344
+    },
+    "actual": {
+      "x": 654.8369750976562,
+      "y": 291.875,
+      "width": 330.81890869140625,
+      "height": 469.0380859375
+    },
+    "delta": {
+      "x": -0.0132,
+      "y": -0.0107,
+      "width": -0.0132,
+      "height": -0.006
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "ps-AF",
+    "section": "motion",
+    "can": 4,
+    "reference": {
+      "x": 813.8313598632812,
+      "y": 192.78109741210938,
+      "width": 408.85260009765625,
+      "height": 579.6590881347656
+    },
+    "actual": {
+      "x": 813.8285522460938,
+      "y": 192.765625,
+      "width": 408.8434448242187,
+      "height": 579.6513671875
+    },
+    "delta": {
+      "x": -0.0028,
+      "y": -0.0155,
+      "width": -0.0092,
+      "height": -0.0077
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "ps-AF",
+    "section": "motion",
+    "can": 5,
+    "reference": {
+      "x": 983.6964111328125,
+      "y": 84.8614501953125,
+      "width": 493.544189453125,
+      "height": 699.7322998046875
+    },
+    "actual": {
+      "x": 983.6985473632812,
+      "y": 84.859375,
+      "width": 493.5421752929687,
+      "height": 699.731201171875
+    },
+    "delta": {
+      "x": 0.0021,
+      "y": -0.0021,
+      "width": -0.002,
+      "height": -0.0011
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "fa-AF",
+    "section": "hero",
+    "can": 1,
+    "reference": {
+      "x": 837.5535278320312,
+      "y": 150.707763671875,
+      "width": 371.02154541015625,
+      "height": 736.3056030273438
+    },
+    "actual": {
+      "x": 837.546875,
+      "y": 150.703125,
+      "width": 371.015625,
+      "height": 736.28125
+    },
+    "delta": {
+      "x": -0.0067,
+      "y": -0.0046,
+      "width": -0.0059,
+      "height": -0.0244
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "fa-AF",
+    "section": "classic",
+    "can": 1,
+    "reference": {
+      "x": 139.29946899414062,
+      "y": 74.78173828125,
+      "width": 681.2618103027344,
+      "height": 689.0924682617188
+    },
+    "actual": {
+      "x": 139.296875,
+      "y": 74.78125,
+      "width": 681.25,
+      "height": 689.078125
+    },
+    "delta": {
+      "x": -0.0026,
+      "y": -0.0005,
+      "width": -0.0118,
+      "height": -0.0143
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "fa-AF",
+    "section": "two-sides",
+    "can": 1,
+    "reference": {
+      "x": 829.8297729492188,
+      "y": 369.16326904296875,
+      "width": 121.5009765625,
+      "height": 330.0543212890625
+    },
+    "actual": {
+      "x": 829.8125,
+      "y": 369.15625,
+      "width": 121.5,
+      "height": 330.046875
+    },
+    "delta": {
+      "x": -0.0173,
+      "y": -0.007,
+      "width": -0.001,
+      "height": -0.0074
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "fa-AF",
+    "section": "two-sides",
+    "can": 2,
+    "reference": {
+      "x": 1374.6107177734375,
+      "y": 368.1754455566406,
+      "width": 122.9560546875,
+      "height": 334.0063171386719
+    },
+    "actual": {
+      "x": 1374.59375,
+      "y": 368.171875,
+      "width": 122.953125,
+      "height": 333.984375
+    },
+    "delta": {
+      "x": -0.017,
+      "y": -0.0036,
+      "width": -0.0029,
+      "height": -0.0219
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "fa-AF",
+    "section": "motion",
+    "can": 1,
+    "reference": {
+      "x": 428.19140625,
+      "y": 456.8922424316406,
+      "width": 195.35760498046875,
+      "height": 276.9722595214844
+    },
+    "actual": {
+      "x": 428.19281005859375,
+      "y": 456.890625,
+      "width": 195.3443603515625,
+      "height": 276.961669921875
+    },
+    "delta": {
+      "x": 0.0014,
+      "y": -0.0016,
+      "width": -0.0132,
+      "height": -0.0106
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "fa-AF",
+    "section": "motion",
+    "can": 2,
+    "reference": {
+      "x": 520.9190063476562,
+      "y": 381.5982360839844,
+      "width": 261.5863037109375,
+      "height": 365.1376037597656
+    },
+    "actual": {
+      "x": 523.8741455078125,
+      "y": 382.90625,
+      "width": 255.67041015625,
+      "height": 362.484375
+    },
+    "delta": {
+      "x": 2.9551,
+      "y": 1.308,
+      "width": -5.9159,
+      "height": -2.6532
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "fa-AF",
+    "section": "motion",
+    "can": 3,
+    "reference": {
+      "x": 654.8502197265625,
+      "y": 291.8856506347656,
+      "width": 330.8321533203125,
+      "height": 469.0440368652344
+    },
+    "actual": {
+      "x": 654.8369750976562,
+      "y": 291.875,
+      "width": 330.81890869140625,
+      "height": 469.0380859375
+    },
+    "delta": {
+      "x": -0.0132,
+      "y": -0.0107,
+      "width": -0.0132,
+      "height": -0.006
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "fa-AF",
+    "section": "motion",
+    "can": 4,
+    "reference": {
+      "x": 813.8313598632812,
+      "y": 192.78109741210938,
+      "width": 408.85260009765625,
+      "height": 579.6590881347656
+    },
+    "actual": {
+      "x": 813.8285522460938,
+      "y": 192.765625,
+      "width": 408.8434448242187,
+      "height": 579.6513671875
+    },
+    "delta": {
+      "x": -0.0028,
+      "y": -0.0155,
+      "width": -0.0092,
+      "height": -0.0077
+    },
+    "proportionsPreserved": true
+  },
+  {
+    "locale": "fa-AF",
+    "section": "motion",
+    "can": 5,
+    "reference": {
+      "x": 983.6964111328125,
+      "y": 84.8614501953125,
+      "width": 493.544189453125,
+      "height": 699.7322998046875
+    },
+    "actual": {
+      "x": 983.6985473632812,
+      "y": 84.859375,
+      "width": 493.5421752929687,
+      "height": 699.731201171875
+    },
+    "delta": {
+      "x": 0.0021,
+      "y": -0.0021,
+      "width": -0.002,
+      "height": -0.0011
+    },
+    "proportionsPreserved": true
+  }
+]

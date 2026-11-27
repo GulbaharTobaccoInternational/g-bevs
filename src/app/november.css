@@ -1,0 +1,1120 @@
+@media (max-width: 900px) {
+  .reference-brand .site-languages {
+    width: 210px;
+  }
+  .reference-brand .site-languages a {
+    font-size: 10px;
+    padding: 10px 5px;
+  }
+  .reference-brand .site-header .brand-menu-button {
+    width: 36px;
+    height: 36px;
+    padding: 10px;
+  }
+  .reference-brand .site-header-controls {
+    gap: 6px;
+  }
+  .campaign-section {
+    display: flex;
+    flex-direction: column;
+    aspect-ratio: auto;
+    padding: 0 22px 28px;
+    container-type: inline-size;
+    overflow: hidden;
+  }
+  .campaign-visual {
+    position: relative;
+    display: block;
+    aspect-ratio: 3/2;
+    width: calc(100% + 44px);
+    margin-left: -22px;
+    margin-bottom: 20px;
+    flex-shrink: 0;
+  }
+  .campaign-visual .scene-art {
+    width: 100%;
+    height: 100%;
+    object-fit: fill !important;
+  }
+  .campaign-chillup-hero .campaign-visual .scene-art {
+    object-fit: cover !important;
+  }
+  .campaign-milano-classic .campaign-visual {
+    aspect-ratio: 1709/946;
+  }
+  .campaign-milano-two-sides .campaign-visual,
+  .campaign-chillup-pure .campaign-visual {
+    aspect-ratio: 1672/941;
+  }
+  .campaign-milano-motion .campaign-visual {
+    aspect-ratio: 1858/846;
+  }
+  .campaign-chillup-citrus .campaign-visual {
+    aspect-ratio: 2/1;
+  }
+  .reference-brand .campaign-title,
+  .reference-brand .campaign-body,
+  .reference-brand .campaign-benefits,
+  .reference-brand .campaign-side,
+  .reference-brand .campaign-classic,
+  .reference-brand .campaign-green,
+  .reference-brand .campaign-button {
+    position: static;
+    width: auto;
+    inset: auto;
+    transform: none;
+  }
+  .reference-brand .campaign-title {
+    display: block;
+    margin-bottom: 16px;
+  }
+  .reference-brand .campaign-title > p,
+  .reference-brand .campaign-title h1,
+  .reference-brand .campaign-title h2,
+  .reference-brand .campaign-title .campaign-subtitle {
+    position: static;
+    transform: none;
+    width: auto;
+    margin: 0;
+    line-height: 1.05;
+    letter-spacing: 0;
+  }
+  .reference-brand.theme-chillup .campaign-title > p {
+    font-size: 30px;
+  }
+  .reference-brand.theme-chillup .campaign-title h1 {
+    font-size: 74px;
+  }
+  .reference-brand.theme-chillup .campaign-title h2 {
+    font-size: 42px;
+  }
+  .reference-brand.theme-chillup .campaign-title .campaign-subtitle {
+    font-size: 32px;
+    margin-top: 5px;
+  }
+  .reference-brand.theme-milano .campaign-title > p {
+    font-size: 40px;
+  }
+  .reference-brand.theme-milano .campaign-title h1 {
+    font-size: 76px;
+  }
+  .reference-brand.theme-milano .campaign-title h2 {
+    font-size: 40px;
+  }
+  .reference-brand.theme-milano .campaign-title .campaign-subtitle {
+    font-size: 19px;
+    margin-top: 15px;
+  }
+  .reference-brand .campaign-body {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 22px;
+  }
+  .reference-brand .campaign-benefits {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    pointer-events: auto;
+  }
+  .reference-brand .campaign-benefit {
+    position: static;
+    width: auto;
+    text-align: start;
+  }
+  .reference-brand .campaign-benefit h3 {
+    font-size: 13px;
+    line-height: 1.3;
+    color: var(--accent);
+  }
+  .reference-brand .campaign-benefit p {
+    font-size: 13px;
+    line-height: 1.4;
+    margin-top: 8px;
+  }
+  .reference-brand .campaign-side {
+    margin-top: 22px;
+    display: grid;
+    gap: 16px;
+  }
+  .reference-brand .campaign-side > div {
+    height: auto;
+    border-top: 1px solid #516a3a;
+    padding-top: 15px;
+  }
+  .reference-brand .campaign-side h3 {
+    font-size: 14px;
+  }
+  .reference-brand .campaign-side p {
+    font-size: 15px;
+    margin-top: 7px;
+  }
+  .reference-brand .campaign-classic,
+  .reference-brand .campaign-green {
+    margin-top: 12px;
+  }
+  .reference-brand .campaign-classic h3,
+  .reference-brand .campaign-green h3 {
+    font-size: 24px;
+  }
+  .reference-brand .campaign-classic p,
+  .reference-brand .campaign-green p {
+    font-size: 16px;
+  }
+  .reference-brand .campaign-button {
+    border: 1px solid #c89620;
+    width: 180px;
+    height: 48px;
+    font-size: 17px;
+    padding: 14px 20px;
+    margin-top: 20px;
+  }
+  .reference-promo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 20px;
+    aspect-ratio: auto;
+    padding: 0 20px 28px;
+    background: #002c22;
+    margin-bottom: 20px;
+    border-radius: 18px;
+    container-type: normal;
+  }
+  .promo-every-day {
+    background: #e49c00;
+  }
+  .promo-artwork {
+    display: block;
+    position: relative;
+    grid-column: 1/-1;
+    height: 245px;
+    overflow: hidden;
+    margin: 0 -20px;
+  }
+  .reference-promo .scene-art {
+    width: 215%;
+    max-width: none;
+    height: auto;
+    top: -10px;
+    left: -8px;
+  }
+  .promo-every-day .scene-art {
+    left: auto;
+    right: -8px;
+    width: 205%;
+    top: -10px;
+  }
+  .reference-promo h2,
+  .reference-promo .promo-copy {
+    position: static;
+    width: auto;
+    margin: 0;
+    text-align: start;
+  }
+  .reference-promo h2 {
+    grid-column: 1/-1;
+    font-size: 28px;
+    line-height: 1.1;
+    transform: none;
+  }
+  .reference-promo .promo-copy {
+    font-size: 15px;
+    line-height: 1.5;
+    padding-top: 14px;
+    border-top: 1px solid #ffffff40;
+  }
+  .promo-every-day h2 {
+    font-size: 27px;
+  }
+  .promo-every-day {
+    margin-bottom: 70px;
+  }
+  .gateway-scene {
+    min-height: 0;
+  }
+  .gateway-pill {
+    font-size: 11px;
+    min-width: 24%;
+    height: 12%;
+    top: 85%;
+    padding: 0 6px;
+  }
+  .hit-sippy .gateway-pill {
+    left: 1%;
+  }
+  .hit-chillup .gateway-pill {
+    left: 31%;
+  }
+  .hit-milano .gateway-pill {
+    left: 68%;
+  }
+  .gateway-hit {
+    clip-path: none;
+    pointer-events: none;
+  }
+  .gateway-hit .gateway-pill,
+  .gateway-cutout {
+    pointer-events: auto;
+  }
+  .gateway-badge {
+    border-radius: 14px;
+  }
+}
+/* November correction pass: flow layouts and independently sized artwork. */
+.sippy-page .hero-scene {
+  position: static;
+}
+.sippy-page .hero .artwork,
+.sippy-page .product-lineup {
+  /* artwork retains its centered source coordinate system */
+}
+.sippy-page .navigation {
+  inset: 26px clamp(18px, calc(3 * var(--site-unit)), 58px) auto auto;
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+  z-index: 20;
+  pointer-events: auto;
+}
+.sippy-page .navigation .menu {
+  position: relative;
+  inset: auto;
+  width: 44px;
+  height: 44px;
+  order: 0;
+}
+.sippy-page .menu-toggle {
+  width: 44px;
+  height: 44px;
+  inset: 0;
+  padding: 11px;
+}
+.sippy-page .navigation .home-link {
+  position: static;
+  width: 44px;
+  height: 44px;
+  order: 1;
+  translate: none;
+}
+.sippy-page .navigation .languages {
+  position: static;
+  order: 2;
+  translate: none;
+  width: 242px;
+  height: 44px;
+  background: #fff9;
+}
+.sippy-page .menu-items {
+  position: absolute;
+  inset: calc(100% + 8px) 0 auto auto;
+  width: 248px;
+  padding: 10px;
+  display: grid;
+  gap: 5px;
+  background: #07442a;
+  border: 1px solid #75a57e;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px #001d1a40;
+  transform: translateY(-6px);
+  z-index: 30;
+}
+.sippy-page .menu-items > a,
+.sippy-page .menu-items > a:last-child {
+  width: auto;
+  min-height: 44px;
+  text-align: start;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.sippy-page .menu.is-open .menu-items {
+  transform: none;
+}
+.sippy-page .hero-grass {
+  height: clamp(52px, calc(6 * var(--site-unit)), 95px);
+  background-size: auto 100%;
+  background-repeat: repeat-x;
+  mask-image: linear-gradient(transparent, #000 30%);
+}
+.sippy-page .hero-scene {
+  position: relative;
+}
+@media (min-width: 1024px) {
+  .sippy-page .hero-scene .navigation {
+    right: clamp(18px, calc(3 * var(--site-unit)), 36px);
+  }
+  .sippy-page .story-copy {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    width: 43%;
+  }
+  .sippy-page .story-copy h2 {
+    font-size: clamp(56px, calc(5.6 * var(--site-unit)), 78px);
+    line-height: 1.12;
+  }
+  .sippy-page .story-copy .script,
+  .sippy-page .story-copy .description {
+    position: static;
+    inset: auto;
+    transform: none;
+    white-space: normal !important;
+  }
+  .sippy-page .story-copy .script {
+    font-size: clamp(36px, calc(4 * var(--site-unit)), 52px);
+    line-height: 1.25;
+  }
+  .sippy-page .story-copy .description {
+    font-size: 23px;
+    line-height: 1.5;
+    max-width: 450px;
+  }
+  .sippy-page .natural-flavour {
+    top: 5000px;
+  }
+  .sippy-page .splash-window {
+    overflow: visible;
+  }
+  .sippy-page .content-layer--full .art-pink-splash {
+    left: calc(50% - 1050px);
+    width: 2100px;
+  }
+  .sippy-page .content-layer--full .art-red-splash {
+    left: -8%;
+    width: 116%;
+  }
+}
+.sippy-page {
+  overflow: clip;
+}
+.complete-footer.site-footer {
+  display: grid;
+  grid-template-columns: minmax(140px, 1fr) minmax(130px, 1fr) minmax(
+      220px,
+      2fr
+    );
+  align-items: start;
+  gap: 36px;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 55px max(5%, calc((100% - 1200px) / 2));
+  background: #063c28;
+  color: #fff;
+  font-family: Inter, sans-serif;
+  text-align: start;
+}
+.complete-footer.theme-milano {
+  background: #0a0907;
+  border-top: 1px solid #634916;
+}
+.complete-footer.theme-chillup {
+  background: #071b11;
+  border-top: 1px solid #54730a;
+}
+.complete-footer .footer-brand {
+  display: block;
+  font-size: 26px;
+  letter-spacing: 0;
+}
+.complete-footer .footer-brand img {
+  width: 140px;
+  height: 78px;
+  object-fit: contain !important;
+  object-position: left center;
+}
+.complete-footer .footer-identity p {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-top: 22px;
+}
+.complete-footer nav {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+}
+.complete-footer .footer-products {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 25px;
+}
+.complete-footer a {
+  overflow-wrap: anywhere;
+}
+.complete-footer a:hover {
+  color: #d6eab6;
+  text-decoration: underline;
+}
+.complete-footer .footer-contact-details {
+  display: grid;
+  gap: 12px;
+  font-size: 14px;
+}
+.site-header .site-header-controls {
+  position: relative;
+}
+.site-header .brand-menu {
+  inset: auto 0 auto auto;
+  top: calc(100% + 8px);
+  min-width: 248px;
+  background: #07442a;
+  border-color: #448b62;
+  color: #fff;
+  box-shadow: 0 12px 28px #0005;
+}
+.site-header .brand-menu-button {
+  min-width: 44px;
+  min-height: 44px;
+}
+.site-header .brand-menu a {
+  color: #fff;
+}
+.site-header .brand-menu a[aria-current] {
+  background: #f0e7bc;
+  color: #073b24;
+}
+.product-header .brand-menu-button {
+  margin-top: 0;
+}
+.reference-product-stage {
+  aspect-ratio: auto;
+  min-height: 540px;
+  height: min(820px, 90svh);
+}
+.reference-product .site-header {
+  max-width: none;
+  padding: 25px 4%;
+}
+.reference-product .site-wordmark img {
+  width: clamp(100px, calc(13 * var(--site-unit)), 170px);
+  height: 80px;
+}
+.reference-pack {
+  left: 50%;
+  top: 19%;
+  width: clamp(160px, calc(18 * var(--site-unit)), 290px);
+  height: 72%;
+  translate: -50% 0;
+}
+.fruit-motion {
+  width: clamp(90px, calc(13 * var(--site-unit)), 190px);
+  height: 20%;
+}
+.fruit-motion-1 {
+  left: calc(50% - min(calc(28 * var(--site-unit)), 400px));
+  top: 29%;
+}
+.fruit-motion-2 {
+  left: calc(50% + min(calc(10 * var(--site-unit)), 160px));
+  top: 22%;
+}
+.fruit-motion-3 {
+  left: calc(50% + min(calc(15 * var(--site-unit)), 230px));
+  top: 55%;
+}
+.reference-marquee {
+  font-size: clamp(70px, calc(9 * var(--site-unit)), 150px);
+}
+.reference-product-arrows a {
+  width: clamp(44px, calc(5 * var(--site-unit)), 70px);
+  height: clamp(44px, calc(5 * var(--site-unit)), 70px);
+}
+.product-content {
+  padding-top: 0;
+}
+.reference-description {
+  padding: 80px 5% 25px;
+}
+.reference-description h1 {
+  font-size: clamp(28px, calc(3.3 * var(--site-unit)), 46px);
+}
+.reference-description p {
+  font-size: clamp(16px, calc(1.8 * var(--site-unit)), 23px);
+  line-height: 1.55;
+  max-width: 940px;
+}
+.reference-benefits {
+  padding: 30px 6% 65px;
+  gap: 25px;
+}
+.reference-benefits h3 {
+  font-size: clamp(21px, calc(2.3 * var(--site-unit)), 32px);
+}
+.reference-benefits p {
+  font-size: clamp(14px, calc(1.4 * var(--site-unit)), 18px);
+  line-height: 1.5;
+}
+.benefit-illustration {
+  height: clamp(110px, calc(14 * var(--site-unit)), 175px);
+}
+.rebuilt-promo.reference-promo {
+  display: grid;
+  aspect-ratio: auto;
+  min-height: 440px;
+  padding: 44px;
+  grid-template-columns: 42% 1fr;
+  gap: 24px;
+  margin: 0 24px 28px;
+  border-radius: 24px;
+  background: #052d21;
+  container-type: normal;
+}
+.rebuilt-promo .promo-artwork {
+  display: block;
+  position: absolute;
+  inset: 0;
+  height: auto;
+  margin: 0;
+  z-index: -1;
+}
+.rebuilt-promo .promo-artwork .scene-art {
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  object-fit: cover !important;
+  clip-path: inset(0 55% 0 0);
+}
+.rebuilt-promo h2 {
+  position: static;
+  grid-column: 2;
+  width: auto;
+  transform: none;
+  font-size: clamp(26px, calc(3 * var(--site-unit)), 40px);
+  line-height: 1.15;
+}
+.rebuilt-promo .promo-features {
+  grid-column: 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px 20px;
+  align-items: start;
+}
+.promo-features article {
+  display: grid;
+  grid-template-columns: 36px 1fr;
+  gap: 12px;
+  align-items: center;
+  color: #fff;
+}
+.rebuilt-promo .promo-features p {
+  position: static;
+  width: auto;
+  font:
+    400 16px/1.5 Poppins,
+    sans-serif;
+}
+.feature-icon {
+  width: 36px;
+  height: 36px;
+  color: #eac04c;
+}
+.rebuilt-promo.promo-every-day {
+  background: linear-gradient(110deg, #f0b800, #db870a);
+  grid-template-columns: 57% 1fr;
+}
+.rebuilt-promo.promo-every-day .promo-artwork .scene-art {
+  clip-path: inset(0 0 0 60%);
+}
+.rebuilt-promo.promo-every-day h2 {
+  grid-column: 1;
+}
+.rebuilt-promo.promo-every-day .promo-features {
+  grid-column: 1;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px 0;
+}
+.promo-every-day .promo-features article {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0 12px;
+  border-inline-end: 1px solid #fff5;
+}
+.promo-every-day .promo-features article:nth-child(3n),
+.promo-every-day .promo-features article:last-child {
+  border: 0;
+}
+.promo-every-day .promo-features p {
+  font-size: 14px;
+}
+.creative-promo {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(220px, 40%) 1fr;
+  align-items: center;
+  gap: 40px;
+  margin: 28px auto;
+  padding: 48px;
+  max-width: 1152px;
+  border-radius: 26px;
+  background: radial-gradient(ellipse at 15% 90%, #267240, #092f22 65%);
+  color: white;
+}
+.creative-every-day {
+  background: radial-gradient(ellipse at 80% 20%, #ffc944, #d8810b);
+  color: #143d29;
+}
+.creative-promo-art {
+  position: relative;
+  min-height: 330px;
+}
+.creative-pack {
+  position: absolute;
+  height: 95%;
+  width: 55%;
+  inset: 0 auto auto 25%;
+  object-fit: contain !important;
+  transform: rotate(-9deg);
+  filter: drop-shadow(0 15px 12px #0004);
+}
+.creative-fruit {
+  position: absolute;
+  width: 55%;
+  height: 45%;
+  left: 0;
+  bottom: 0;
+  object-fit: contain !important;
+}
+.creative-promo h2 {
+  font:
+    400 clamp(28px, calc(3 * var(--site-unit)), 44px)/1.18 Prata,
+    serif;
+  margin-bottom: 20px;
+}
+.creative-promo-copy > p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+.creative-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 26px;
+}
+.creative-features h3 {
+  font-size: 16px;
+  margin: 8px 0;
+}
+.creative-features p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+.creative-icon {
+  width: 45px;
+  height: 45px;
+  object-fit: contain !important;
+}
+.product-feature-illustration {
+  width: 90px;
+  height: 90px;
+  object-fit: contain !important;
+  margin: 0 auto 20px;
+}
+.product-page .product-stage {
+  width: 100%;
+  min-height: 540px;
+  height: 760px;
+}
+.product-page .detail-pack {
+  object-fit: contain !important;
+}
+.product-page.theme-milano .creative-promo {
+  background: radial-gradient(at bottom left, #643300, #090907 70%);
+}
+.product-page.theme-chillup .creative-promo {
+  background: radial-gradient(at bottom left, #247d25, #07120b 70%);
+}
+.campaign-milano-hero .campaign-title .campaign-subtitle {
+  padding-top: 18px;
+  margin-top: 14px;
+  background: #090806;
+  display: table;
+  line-height: 1.3;
+}
+.campaign-milano-hero .campaign-title .campaign-subtitle::before {
+  content: "";
+  display: block;
+  width: 45px;
+  height: 2px;
+  background: #d8ae40;
+  margin-bottom: 12px;
+}
+@media (max-width: 1000px) {
+  .reference-brand .site-header {
+    height: auto;
+    max-height: none;
+    padding: 18px 4%;
+  }
+  .reference-brand .site-languages {
+    width: 200px;
+  }
+  .reference-brand .site-languages a {
+    font-size: 11px;
+    padding: 10px 6px;
+  }
+  .reference-brand .site-header-controls {
+    gap: 8px;
+  }
+  .rebuilt-promo.reference-promo {
+    min-height: 400px;
+    padding: 30px;
+    gap: 20px;
+  }
+  .rebuilt-promo .promo-features p {
+    font-size: 14px;
+  }
+  .promo-every-day .promo-features p {
+    font-size: 13px;
+  }
+}
+@media (max-width: 800px) {
+  .reference-brand .reference-canvas {
+    width: 100%;
+  }
+  .complete-footer.site-footer {
+    grid-template-columns: 1fr 1fr;
+    padding: 40px 6%;
+    gap: 30px;
+  }
+  .complete-footer .footer-products {
+    grid-column: 1/-1;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .rebuilt-promo.reference-promo {
+    display: flex;
+    flex-direction: column;
+    padding: 0 26px 30px;
+    gap: 24px;
+  }
+  .rebuilt-promo .promo-artwork {
+    position: relative;
+    inset: auto;
+    height: 280px;
+    width: calc(100% + 52px);
+    flex-shrink: 0;
+  }
+  .rebuilt-promo .promo-artwork .scene-art {
+    width: 210%;
+    max-width: none;
+    clip-path: inset(0 55% 0 0);
+    height: auto;
+    left: 0;
+  }
+  .rebuilt-promo.promo-every-day .promo-artwork .scene-art {
+    width: 210%;
+    left: auto;
+    right: 0;
+    clip-path: inset(0 0 0 60%);
+  }
+  .rebuilt-promo .promo-features {
+    width: 100%;
+    gap: 22px;
+  }
+  .rebuilt-promo.promo-every-day .promo-features {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .promo-every-day .promo-features article {
+    border: 0;
+    padding: 10px;
+  }
+  .creative-promo {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin: 24px;
+    padding: 30px;
+  }
+  .creative-promo-art {
+    min-height: 300px;
+    width: 100%;
+    max-width: 360px;
+    margin: auto;
+  }
+}
+@media (max-width: 600px) {
+  .sippy-page .navigation {
+    top: 18px;
+    right: 16px;
+    gap: 8px;
+  }
+  .sippy-page .navigation .languages {
+    width: 218px;
+  }
+  .sippy-page .hero-scene {
+    height: calc(185px + 69.833cqw);
+  }
+  .sippy-page .hero .art-logo {
+    width: 118px;
+    left: 34%;
+    top: 22px;
+  }
+  .complete-footer .footer-products {
+    grid-template-columns: 1fr 1fr;
+  }
+  .reference-product-stage {
+    min-height: 520px;
+    height: 80svh;
+    max-height: 740px;
+  }
+  .reference-pack {
+    top: 25%;
+    width: 36%;
+    height: 63%;
+  }
+  .fruit-motion {
+    width: 23%;
+  }
+  .fruit-motion-1 {
+    left: 8%;
+    top: 34%;
+  }
+  .fruit-motion-2 {
+    left: 65%;
+    top: 25%;
+  }
+  .fruit-motion-3 {
+    left: 73%;
+    top: 60%;
+  }
+  .reference-product .site-header {
+    padding: 18px 5%;
+  }
+  .reference-product .site-wordmark img {
+    width: 108px;
+    height: 58px;
+  }
+  .reference-benefits {
+    grid-template-columns: 1fr 1fr;
+    padding: 20px 7% 45px;
+  }
+  .reference-description {
+    padding-top: 50px;
+  }
+  .rebuilt-promo.reference-promo {
+    margin: 0 16px 24px;
+  }
+  .rebuilt-promo .promo-artwork {
+    height: 235px;
+  }
+  .rebuilt-promo h2 {
+    font-size: 28px;
+  }
+  .reference-group .gateway-scene {
+    display: grid;
+    grid-template-columns: 1fr;
+    aspect-ratio: auto;
+    gap: 16px;
+    padding: 22px 18px 28px;
+    overflow: visible;
+  }
+  .reference-group .gateway-scene > .scene-art,
+  .reference-group .gateway-slogan {
+    display: none;
+  }
+  .reference-group .gateway-badge {
+    position: static;
+    width: 100%;
+    height: 80px;
+    margin-bottom: 4px;
+    padding: 12px 18px;
+    border-radius: 20px;
+  }
+  .reference-group .gateway-badge h1 {
+    font-size: 27px;
+    line-height: 1;
+    padding-left: 14px;
+  }
+  .reference-group .gateway-hit {
+    position: relative;
+    clip-path: none;
+    pointer-events: auto;
+    min-height: 230px;
+    inset: auto;
+    overflow: hidden;
+    border-radius: 22px;
+    border: 1px solid #67a71f;
+    background: #1b3021;
+  }
+  .reference-group .hit-sippy {
+    background: linear-gradient(125deg, #ceebdf, #73934b);
+  }
+  .reference-group .hit-chillup {
+    background: radial-gradient(at right, #32892c, #061c13);
+  }
+  .reference-group .hit-milano {
+    background: radial-gradient(at right, #854b10, #090807);
+  }
+  .reference-group .gateway-cutout {
+    left: auto;
+    right: 4%;
+    top: 5%;
+    width: 50%;
+    height: 90%;
+    object-fit: contain !important;
+  }
+  .reference-group .gateway-pill {
+    left: 6%;
+    top: auto;
+    bottom: 25px;
+    width: auto;
+    min-width: 130px;
+    height: 48px;
+    font-size: 14px;
+    padding: 0 18px;
+  }
+  .reference-group .gateway-hit::before {
+    position: absolute;
+    left: 6%;
+    top: 40px;
+    font:
+      900 30px/1 Inter,
+      sans-serif;
+    color: white;
+  }
+  .reference-group .hit-sippy::before {
+    content: "Sippy";
+    color: #063c28;
+  }
+  .reference-group .hit-chillup::before {
+    content: "Chillup";
+    color: #ceff00;
+  }
+  .reference-group .hit-milano::before {
+    content: "Milano";
+    color: #e5b54a;
+  }
+  .reference-brand .site-header .site-wordmark img {
+    max-width: none;
+    max-height: none;
+    width: 90px;
+    height: 55px;
+  }
+  .reference-brand.theme-milano .site-header .site-wordmark img {
+    width: 95px;
+    height: 28px;
+  }
+  .reference-brand .site-header .site-languages {
+    width: 175px;
+  }
+  .reference-brand .site-header .site-languages a {
+    font-size: 10px;
+    padding: 10px 3px;
+  }
+  .reference-brand .site-header {
+    padding: 14px;
+  }
+  .campaign-milano-hero .campaign-title .campaign-subtitle {
+    margin-top: 15px;
+  }
+  .product-page .product-detail-items {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 400px) {
+  .reference-brand .site-header .site-languages {
+    width: 152px;
+  }
+  .reference-brand .site-header-controls {
+    gap: 5px;
+  }
+}
+@media (max-height: 600px) and (min-width: 601px) {
+  .reference-product-stage {
+    min-height: 440px;
+    height: 100svh;
+  }
+}
+.locale-rtl .story-copy,
+.locale-rtl .creative-promo-copy {
+  text-align: start;
+}
+.locale-rtl .reference-product-arrows {
+  direction: ltr;
+}
+
+/* Fade reconstructed scene edges into the card rather than exposing a crop. */
+.rebuilt-promo .promo-artwork .scene-art {
+  clip-path: none;
+  mask-image: linear-gradient(to right, #000 0 41%, transparent 46%);
+  transform: scale(1.035);
+}
+.rebuilt-promo.promo-every-day .promo-artwork .scene-art {
+  clip-path: none;
+  mask-image: linear-gradient(to right, transparent 59%, #000 65%);
+}
+.promo-every-day .feature-icon {
+  color: #fff8;
+}
+.gateway-mobile-name {
+  display: none;
+}
+@media (max-width: 600px) {
+  .reference-group .gateway-hit::before {
+    content: none;
+  }
+  .gateway-mobile-name {
+    display: block;
+    position: absolute;
+    left: 6%;
+    top: 40px;
+    font:
+      900 28px/1.2 Inter,
+      sans-serif;
+    max-width: 45%;
+    color: #fff;
+  }
+  .hit-sippy .gateway-mobile-name {
+    color: #063c28;
+  }
+  .hit-chillup .gateway-mobile-name {
+    color: #ceff00;
+  }
+  .hit-milano .gateway-mobile-name {
+    color: #e5b54a;
+  }
+}
+.rebuilt-promo .promo-artwork .scene-art {
+  clip-path: inset(2.8% 0 0 1.4%);
+}
+.rebuilt-promo.promo-every-day .promo-artwork .scene-art {
+  clip-path: inset(2.8% 1.4% 0 0);
+}
+/* Preserve contrast in both non-Sippy product themes. */
+.product-page.theme-milano .creative-promo,
+.product-page.theme-chillup .creative-promo {
+  color: #fff;
+}
+.product-page.theme-milano .product-detail-section {
+  background: #17130c;
+  color: #f5e6bc;
+}
+.product-page.theme-chillup .product-detail-section {
+  background: #0e2517;
+  color: #e4f3cb;
+}
+.product-page.theme-milano .product-detail-items h3,
+.product-page.theme-chillup .product-detail-items h3 {
+  color: var(--accent);
+}
+.campaign-milano-hero .campaign-title .campaign-subtitle {
+  padding-top: 0;
+  margin-left: 0 !important;
+  width: 100%;
+}
+.campaign-section .water-droplet-field img:first-child {
+  left: 42%;
+  top: 8%;
+}
+
+.site-header .site-header-controls .brand-menu {
+  top: calc(100% + 8px);
+  inset-inline-end: 0;
+  right: 0;
+}

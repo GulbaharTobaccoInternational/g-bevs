@@ -11,3 +11,9 @@ CREATE TABLE IF NOT EXISTS activity (id text PRIMARY KEY,actor_id text REFERENCE
 CREATE INDEX IF NOT EXISTS revisions_document ON revisions(document_id,locale,created_at DESC);
 CREATE INDEX IF NOT EXISTS sessions_user ON sessions(user_id);
 INSERT INTO schema_migrations(version) VALUES (1) ON CONFLICT DO NOTHING;
+CREATE TABLE IF NOT EXISTS content_field_sources (document_id text NOT NULL,section_id text NOT NULL,field text NOT NULL,locale text NOT NULL CHECK(locale IN ('en','fa-AF','ps-AF')),value text NOT NULL,source text NOT NULL CHECK(source IN ('company-pdf','company-powerpoint','ai-translation','ai-corrected','manual')),original_value text,source_reference text,review_status text NOT NULL CHECK(review_status IN ('company-provided','needs-review','approved')),updated_at timestamptz NOT NULL DEFAULT now(),PRIMARY KEY(document_id,section_id,field,locale),FOREIGN KEY(document_id,locale) REFERENCES drafts(document_id,locale));
+CREATE INDEX IF NOT EXISTS content_field_sources_review ON content_field_sources(review_status,document_id,locale);
+INSERT INTO schema_migrations(version) VALUES (2) ON CONFLICT DO NOTHING;
+
+CREATE TABLE IF NOT EXISTS media_files (src text PRIMARY KEY, data bytea NOT NULL, created_at timestamptz NOT NULL DEFAULT now());
+INSERT INTO schema_migrations(version) VALUES (3) ON CONFLICT DO NOTHING;

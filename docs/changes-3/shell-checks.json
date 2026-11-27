@@ -1,0 +1,566 @@
+[
+  {
+    "page": "group",
+    "art": [
+      {
+        "box": {
+          "bottom": 800,
+          "height": 800,
+          "left": 360,
+          "right": 1560,
+          "top": 0,
+          "width": 1200,
+          "x": 360,
+          "y": 0
+        },
+        "class": "br-group-frame"
+      }
+    ],
+    "docWidth": 1920,
+    "path": "/en",
+    "shell": {
+      "bottom": 800,
+      "height": 800,
+      "left": 360,
+      "right": 1560,
+      "top": 0,
+      "width": 1200,
+      "x": 360,
+      "y": 0
+    },
+    "width": 1920
+  },
+  {
+    "page": "sippy",
+    "art": [
+      {
+        "box": {
+          "bottom": 608,
+          "height": 275,
+          "left": 524.9375,
+          "right": 1424.9375,
+          "top": 333,
+          "width": 900,
+          "x": 524.9375,
+          "y": 333
+        },
+        "class": "product-lineup"
+      }
+    ],
+    "docWidth": 1920,
+    "path": "/en/sippy-home-english",
+    "shell": {
+      "bottom": 7271.484375,
+      "height": 7271.484375,
+      "left": 360,
+      "right": 1560,
+      "top": 0,
+      "width": 1200,
+      "x": 360,
+      "y": 0
+    },
+    "width": 1920
+  },
+  {
+    "page": "chillup",
+    "art": [
+      {
+        "box": {
+          "bottom": 800,
+          "height": 800,
+          "left": 360,
+          "right": 1560,
+          "top": 0,
+          "width": 1200,
+          "x": 360,
+          "y": 0
+        },
+        "class": "br-frame"
+      },
+      {
+        "box": {
+          "bottom": 1477.34375,
+          "height": 675.34375,
+          "left": 360,
+          "right": 1560,
+          "top": 802,
+          "width": 1200,
+          "x": 360,
+          "y": 802
+        },
+        "class": "br-frame"
+      },
+      {
+        "box": {
+          "bottom": 2807.640625,
+          "height": 689.953125,
+          "left": 360,
+          "right": 1560,
+          "top": 2117.6875,
+          "width": 1200,
+          "x": 360,
+          "y": 2117.6875
+        },
+        "class": "br-frame"
+      }
+    ],
+    "docWidth": 1920,
+    "path": "/en/chillup",
+    "shell": {
+      "bottom": 3046.640625,
+      "height": 3046.640625,
+      "left": 360,
+      "right": 1560,
+      "top": 0,
+      "width": 1200,
+      "x": 360,
+      "y": 0
+    },
+    "width": 1920
+  },
+  {
+    "page": "milano",
+    "art": [
+      {
+        "box": {
+          "bottom": 707.640625,
+          "height": 707.640625,
+          "left": 360,
+          "right": 1560,
+          "top": 0,
+          "width": 1200,
+          "x": 360,
+          "y": 0
+        },
+        "class": "br-frame"
+      },
+      {
+        "box": {
+          "bottom": 1373.875,
+          "height": 664.234375,
+          "left": 360,
+          "right": 1560,
+          "top": 709.640625,
+          "width": 1200,
+          "x": 360,
+          "y": 709.640625
+        },
+        "class": "br-frame"
+      },
+      {
+        "box": {
+          "bottom": 2051.21875,
+          "height": 675.34375,
+          "left": 360,
+          "right": 1560,
+          "top": 1375.875,
+          "width": 1200,
+          "x": 360,
+          "y": 1375.875
+        },
+        "class": "br-frame"
+      },
+      {
+        "box": {
+          "bottom": 2599.609375,
+          "height": 546.390625,
+          "left": 360,
+          "right": 1560,
+          "top": 2053.21875,
+          "width": 1200,
+          "x": 360,
+          "y": 2053.21875
+        },
+        "class": "br-frame"
+      }
+    ],
+    "docWidth": 1920,
+    "path": "/en/milano",
+    "shell": {
+      "bottom": 2838.609375,
+      "height": 2838.609375,
+      "left": 360,
+      "right": 1560,
+      "top": 0,
+      "width": 1200,
+      "x": 360,
+      "y": 0
+    },
+    "width": 1920
+  },
+  {
+    "page": "mango-nectar",
+    "art": [
+      {
+        "box": {
+          "bottom": 703.5217895507812,
+          "height": 531.5459594726562,
+          "left": 851.5411376953125,
+          "right": 1068.458740234375,
+          "top": 171.975830078125,
+          "width": 216.9176025390625,
+          "x": 851.5411376953125,
+          "y": 171.975830078125
+        },
+        "class": "slider-pack"
+      }
+    ],
+    "docWidth": 1920,
+    "path": "/en/products/mango-nectar",
+    "shell": {
+      "bottom": 2679.984375,
+      "height": 2679.984375,
+      "left": 360,
+      "right": 1560,
+      "top": 0,
+      "width": 1200,
+      "x": 360,
+      "y": 0
+    },
+    "width": 1920
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "art": [
+      {
+        "box": {
+          "bottom": 805.989990234375,
+          "height": 608,
+          "left": 761.640625,
+          "right": 1158.34375,
+          "top": 197.989990234375,
+          "width": 396.703125,
+          "x": 761.640625,
+          "y": 197.989990234375
+        },
+        "class": "detail-pack"
+      }
+    ],
+    "docWidth": 1920,
+    "path": "/en/products/chillup-lemon-lime",
+    "shell": {
+      "bottom": 3130.640625,
+      "height": 3130.640625,
+      "left": 360,
+      "right": 1560,
+      "top": 0,
+      "width": 1200,
+      "x": 360,
+      "y": 0
+    },
+    "width": 1920
+  },
+  {
+    "page": "milano-classic",
+    "art": [
+      {
+        "box": {
+          "bottom": 805.9863739013672,
+          "height": 608,
+          "left": 806.8125,
+          "right": 1113.171875,
+          "top": 197.9863739013672,
+          "width": 306.359375,
+          "x": 806.8125,
+          "y": 197.9863739013672
+        },
+        "class": "detail-pack"
+      }
+    ],
+    "docWidth": 1920,
+    "path": "/en/products/milano-classic",
+    "shell": {
+      "bottom": 3109.640625,
+      "height": 3109.640625,
+      "left": 360,
+      "right": 1560,
+      "top": 0,
+      "width": 1200,
+      "x": 360,
+      "y": 0
+    },
+    "width": 1920
+  },
+  {
+    "page": "group",
+    "art": [
+      {
+        "box": {
+          "bottom": 800,
+          "height": 800,
+          "left": 200,
+          "right": 1400,
+          "top": 0,
+          "width": 1200,
+          "x": 200,
+          "y": 0
+        },
+        "class": "br-group-frame"
+      }
+    ],
+    "docWidth": 1600,
+    "path": "/en",
+    "shell": {
+      "bottom": 800,
+      "height": 800,
+      "left": 200,
+      "right": 1400,
+      "top": 0,
+      "width": 1200,
+      "x": 200,
+      "y": 0
+    },
+    "width": 1600
+  },
+  {
+    "page": "sippy",
+    "art": [
+      {
+        "box": {
+          "bottom": 608,
+          "height": 275,
+          "left": 364.9375,
+          "right": 1264.9375,
+          "top": 333,
+          "width": 900,
+          "x": 364.9375,
+          "y": 333
+        },
+        "class": "product-lineup"
+      }
+    ],
+    "docWidth": 1600,
+    "path": "/en/sippy-home-english",
+    "shell": {
+      "bottom": 7271.484375,
+      "height": 7271.484375,
+      "left": 200,
+      "right": 1400,
+      "top": 0,
+      "width": 1200,
+      "x": 200,
+      "y": 0
+    },
+    "width": 1600
+  },
+  {
+    "page": "chillup",
+    "art": [
+      {
+        "box": {
+          "bottom": 800,
+          "height": 800,
+          "left": 200,
+          "right": 1400,
+          "top": 0,
+          "width": 1200,
+          "x": 200,
+          "y": 0
+        },
+        "class": "br-frame"
+      },
+      {
+        "box": {
+          "bottom": 1477.34375,
+          "height": 675.34375,
+          "left": 200,
+          "right": 1400,
+          "top": 802,
+          "width": 1200,
+          "x": 200,
+          "y": 802
+        },
+        "class": "br-frame"
+      },
+      {
+        "box": {
+          "bottom": 2807.640625,
+          "height": 689.953125,
+          "left": 200,
+          "right": 1400,
+          "top": 2117.6875,
+          "width": 1200,
+          "x": 200,
+          "y": 2117.6875
+        },
+        "class": "br-frame"
+      }
+    ],
+    "docWidth": 1600,
+    "path": "/en/chillup",
+    "shell": {
+      "bottom": 3046.640625,
+      "height": 3046.640625,
+      "left": 200,
+      "right": 1400,
+      "top": 0,
+      "width": 1200,
+      "x": 200,
+      "y": 0
+    },
+    "width": 1600
+  },
+  {
+    "page": "milano",
+    "art": [
+      {
+        "box": {
+          "bottom": 707.640625,
+          "height": 707.640625,
+          "left": 200,
+          "right": 1400,
+          "top": 0,
+          "width": 1200,
+          "x": 200,
+          "y": 0
+        },
+        "class": "br-frame"
+      },
+      {
+        "box": {
+          "bottom": 1373.875,
+          "height": 664.234375,
+          "left": 200,
+          "right": 1400,
+          "top": 709.640625,
+          "width": 1200,
+          "x": 200,
+          "y": 709.640625
+        },
+        "class": "br-frame"
+      },
+      {
+        "box": {
+          "bottom": 2051.21875,
+          "height": 675.34375,
+          "left": 200,
+          "right": 1400,
+          "top": 1375.875,
+          "width": 1200,
+          "x": 200,
+          "y": 1375.875
+        },
+        "class": "br-frame"
+      },
+      {
+        "box": {
+          "bottom": 2599.609375,
+          "height": 546.390625,
+          "left": 200,
+          "right": 1400,
+          "top": 2053.21875,
+          "width": 1200,
+          "x": 200,
+          "y": 2053.21875
+        },
+        "class": "br-frame"
+      }
+    ],
+    "docWidth": 1600,
+    "path": "/en/milano",
+    "shell": {
+      "bottom": 2838.609375,
+      "height": 2838.609375,
+      "left": 200,
+      "right": 1400,
+      "top": 0,
+      "width": 1200,
+      "x": 200,
+      "y": 0
+    },
+    "width": 1600
+  },
+  {
+    "page": "mango-nectar",
+    "art": [
+      {
+        "box": {
+          "bottom": 705.4316711425781,
+          "height": 530.0135498046875,
+          "left": 691.8538818359375,
+          "right": 908.1461181640624,
+          "top": 175.41812133789062,
+          "width": 216.292236328125,
+          "x": 691.8538818359375,
+          "y": 175.41812133789062
+        },
+        "class": "slider-pack"
+      }
+    ],
+    "docWidth": 1600,
+    "path": "/en/products/mango-nectar",
+    "shell": {
+      "bottom": 2679.984375,
+      "height": 2679.984375,
+      "left": 200,
+      "right": 1400,
+      "top": 0,
+      "width": 1200,
+      "x": 200,
+      "y": 0
+    },
+    "width": 1600
+  },
+  {
+    "page": "chillup-lemon-lime",
+    "art": [
+      {
+        "box": {
+          "bottom": 805.9813232421875,
+          "height": 608,
+          "left": 601.640625,
+          "right": 998.34375,
+          "top": 197.9813232421875,
+          "width": 396.703125,
+          "x": 601.640625,
+          "y": 197.9813232421875
+        },
+        "class": "detail-pack"
+      }
+    ],
+    "docWidth": 1600,
+    "path": "/en/products/chillup-lemon-lime",
+    "shell": {
+      "bottom": 3130.640625,
+      "height": 3130.640625,
+      "left": 200,
+      "right": 1400,
+      "top": 0,
+      "width": 1200,
+      "x": 200,
+      "y": 0
+    },
+    "width": 1600
+  },
+  {
+    "page": "milano-classic",
+    "art": [
+      {
+        "box": {
+          "bottom": 805.9684143066406,
+          "height": 608,
+          "left": 646.8125,
+          "right": 953.171875,
+          "top": 197.96841430664065,
+          "width": 306.359375,
+          "x": 646.8125,
+          "y": 197.96841430664065
+        },
+        "class": "detail-pack"
+      }
+    ],
+    "docWidth": 1600,
+    "path": "/en/products/milano-classic",
+    "shell": {
+      "bottom": 3109.640625,
+      "height": 3109.640625,
+      "left": 200,
+      "right": 1400,
+      "top": 0,
+      "width": 1200,
+      "x": 200,
+      "y": 0
+    },
+    "width": 1600
+  }
+]

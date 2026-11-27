@@ -1,16 +1,20 @@
-import { cookies } from "next/headers";
+import { requestUser } from "@/lib/cms/request-user";
 import { z } from "zod";
-import { checkOrigin, getUser, HttpError } from "@/lib/cms/auth";
+import { checkOrigin, HttpError } from "@/lib/cms/auth";
 import { locales } from "@/lib/cms/model";
 import {
   archive,
   createDocument,
   dashboard,
+  getDraft,
   publish,
   restore,
   saveDraft,
   upsertUser,
 } from "@/lib/cms/service";
+import { MILANO_ONLY_MODE } from "@/lib/site-mode";
+import { milanoTextEditOnly } from "@/lib/cms/milano-edit-policy";
+import { contentSchema } from "@/lib/cms/model";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 const actionSchema = z.object({
@@ -24,7 +28,7 @@ const actionSchema = z.object({
   data: z.unknown().optional(),
 });
 async function user() {
-  const u = await getUser((await cookies()).get("g-bevs-session")?.value);
+  const u = await requestUser();
   if (!u) throw new HttpError(401, "Please sign in.");
   return u;
 }
@@ -59,6 +63,24 @@ export async function POST(request: Request) {
       throw new HttpError(413, "Content is too large.");
     const u = await user();
     const a = actionSchema.parse(await request.json());
+    if (MILANO_ONLY_MODE && u.role !== "administrator") {
+      if (a.id !== "milano-home" || !["save", "publish"].includes(a.op))
+        throw new HttpError(
+          403,
+          "This workspace permits Milano text and typography editing only.",
+        );
+      if (a.op === "save") {
+        const before = await getDraft(a.id, a.locale);
+        if (
+          !before ||
+          !milanoTextEditOnly(before.content, contentSchema.parse(a.content))
+        )
+          throw new HttpError(
+            403,
+            "Images, links and layout are managed by the website design.",
+          );
+      }
+    }
     if (a.op === "create")
       return Response.json({ document: await createDocument(u, a.data) });
     if (a.op === "user") {

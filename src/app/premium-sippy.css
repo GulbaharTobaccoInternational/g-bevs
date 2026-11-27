@@ -1,0 +1,537 @@
+.hero-fruit-composition {
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  bottom: 5%;
+  translate: -50% 0;
+  width: min(1100px, 82%);
+  height: 75%;
+  object-fit: contain !important;
+  pointer-events: none;
+  filter: drop-shadow(0 14px 10px #6e3a0025);
+}
+.premium-sippy-promo {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: 48% 1fr;
+  gap: 22px;
+  margin: 28px 24px;
+  min-height: 500px;
+  padding: 34px 40px 34px 0;
+  border-radius: 28px;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 24% 85%, #21694a, #062e23 70%);
+  color: #fff;
+}
+.premium-art {
+  position: relative;
+  min-width: 0;
+  min-height: 420px;
+  align-self: stretch;
+  isolation: isolate;
+}
+.premium-art img {
+  position: absolute;
+  object-fit: contain !important;
+  max-width: none;
+}
+.premium-pack {
+  height: 103%;
+  width: 61%;
+  left: 21%;
+  bottom: 0;
+  transform: rotate(-10deg);
+  z-index: 2;
+  filter: drop-shadow(18px 16px 12px #0006);
+}
+.premium-fruits {
+  width: 130%;
+  height: 78%;
+  left: -14%;
+  bottom: -3%;
+  z-index: 3;
+}
+.premium-splash {
+  width: 150%;
+  height: 85%;
+  left: -30%;
+  bottom: 0;
+  z-index: 1;
+  opacity: 0.92;
+}
+.premium-copy {
+  align-self: center;
+  padding: 20px 0;
+}
+.premium-copy h2 {
+  font:
+    700 clamp(29px, calc(3 * var(--site-unit)), 43px)/1.1 Georgia,
+    serif;
+  margin-bottom: 20px;
+}
+.premium-copy > p {
+  max-width: 520px;
+  font:
+    400 16px/1.6 Poppins,
+    sans-serif;
+  margin-bottom: 22px;
+}
+.premium-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px 20px;
+  margin-top: 28px;
+}
+.premium-features article {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  min-width: 0;
+}
+.premium-features svg {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  color: #e9b84b;
+}
+.premium-features h3 {
+  font:
+    400 15px/1.5 Poppins,
+    sans-serif;
+  margin: 0;
+}
+.premium-features p {
+  font:
+    400 13px/1.5 Poppins,
+    sans-serif;
+  margin-top: 7px;
+  opacity: 0.85;
+}
+.premium-every-day {
+  grid-template-columns: 54% 1fr;
+  padding: 34px 0 34px 40px;
+  background: radial-gradient(ellipse at 20% 35%, #ffd23b, #e49306 75%);
+  color: #fff;
+}
+.premium-every-day .premium-art {
+  order: 2;
+}
+.premium-every-day .premium-copy {
+  order: 1;
+}
+.premium-glass {
+  width: 130%;
+  height: 115%;
+  right: -12%;
+  bottom: -5%;
+}
+.premium-every-day .premium-features article {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  padding: 0 10px;
+  border-inline-end: 1px solid #fff5;
+}
+.premium-every-day .premium-features article:nth-child(2n) {
+  border: 0;
+}
+.premium-every-day .premium-features svg {
+  color: #fff;
+  width: 45px;
+  height: 45px;
+}
+.premium-flavour-guava-nectar.premium-every-day {
+  background: radial-gradient(at top left, #f9a790, #e36a62);
+}
+.premium-flavour-apple-drink.premium-every-day {
+  background: radial-gradient(at top left, #f9ce5c, #df671d);
+}
+.premium-flavour-tropical-nectar.premium-every-day {
+  background: radial-gradient(at top left, #d9c747, #9d7209);
+}
+.premium-flavour-colada-drink.premium-every-day {
+  background: radial-gradient(at top left, #fbd47c, #ca8d20);
+}
+.premium-flavour-guava-nectar .premium-splash {
+  filter: hue-rotate(310deg);
+}
+.premium-flavour-apple-drink .premium-splash {
+  filter: saturate(0.7);
+}
+@media (max-width: 900px) {
+  .premium-sippy-promo {
+    padding: 28px 28px 28px 0;
+    grid-template-columns: 44% 1fr;
+    gap: 15px;
+  }
+  .premium-copy h2 {
+    font-size: 31px;
+  }
+  .premium-copy > p {
+    font-size: 15px;
+  }
+  .premium-features {
+    gap: 20px 15px;
+  }
+  .premium-features article {
+    gap: 8px;
+  }
+  .premium-features svg {
+    width: 28px;
+    height: 28px;
+  }
+  .premium-features h3 {
+    font-size: 14px;
+  }
+  .premium-every-day {
+    grid-template-columns: 52% 1fr;
+    padding: 28px 0 28px 28px;
+  }
+}
+@media (max-width: 600px) {
+  .hero-fruit-composition {
+    width: 135%;
+    height: 62%;
+    bottom: 6%;
+  }
+  .premium-sippy-promo {
+    grid-template-columns: 1fr;
+    margin: 24px 16px;
+    padding: 0 24px 30px;
+    gap: 12px;
+    border-radius: 24px;
+  }
+  .premium-art {
+    min-height: 340px;
+    width: calc(100% + 48px);
+    margin-left: -24px;
+  }
+  .premium-pack {
+    width: 53%;
+    left: 24%;
+    height: 100%;
+  }
+  .premium-fruits {
+    width: 120%;
+    left: -10%;
+    height: 70%;
+  }
+  .premium-copy {
+    padding: 0;
+  }
+  .premium-copy h2 {
+    font-size: 30px;
+  }
+  .premium-features {
+    gap: 26px 16px;
+  }
+  .premium-features article {
+    display: block;
+  }
+  .premium-features svg {
+    margin-bottom: 10px;
+    width: 35px;
+    height: 35px;
+  }
+  .premium-features h3 {
+    font-size: 15px;
+  }
+  .premium-every-day .premium-art {
+    order: 0;
+    min-height: 360px;
+  }
+  .premium-every-day .premium-copy {
+    order: 1;
+  }
+  .premium-glass {
+    width: 110%;
+    height: 110%;
+    right: -5%;
+    bottom: -5%;
+  }
+}
+/* Arabic-script copy uses a coverage-verified font, with flowing translated lines. */
+.locale-rtl .reference-brand .campaign-title,
+.locale-rtl .reference-description,
+.locale-rtl .premium-copy,
+.locale-rtl .reference-benefits {
+  font-family: "Noto Naskh Arabic", serif;
+}
+.locale-rtl .campaign-title > *,
+.locale-rtl .reference-description > *,
+.locale-rtl .premium-copy h2,
+.locale-rtl .premium-copy p,
+.locale-rtl .premium-features h3,
+.locale-rtl .premium-features p,
+.locale-rtl .reference-benefits h3,
+.locale-rtl .reference-benefits p {
+  font-family: "Noto Naskh Arabic", serif;
+  letter-spacing: 0;
+}
+.locale-rtl .premium-art {
+  direction: ltr;
+}
+.locale-rtl .premium-sippy-promo {
+  direction: ltr;
+}
+.locale-rtl .premium-copy {
+  direction: rtl;
+  text-align: right;
+}
+.locale-rtl .reference-marquee {
+  font-family: "Noto Naskh Arabic", serif;
+}
+.locale-rtl .gateway-badge h1 {
+  font-family: "Noto Naskh Arabic", serif;
+  font-size: clamp(20px, calc(3 * var(--site-unit)), 38px);
+}
+.locale-rtl .gateway-slogan {
+  font-family: "Noto Naskh Arabic", serif;
+  line-height: 1.2;
+}
+@media (min-width: 901px) {
+  .locale-rtl .campaign-title h1 {
+    font-size: 9cqw;
+    line-height: 1.1;
+    transform: none;
+  }
+  .locale-rtl .campaign-title > p {
+    font-size: 5cqw;
+    line-height: 1.2;
+  }
+  .locale-rtl .campaign-title h2 {
+    font-size: 5cqw;
+    line-height: 1.15;
+  }
+  .locale-rtl .campaign-title .campaign-subtitle {
+    font-size: 3.4cqw;
+    line-height: 1.3;
+    transform: none;
+  }
+  .locale-rtl .campaign-milano-hero .campaign-title .campaign-subtitle {
+    font-size: 2.1cqw;
+  }
+  .locale-rtl .reference-brand .campaign-body {
+    font-size: 1.8cqw;
+    line-height: 1.5;
+  }
+}
+/* Translated campaigns have their own flow composition; product artwork stays unmirrored. */
+.locale-rtl .rebuilt-promo {
+  direction: ltr;
+}
+.locale-rtl .rebuilt-promo h2,
+.locale-rtl .rebuilt-promo .promo-features {
+  direction: rtl;
+  text-align: right;
+  font-family: "Noto Naskh Arabic", serif;
+}
+.locale-rtl .rebuilt-promo .promo-features p {
+  font-family: "Noto Naskh Arabic", serif;
+  font-size: 18px;
+}
+.locale-rtl .premium-features h3 {
+  font-size: 19px;
+}
+.locale-rtl .premium-copy > p {
+  font-size: 20px;
+}
+.locale-rtl .sippy-page .introduction {
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.locale-rtl .sippy-page .introduction > * {
+  position: static;
+  inset: auto;
+  transform: none;
+  white-space: normal !important;
+}
+.locale-rtl .sippy-page .introduction .intro-description {
+  font-size: 24px;
+  line-height: 1.6;
+}
+.locale-rtl .sippy-page .introduction .explore {
+  margin-top: 12px;
+}
+.locale-rtl .reference-brand .campaign-section {
+  display: flex;
+  flex-direction: column;
+  aspect-ratio: auto;
+  padding: 0 5% 40px;
+  overflow: hidden;
+}
+.locale-rtl .reference-brand .campaign-visual {
+  display: block;
+  position: relative;
+  aspect-ratio: 3/2;
+  width: 111.12%;
+  margin: 0 -5.56% 24px;
+}
+.locale-rtl .reference-brand .campaign-visual .scene-art {
+  width: 100%;
+  height: 100%;
+  object-fit: contain !important;
+}
+.locale-rtl .reference-brand .campaign-title,
+.locale-rtl .reference-brand .campaign-body,
+.locale-rtl .reference-brand .campaign-benefits,
+.locale-rtl .reference-brand .campaign-side,
+.locale-rtl .reference-brand .campaign-classic,
+.locale-rtl .reference-brand .campaign-green,
+.locale-rtl .reference-brand .campaign-button {
+  position: static;
+  inset: auto;
+  transform: none;
+  width: auto;
+}
+.locale-rtl .reference-brand .campaign-title {
+  padding-top: 10px;
+  margin-bottom: 18px;
+  text-align: right;
+}
+.locale-rtl .reference-brand .campaign-title > p,
+.locale-rtl .reference-brand .campaign-title h1,
+.locale-rtl .reference-brand .campaign-title h2,
+.locale-rtl .reference-brand .campaign-title .campaign-subtitle {
+  position: static;
+  inset: auto;
+  transform: none;
+  margin: 0 0 12px !important;
+  padding: 0;
+  width: auto;
+  letter-spacing: 0;
+  font-family: "Noto Naskh Arabic", serif;
+  font-style: normal;
+}
+.locale-rtl .reference-brand .campaign-title h1 {
+  font-size: clamp(50px, calc(6 * var(--site-unit)), 82px);
+  line-height: 1.25;
+}
+.locale-rtl .reference-brand .campaign-title h2 {
+  font-size: clamp(35px, calc(4.5 * var(--site-unit)), 60px);
+  line-height: 1.3;
+}
+.locale-rtl .reference-brand .campaign-title > p {
+  font-size: clamp(27px, calc(3 * var(--site-unit)), 44px);
+  line-height: 1.3;
+}
+.locale-rtl .reference-brand .campaign-title .campaign-subtitle {
+  font-size: clamp(24px, calc(3 * var(--site-unit)), 38px);
+  line-height: 1.4;
+}
+.locale-rtl .reference-brand .campaign-body {
+  font-size: 22px;
+  line-height: 1.65;
+  margin-bottom: 24px;
+  text-align: right;
+}
+.locale-rtl .reference-brand .campaign-benefits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 22px;
+}
+.locale-rtl .reference-brand .campaign-benefit {
+  position: static;
+  width: auto;
+  text-align: right;
+}
+.locale-rtl .reference-brand .campaign-benefit h3 {
+  font:
+    700 20px/1.5 "Noto Naskh Arabic",
+    serif;
+}
+.locale-rtl .reference-brand .campaign-benefit p {
+  font:
+    400 18px/1.6 "Noto Naskh Arabic",
+    serif;
+}
+.locale-rtl .reference-brand .campaign-side {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 28px;
+}
+.locale-rtl .reference-brand .campaign-side > div {
+  height: auto;
+  padding: 18px 0;
+  border-top: 1px solid #7d985c;
+}
+.locale-rtl .reference-brand .campaign-side h3 {
+  font:
+    700 21px/1.5 "Noto Naskh Arabic",
+    serif;
+}
+.locale-rtl .reference-brand .campaign-side p {
+  font:
+    400 19px/1.6 "Noto Naskh Arabic",
+    serif;
+}
+.locale-rtl .reference-brand .campaign-classic,
+.locale-rtl .reference-brand .campaign-green {
+  margin-top: 18px;
+}
+.locale-rtl .reference-brand .campaign-classic h3,
+.locale-rtl .reference-brand .campaign-green h3 {
+  font:
+    700 28px/1.4 "Noto Naskh Arabic",
+    serif;
+}
+.locale-rtl .reference-brand .campaign-classic p,
+.locale-rtl .reference-brand .campaign-green p {
+  font:
+    400 20px/1.6 "Noto Naskh Arabic",
+    serif;
+}
+.locale-rtl .reference-brand .campaign-button {
+  display: inline-flex;
+  width: fit-content;
+  padding: 12px 28px;
+  border: 1px solid #ca9d2a;
+  margin-top: 20px;
+  font:
+    700 20px/1.3 "Noto Naskh Arabic",
+    serif;
+}
+@media (max-width: 600px) {
+  .locale-rtl .reference-brand .campaign-side {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .locale-rtl .reference-brand .campaign-body {
+    font-size: 20px;
+  }
+  .locale-rtl .sippy-page .introduction .intro-description {
+    font-size: 20px;
+  }
+}
+.premium-refreshment .premium-art {
+  overflow: hidden;
+}
+.premium-refreshment .premium-splash {
+  mask-image: linear-gradient(to right, #000 0 72%, transparent 98%);
+}
+.premium-copy {
+  position: relative;
+  z-index: 4;
+}
+.premium-glass {
+  width: 112%;
+  right: -8%;
+}
+.premium-flavour-tropical-nectar.premium-every-day {
+  background: radial-gradient(at top left, #f7c62e, #c7820a);
+}
+.premium-refreshment .premium-splash {
+  width: 100%;
+  left: 0;
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 12% 62%,
+    transparent 94%
+  );
+}

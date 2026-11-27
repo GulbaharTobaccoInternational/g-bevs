@@ -1,4 +1,8 @@
+> **Current Milano phase (27 November 2026):** See [Milano rebuild and QA](docs/milano-2026/validation.md). The new supplied PDF overrides older Milano references. Milano-only mode is enabled in `src/lib/site-mode.ts`.
+
 # G-Bevs website and Content Studio
+
+Latest correction pass: [Changes 3 — centered layout and visual corrections](docs/changes-3/validation.md). The original Framer reference uses a 1200px canvas; the entire site now follows that centered maximum width, with responsive layouts below it, corrected RTL feature banners and footers, and 405 production screenshot checks. [Page/PDF checklist](docs/changes-3/checklist.md).
 
 The continued Next.js Sippy reconstruction now includes a group landing page, Sippy, Chillup and Milano pages, 11 product pages, and a persistent multilingual CMS. The original Sippy composition and independent droplet interactions are retained.
 
@@ -7,6 +11,12 @@ The continued Next.js Sippy reconstruction now includes a group landing page, Si
 - Website: <http://127.0.0.1:3000>
 - CMS: <http://127.0.0.1:3000/admin>
 - Local review credentials: `.data/LOCAL-ACCESS.txt` (private, ignored by Git).
+
+The local production server runs as the macOS user service `com.gbevs.website.local`. It starts when you log in and restarts if the server process exits. Terminal can be closed. The localhost address is available on this Mac while it is awake and you are logged in.
+
+In the parent `G-Bevs Website` folder, double-click **Start G-Bevs Website.command** to enable the service and wait for the website to respond. Double-click **Stop G-Bevs Website.command** to stop it and disable automatic startup until Start is run again. Stop the service before development, rebuilding, or database maintenance so only one process opens the local CMS database. These launchers use the existing production build.
+
+The service configuration is in `~/Library/LaunchAgents/com.gbevs.website.local.plist`, with the current project and Node paths. Server logs and the original foreground launcher backup are in `.data/local-server/`, which is excluded from Git and deployment. If **ERR_CONNECTION_REFUSED** appears, run Start and check those logs if it reports a startup error.
 
 The application is in this `sippy-homepage` directory. The original at `/Users/marketing/Downloads/Gulbahar VR website/sippy-homepage` was copied intact and remains untouched. Git checkpoint `ac2cb63` preserves the starting application; development continues on branch `development`.
 
@@ -50,9 +60,9 @@ node scripts/http-smoke.mjs --compare
 
 ## Content and language status
 
-English seed content comes from the supplied assets and Framer reference. Placeholder Latin text and the sample telephone number are excluded. Dari (`fa-AF`) and Pashto (`ps-AF`) have independent drafts, RTL previews, font coverage checks and publishing controls. **Approved translations were not supplied and have not been invented.** Unpublished language URLs show a clear English fallback and are excluded from search indexing.
+English seed content comes from the supplied assets and Framer reference. Placeholder Latin text and the sample telephone number are excluded. Dari (`fa-AF`) and Pashto (`ps-AF`) are populated from the company PDF/PowerPoint and AI translation drafts. All 84 CMS editions have their applicable fields populated; the 60 editions for existing public pages and shared content are published locally. Drafts, RTL previews, font coverage checks and publishing controls remain independent. AI-created/corrected wording is labelled in the CMS for native-language review. See [translation sources and review notes](docs/TRANSLATION-AUDIT.md) and [current visual/functional QA](docs/changes-3/validation.md).
 
-Contact, FAQ, terms, careers, offices, regulations, certifications and permissions are unpublished editable templates awaiting approved business content. Sparse product pages contain only verified product names/artwork where the reference provided no approved description.
+Contact, FAQ, terms, careers, offices, regulations, certifications and permissions are unpublished editable templates awaiting approved business content. Existing products have complete creative copy and artwork; AI-created wording is labelled for editorial review.
 
 ## Documentation
 

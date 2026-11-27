@@ -17,7 +17,9 @@ import {
   type User,
 } from "@/lib/cms/model";
 import { Preview } from "./Preview";
+import { TypeControls } from "./TypographyControls";
 import type { SiteData } from "../site/ContentContext";
+import type { FieldSource } from "@/lib/cms/translation-metadata";
 import { typographyStyle } from "../site/ContentContext";
 type Media = {
   id: string;
@@ -56,23 +58,72 @@ export type Snapshot = {
   activity: Activity[];
   users: User[];
   shared: Record<string, Partial<Record<Locale, Content>>>;
+  fieldSources?: FieldSource[];
 };
 const modules = [
-  ["overview", "Overview", "◫"],
-  ["pages", "Pages", "▤"],
+  ["overview", "Home", "◫"],
+  ["pages", "Edit Website", "▤"],
   ["brands", "Brands", "◈"],
-  ["products", "Products", "◉"],
+  ["products", "Manage Products", "◉"],
   ["sections", "Section editor", "▥"],
   ["translations", "Translations", "文"],
-  ["media", "Media library", "▧"],
+  ["media", "Images & Fonts", "▧"],
   ["fonts", "Font library", "Aa"],
   ["navigation", "Navigation", "↗"],
-  ["publishing", "Drafts & publishing", "◷"],
+  ["publishing", "Publish Changes", "◷"],
   ["revisions", "Revision history", "↶"],
   ["users", "Users & permissions", "♙"],
   ["settings", "Website settings", "⚙"],
   ["activity", "Activity log", "≡"],
 ];
+const primaryModules = ["overview", "pages", "products", "media", "publishing"];
+const orderedDocuments = (documents: Document[]) => {
+  const rank = (doc: Document) => {
+    if (doc.id === "home") return 0;
+    if (doc.id === "sippy-home") return 10;
+    if (doc.brand === "sippy" && doc.kind === "product") return 20;
+    if (doc.id === "chillup-home") return 30;
+    if (doc.brand === "chillup" && doc.kind === "product") return 40;
+    if (doc.id === "milano-home") return 50;
+    if (doc.brand === "milano" && doc.kind === "product") return 60;
+    if (doc.kind === "navigation") return 80;
+    if (["brand", "settings"].includes(doc.kind)) return 100;
+    return 70;
+  };
+  return [...documents].sort(
+    (a, b) => rank(a) - rank(b) || a.position - b.position,
+  );
+};
+const orderedSections = (content: Content | null, id: string) => {
+  const sippyOrder = [
+    "intro",
+    "benefits",
+    "real-fruit",
+    "natural-flavour",
+    "every-moment",
+  ];
+  return [...(content?.sections || [])].sort((a, b) =>
+    id === "sippy-home"
+      ? (sippyOrder.includes(a.id) ? sippyOrder.indexOf(a.id) : 100 + a.order) -
+        (sippyOrder.includes(b.id) ? sippyOrder.indexOf(b.id) : 100 + b.order)
+      : (a.id === "hero" ? -1 : a.order) - (b.id === "hero" ? -1 : b.order),
+  );
+};
+const technicalField = (key: string) => /(href|url|destination)$/i.test(key);
+const fieldName = (key: string) => {
+  const feature = key.match(/^(item|benefit|side)(\d+)(Title|Body)?$/);
+  if (feature)
+    return `Feature ${feature[2]} ${feature[3] === "Body" ? "description" : "heading"}`;
+  return (
+    {
+      heading: "Heading text",
+      body: "Supporting text",
+      cta: "Button text",
+      ctaHref: "Button link",
+      eyebrow: "Small heading",
+    }[key] || label(key)
+  );
+};
 const label = (text: string) =>
   text
     .replace(/([a-z])([A-Z])/g, "$1 $2")
@@ -87,105 +138,6 @@ async function api(op: string, payload: Record<string, unknown> = {}) {
   const d = await r.json();
   if (!r.ok) throw new Error(d.error || "Could not complete the operation.");
   return d;
-}
-function TypeControls({
-  value,
-  onChange,
-  fonts,
-  locale,
-}: {
-  value: Typography;
-  onChange: (t: Typography) => void;
-  fonts: Font[];
-  locale: Locale;
-}) {
-  return (
-    <div className="type-controls">
-      <label>
-        Font family
-        <select
-          value={value.font || ""}
-          onChange={(e) =>
-            onChange({ ...value, font: e.target.value || undefined })
-          }
-        >
-          <option value="">Inherit default</option>
-          {fonts
-            .filter((f) => f.locales.includes(locale))
-            .map((f) => (
-              <option value={f.id} key={f.id}>
-                {f.name}
-              </option>
-            ))}
-        </select>
-      </label>
-      <div className="cms-form-grid">
-        {(
-          [
-            { key: "weight", name: "Weight", min: 100, max: 900, step: 100 },
-            { key: "size", name: "Size (px)", min: 12, max: 140, step: 1 },
-            {
-              key: "lineHeight",
-              name: "Line height",
-              min: 0.9,
-              max: 2.5,
-              step: 0.1,
-            },
-            {
-              key: "spacing",
-              name: "Letter spacing",
-              min: -2,
-              max: 8,
-              step: 0.1,
-            },
-          ] as const
-        ).map((f) => (
-          <label key={f.key}>
-            {f.name}
-            <input
-              type="number"
-              value={value[f.key] ?? ""}
-              min={f.min}
-              max={f.max}
-              step={f.step}
-              placeholder="Inherit"
-              onChange={(e) =>
-                onChange({
-                  ...value,
-                  [f.key]:
-                    e.target.value === "" ? undefined : Number(e.target.value),
-                })
-              }
-            />
-          </label>
-        ))}
-      </div>
-      <label>
-        Alignment
-        <select
-          value={value.align || ""}
-          onChange={(e) =>
-            onChange({
-              ...value,
-              align: (e.target.value || undefined) as Typography["align"],
-            })
-          }
-        >
-          <option value="">Inherit</option>
-          <option value="start">Start</option>
-          <option value="center">Center</option>
-          <option value="end">End</option>
-        </select>
-      </label>
-      <button
-        className="cms-text-button"
-        type="button"
-        onClick={() => onChange({})}
-      >
-        Restore inherited typography
-      </button>
-    </div>
-  );
 }
 export function Studio({ initial }: { initial: Snapshot }) {
   const [snapshot, setSnapshot] = useState(initial),
@@ -207,6 +159,12 @@ export function Studio({ initial }: { initial: Snapshot }) {
     [editUser, setEditUser] = useState<User | null>(null),
     [fontTarget, setFontTarget] = useState("section"),
     [usage, setUsage] = useState(""),
+    [needsReviewOnly, setNeedsReviewOnly] = useState(false),
+    [publishPrompt, setPublishPrompt] = useState<{
+      id: string;
+      locale: Locale;
+      version: number;
+    } | null>(null),
     [discardPrompt, setDiscardPrompt] = useState<
       ((answer: boolean) => void) | null
     >(null);
@@ -218,8 +176,33 @@ export function Studio({ initial }: { initial: Snapshot }) {
       (d) => d.document_id === selected && d.locale === "en",
     ),
     section =
-      edit?.sections.find((s) => s.id === sectionId) || edit?.sections[0];
+      edit?.sections.find((s) => s.id === sectionId) ||
+      orderedSections(edit, selected)[0];
+  const isAdministrator = snapshot.user.role === "administrator";
+  const siteDocuments = orderedDocuments(snapshot.documents);
+  const visibleSections = orderedSections(edit, selected).filter(
+    (s) =>
+      isAdministrator ||
+      (s.layout !== "artwork" &&
+        s.id !== "fonts" &&
+        Object.entries(s.fields).some(
+          ([key]) =>
+            key !== "editorNote" &&
+            !technicalField(key) &&
+            (isAdministrator ||
+              doc?.brand !== "sippy" ||
+              doc?.kind !== "product" ||
+              (section.id === "hero"
+                ? key === "flavour"
+                : ["refreshment", "every-day"].includes(section.id)
+                  ? key === "heading" || /^item\d+Title$/.test(key)
+                  : true)),
+        )),
+  );
   const canPublish = !!doc && permitted(snapshot.user, doc, "publish");
+  useEffect(() => {
+    document.querySelector(".cms-field-panel")?.scrollTo({ top: 0 });
+  }, [sectionId, selected, locale]);
   useEffect(() => {
     setEdit(draft ? structuredClone(draft.content) : null);
     setDirty(false);
@@ -269,7 +252,14 @@ export function Studio({ initial }: { initial: Snapshot }) {
     );
     setEdit(d ? structuredClone(d.content) : null);
     setDirty(false);
-    setSectionId(d?.content.sections[0]?.id || "");
+    setSectionId(
+      orderedSections(d?.content || null, id).find(
+        (s) =>
+          snapshot.user.role === "administrator" ||
+          (s.layout !== "artwork" && s.id !== "fonts"),
+      )?.id || "",
+    );
+    setFontTarget("section");
   };
   const refresh = async () => {
     const r = await fetch("/api/cms", { cache: "no-store" });
@@ -319,9 +309,30 @@ export function Studio({ initial }: { initial: Snapshot }) {
     if (m === "navigation") void openDocument("navigation", locale, m, true);
     if (m === "settings") void openDocument("settings", locale, m, true);
   };
-  const displayDocs = snapshot.documents.filter(
+  const fieldSources = snapshot.fieldSources || [];
+  const sourceFor = (section: string, field: string) =>
+    fieldSources.find(
+      (s) =>
+        s.document_id === selected &&
+        s.locale === locale &&
+        s.section_id === section &&
+        s.field === field,
+    );
+  const sourceLabel = (s: FieldSource) =>
+    s.source === "manual"
+      ? "Edited by your team"
+      : s.source === "ai-corrected"
+        ? "AI-corrected wording — please review"
+        : s.source === "ai-translation"
+          ? "AI draft — please review"
+          : "Company wording";
+  const displayDocs = siteDocuments.filter(
     (d) =>
       (brand === "all" || d.brand === brand || d.id === brand) &&
+      (!needsReviewOnly ||
+        fieldSources.some(
+          (s) => s.document_id === d.id && s.review_status === "needs-review",
+        )) &&
       (["pages", "brands", "products"].includes(module)
         ? d.kind ===
           (
@@ -334,13 +345,18 @@ export function Studio({ initial }: { initial: Snapshot }) {
   );
   const preview = useMemo<SiteData | null>(() => {
     if (!doc || !edit) return null;
-    const get = (id: string) =>
-      snapshot.drafts.find((d) => d.document_id === id && d.locale === locale)
-        ?.content ||
-      snapshot.drafts.find((d) => d.document_id === id && d.locale === "en")
-        ?.content ||
-      snapshot.shared[id]?.[locale] ||
-      snapshot.shared[id]?.en!;
+    const get = (id: string) => {
+      const translated = snapshot.drafts.find(
+        (d) => d.document_id === id && d.locale === locale,
+      )?.content;
+      return (
+        (translated?.title.trim() ? translated : undefined) ||
+        snapshot.drafts.find((d) => d.document_id === id && d.locale === "en")
+          ?.content ||
+        snapshot.shared[id]?.[locale] ||
+        snapshot.shared[id]?.en!
+      );
+    };
     let page = doc,
       content = edit;
     if (["settings", "navigation", "brand"].includes(doc.kind)) {
@@ -406,8 +422,20 @@ export function Studio({ initial }: { initial: Snapshot }) {
     }
   };
   const editorVisible = ["sections", "navigation", "settings"].includes(module);
+  const navButton = ([m, name, icon]: string[]) => (
+    <button
+      className={module === m ? "active" : ""}
+      onClick={() => chooseModule(m)}
+      key={m}
+    >
+      <span aria-hidden="true">{icon}</span>
+      {name}
+    </button>
+  );
   return (
-    <div className="cms">
+    <div
+      className={`cms ${editorVisible ? "cms-editing" : ""} ${isAdministrator ? "cms-administrator" : "cms-content-manager"}`}
+    >
       <aside className="cms-sidebar">
         <a href="/" className="cms-logo">
           G—BEVS<span>CONTENT STUDIO</span>
@@ -417,20 +445,26 @@ export function Studio({ initial }: { initial: Snapshot }) {
           {modules
             .filter(
               ([m]) =>
-                (m !== "users" || snapshot.user.role === "administrator") &&
-                (!["navigation", "settings"].includes(m) ||
-                  snapshot.documents.some((d) => d.id === m)),
+                primaryModules.includes(m) &&
+                (isAdministrator || m !== "media"),
             )
-            .map(([m, name, icon]) => (
-              <button
-                className={module === m ? "active" : ""}
-                onClick={() => chooseModule(m)}
-                key={m}
-              >
-                <span>{icon}</span>
-                {name}
-              </button>
-            ))}
+            .map(navButton)}
+          {isAdministrator && (
+            <details className="cms-advanced-nav">
+              <summary>More options</summary>
+              {modules
+                .filter(
+                  ([m]) =>
+                    !primaryModules.includes(m) &&
+                    m !== "sections" &&
+                    m !== "fonts" &&
+                    (m !== "users" || snapshot.user.role === "administrator") &&
+                    (!["navigation", "settings"].includes(m) ||
+                      snapshot.documents.some((d) => d.id === m)),
+                )
+                .map(navButton)}
+            </details>
+          )}
         </nav>
         <div className="cms-profile">
           <span className="cms-avatar">{snapshot.user.name.charAt(0)}</span>
@@ -487,23 +521,24 @@ export function Studio({ initial }: { initial: Snapshot }) {
               </h1>
               <p>
                 {editorVisible
-                  ? "Shape the story. Preview the detail. Publish with confidence."
-                  : "One workspace for every brand, every page, every language."}
+                  ? "Choose a section in the preview, change its content, then save and publish."
+                  : "Choose what to edit. Change it. Preview and publish."}
               </p>
             </div>
-            {["pages", "brands", "products"].includes(module) && (
-              <button
-                className="cms-primary"
-                onClick={() => setModal("create")}
-              >
-                + Add{" "}
-                {module === "brands"
-                  ? "brand"
-                  : module === "products"
-                    ? "product"
-                    : "page"}
-              </button>
-            )}
+            {isAdministrator &&
+              ["pages", "brands", "products"].includes(module) && (
+                <button
+                  className="cms-primary"
+                  onClick={() => setModal("create")}
+                >
+                  + Add{" "}
+                  {module === "brands"
+                    ? "brand"
+                    : module === "products"
+                      ? "product"
+                      : "page"}
+                </button>
+              )}
           </div>
           {error && (
             <div role="alert" className="cms-error">
@@ -517,40 +552,58 @@ export function Studio({ initial }: { initial: Snapshot }) {
           )}
           {module === "overview" && (
             <>
-              <div className="cms-stat-grid">
+              <div className="cms-start-grid">
                 {[
                   [
-                    "Brands",
-                    snapshot.documents.filter((d) => d.kind === "brand").length,
+                    "pages",
+                    "Edit Website",
+                    "Change a page’s words, images or design.",
+                    "▤",
                   ],
                   [
-                    "Published editions",
-                    snapshot.drafts.filter((d) => d.published_id).length,
+                    "products",
+                    "Manage Products",
+                    "Choose a product and update its page.",
+                    "◉",
                   ],
                   [
-                    "Awaiting review",
-                    snapshot.drafts.filter((d) => d.status === "review").length,
+                    "media",
+                    "Images & Fonts",
+                    "Upload images and find the right font.",
+                    "▧",
                   ],
                   [
-                    "Translation drafts",
-                    snapshot.drafts.filter(
-                      (d) => d.locale !== "en" && !d.published_id,
-                    ).length,
+                    "publishing",
+                    "Publish Changes",
+                    "Review saved drafts before they go live.",
+                    "↗",
                   ],
-                ].map(([name, n]) => (
-                  <div className="cms-stat" key={name}>
-                    <span>{name}</span>
-                    <strong>{n}</strong>
-                  </div>
-                ))}
-              </div>
+                ]
+                  .filter(([m]) => isAdministrator || m !== "media")
+                  .map(([m, name, help, icon]) => (
+                    <button
+                      className="cms-start-card"
+                      key={m}
+                      onClick={() => chooseModule(m)}
+                    >
+                      <span aria-hidden="true">{icon}</span>
+                      <strong>{name}</strong>
+                      <small>{help}</small>
+                    </button>
+                  ))}
+              </div>{" "}
               <div className="cms-section-title">
                 <h2>Your brands</h2>
-                <span>Three distinct worlds. One content system.</span>
+                <span>Choose a brand to start editing its homepage.</span>
               </div>
               <div className="cms-brand-grid">
                 {snapshot.documents
                   .filter((d) => d.kind === "brand")
+                  .sort(
+                    (a, b) =>
+                      ["sippy", "chillup", "milano"].indexOf(a.id) -
+                      ["sippy", "chillup", "milano"].indexOf(b.id),
+                  )
                   .map((b) => (
                     <button
                       className={`cms-brand-card card-${b.id}`}
@@ -576,60 +629,99 @@ export function Studio({ initial }: { initial: Snapshot }) {
                     </button>
                   ))}
               </div>
-              <div className="cms-section-title">
-                <h2>Recent activity</h2>
-              </div>
-              <ActivityTable rows={snapshot.activity.slice(0, 6)} />
+              {isAdministrator && (
+                <details className="cms-dashboard-history">
+                  <summary>Recent changes</summary>
+                  <ActivityTable rows={snapshot.activity.slice(0, 6)} />
+                </details>
+              )}
             </>
           )}
+          {snapshot.user.role === "administrator" &&
+            ["pages", "brands", "products", "translations"].includes(
+              module,
+            ) && (
+              <label className="cms-check cms-review-filter">
+                <input
+                  type="checkbox"
+                  checked={needsReviewOnly}
+                  onChange={(e) => setNeedsReviewOnly(e.target.checked)}
+                />
+                Only show content needing language review
+              </label>
+            )}
           {["pages", "brands", "products"].includes(module) && (
-            <div className="cms-table-wrap">
-              <table>
-                <thead>
-                  <tr>
-                    <th>Name</th>
-                    <th>Brand</th>
-                    <th>English</th>
-                    <th>Dari</th>
-                    <th>Pashto</th>
-                    <th />
-                  </tr>
-                </thead>
-                <tbody>
-                  {displayDocs.map((d) => (
-                    <tr key={d.id}>
-                      <td>
-                        <strong>{d.name}</strong>
-                        <small>/{d.slug}</small>
-                      </td>
-                      <td>{d.brand || "Website"}</td>
-                      {locales.map((l) => {
-                        const x = snapshot.drafts.find(
-                          (x) => x.document_id === d.id && x.locale === l,
-                        );
-                        return (
-                          <td key={l}>
+            <div className="cms-page-grid">
+              {displayDocs.map((d) => {
+                const en = snapshot.drafts.find(
+                  (x) => x.document_id === d.id && x.locale === "en",
+                );
+                const hero =
+                  en?.content.sections.find((s) => s.id === "hero") ||
+                  en?.content.sections.find((s) => Object.keys(s.media).length);
+                const artwork =
+                  hero &&
+                  (hero.media.product ||
+                    hero.media.pack ||
+                    hero.media.scene ||
+                    Object.values(hero.media)[0]);
+                return (
+                  <article
+                    className={`cms-page-card card-${d.brand || "group"}`}
+                    key={d.id}
+                  >
+                    <button
+                      className="cms-page-art"
+                      onClick={() => openDocument(d.id)}
+                      aria-label={`Edit ${d.name}`}
+                    >
+                      {artwork?.src && !/\.mp4$/i.test(artwork.src) ? (
+                        <img src={artwork.src} alt="" />
+                      ) : (
+                        <span>{d.name.charAt(0)}</span>
+                      )}
+                    </button>
+                    <div>
+                      <small>{d.brand ? label(d.brand) : "G-Bevs"}</small>
+                      <h2>{d.name}</h2>
+                      <div className="cms-card-languages">
+                        {locales.map((l) => {
+                          const translation = snapshot.drafts.find(
+                            (x) => x.document_id === d.id && x.locale === l,
+                          );
+                          const missing =
+                            l !== "en" &&
+                            (!translation ||
+                              !en ||
+                              translationProgress(
+                                en.content,
+                                translation.content,
+                              ).percent === 0);
+                          return (
                             <button
-                              className={`cms-status status-${x?.status}`}
+                              key={l}
                               onClick={() => openDocument(d.id, l)}
+                              title={
+                                missing
+                                  ? `${localeNames[l]} text not added yet.`
+                                  : `Edit ${localeNames[l]}`
+                              }
                             >
-                              {x?.status || "Draft"}
+                              {localeNames[l]}{" "}
+                              <span aria-hidden="true">
+                                {missing ? "+" : "→"}
+                              </span>
                             </button>
-                          </td>
-                        );
-                      })}
-                      <td>
-                        <button
-                          className="cms-text-button"
-                          onClick={() => openDocument(d.id)}
-                        >
-                          Edit →
-                        </button>
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
+                          );
+                        })}
+                      </div>
+                    </div>
+                  </article>
+                );
+              })}
+              {!displayDocs.length && (
+                <p>No pages in this brand yet. Choose another brand above.</p>
+              )}
             </div>
           )}
           {editorVisible && edit && doc && draft && section && (
@@ -640,12 +732,39 @@ export function Studio({ initial }: { initial: Snapshot }) {
                   value={selected}
                   onChange={(e) => openDocument(e.target.value)}
                 >
-                  {snapshot.documents.map((d) => (
-                    <option key={d.id} value={d.id}>
-                      {d.name}
-                    </option>
-                  ))}
+                  {siteDocuments
+                    .filter(
+                      (d) =>
+                        isAdministrator ||
+                        !["settings", "brand"].includes(d.kind),
+                    )
+                    .map((d) => (
+                      <option key={d.id} value={d.id}>
+                        {d.name}
+                      </option>
+                    ))}
                 </select>
+                {doc.brand && (
+                  <button
+                    className="cms-secondary"
+                    onClick={() => {
+                      if (!dirty) {
+                        setBrand(doc.brand!);
+                        void chooseModule("products");
+                      } else {
+                        void leave().then((yes) => {
+                          if (yes) {
+                            setBrand(doc.brand!);
+                            setDirty(false);
+                            setModule("products");
+                          }
+                        });
+                      }
+                    }}
+                  >
+                    Choose product
+                  </button>
+                )}
                 <div className="cms-language-tabs">
                   {locales.map((l) => (
                     <button
@@ -654,20 +773,6 @@ export function Studio({ initial }: { initial: Snapshot }) {
                       onClick={() => openDocument(selected, l, module)}
                     >
                       {localeNames[l]}
-                      {l !== "en" && (
-                        <span>
-                          {
-                            translationProgress(
-                              source!.content,
-                              snapshot.drafts.find(
-                                (x) =>
-                                  x.document_id === selected && x.locale === l,
-                              )!.content,
-                            ).percent
-                          }
-                          %
-                        </span>
-                      )}
                     </button>
                   ))}
                 </div>
@@ -677,21 +782,35 @@ export function Studio({ initial }: { initial: Snapshot }) {
                   {dirty ? "Unsaved changes" : draft.status}
                 </span>
               </div>
+              <p className="cms-editing-language">
+                Editing <strong>{localeNames[locale]}</strong>.{" "}
+                {locale !== "en" &&
+                source &&
+                translationProgress(source.content, edit).percent === 0
+                  ? `${localeNames[locale]} text not added yet. Use the English hints below to add it.`
+                  : "Your changes appear in the private preview."}
+              </p>
               <div className="cms-editor-layout">
                 <div className="cms-section-list">
-                  <h3>PAGE SECTIONS</h3>
-                  {edit.sections.map((s, i) => (
-                    <button
-                      className={section.id === s.id ? "active" : ""}
-                      key={s.id}
-                      onClick={() => setSectionId(s.id)}
+                  <label>
+                    Choose a section
+                    <select
+                      aria-label="Select section"
+                      value={section.id}
+                      onChange={(e) => {
+                        setSectionId(e.target.value);
+                        setFontTarget("section");
+                      }}
                     >
-                      <span>{String(i + 1).padStart(2, "0")}</span>
-                      {s.name}
-                      {!s.visible && <small>Hidden</small>}
-                    </button>
-                  ))}
-                  {doc.kind === "navigation" && (
+                      {visibleSections.map((s, i) => (
+                        <option key={s.id} value={s.id}>
+                          {i + 1}. {s.name}
+                          {!s.visible ? " (hidden)" : ""}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                  {isAdministrator && doc.kind === "navigation" && (
                     <button
                       className="cms-secondary"
                       onClick={() => {
@@ -719,369 +838,133 @@ export function Studio({ initial }: { initial: Snapshot }) {
                       + Add navigation link
                     </button>
                   )}
-                  <details>
-                    <summary>Page & SEO</summary>
-                    {doc.kind === "product" && (
-                      <label>
-                        Collection order
-                        <input
-                          type="number"
-                          min="0"
-                          max="999"
-                          value={edit.order ?? doc.position}
-                          onChange={(e) =>
-                            update({ ...edit, order: Number(e.target.value) })
-                          }
-                        />
-                      </label>
-                    )}
-                    <label>
-                      Page title
-                      <input
-                        value={edit.title}
-                        onChange={(e) =>
-                          update({ ...edit, title: e.target.value })
-                        }
-                      />
-                    </label>
-                    <label>
-                      Search description
-                      <textarea
-                        value={edit.description}
-                        onChange={(e) =>
-                          update({ ...edit, description: e.target.value })
-                        }
-                      />
-                    </label>
-                    <label className="cms-check">
-                      <input
-                        type="checkbox"
-                        checked={edit.visible}
-                        onChange={(e) =>
-                          update({ ...edit, visible: e.target.checked })
-                        }
-                      />
-                      Visible on website
-                    </label>
-                    <label>
-                      Brand style
-                      <select
-                        value={edit.theme}
-                        onChange={(e) =>
-                          update({
-                            ...edit,
-                            theme: e.target.value as Content["theme"],
-                          })
-                        }
-                      >
-                        {["group", "sippy", "milano", "chillup", "neutral"].map(
-                          (t) => (
-                            <option key={t}>{t}</option>
-                          ),
-                        )}
-                      </select>
-                    </label>
-                  </details>
                 </div>
                 <section className="cms-field-panel">
                   <div className="cms-field-heading">
                     <h2>{section.name}</h2>
-                    <label className="cms-check">
-                      <input
-                        type="checkbox"
-                        checked={section.visible}
-                        onChange={(e) =>
-                          changeSection({ visible: e.target.checked })
-                        }
-                      />
-                      Visible
-                    </label>
                   </div>
-                  {doc.id !== "sippy-home" && (
-                    <label>
-                      Display order
-                      <input
-                        type="number"
-                        min="0"
-                        max="999"
-                        value={section.order}
-                        onChange={(e) =>
-                          changeSection({ order: Number(e.target.value) })
-                        }
-                      />
-                    </label>
-                  )}
                   <div className="cms-field-tabs">
-                    <span>Content</span>
-                    <a href="#typography">Typography ↓</a>
+                    <span>EDIT TEXT</span>
+                    <a href="#typography">Font & text style ↓</a>
                   </div>
-                  {Object.entries(section.fields).map(([key, value]) => (
-                    <label key={`${section.id}-${key}`}>
-                      {label(key)}
-                      {doc.id === "settings" && section.id === "fonts" ? (
-                        <select
-                          value={value}
-                          onChange={(e) =>
-                            changeSection({
-                              fields: {
-                                ...section.fields,
-                                [key]: e.target.value,
-                              },
-                            })
-                          }
-                        >
-                          <option value="">Original design defaults</option>
-                          {snapshot.fonts
-                            .filter((f) =>
-                              f.locales.includes(
-                                key === "dari"
-                                  ? "fa-AF"
-                                  : key === "pashto"
-                                    ? "ps-AF"
-                                    : "en",
-                              ),
-                            )
-                            .map((f) => (
-                              <option value={f.id} key={f.id}>
-                                {f.name}
-                              </option>
-                            ))}
-                        </select>
-                      ) : key === "body" ||
-                        key.toLowerCase().includes("body") ||
-                        value.includes("\n") ? (
-                        <textarea
-                          dir={locale === "en" ? "ltr" : "rtl"}
-                          value={value}
-                          rows={key === "body" ? 4 : 3}
-                          onChange={(e) =>
-                            changeSection({
-                              fields: {
-                                ...section.fields,
-                                [key]: e.target.value,
-                              },
-                            })
-                          }
-                        />
-                      ) : (
-                        <input
-                          dir={
-                            /(href|url)$/i.test(key)
-                              ? "ltr"
-                              : locale === "en"
-                                ? "ltr"
-                                : "rtl"
-                          }
-                          value={value}
-                          onChange={(e) =>
-                            changeSection({
-                              fields: {
-                                ...section.fields,
-                                [key]: e.target.value,
-                              },
-                            })
-                          }
-                        />
-                      )}{" "}
-                      {locale !== "en" && (
-                        <small>
-                          English:{" "}
-                          {
-                            source?.content.sections.find(
-                              (s) => s.id === section.id,
-                            )?.fields[key]
-                          }
-                        </small>
-                      )}
-                      {value.length > 160 && /heading|title/i.test(key) && (
-                        <small className="cms-warning">
-                          Long heading: review wrapping on mobile.
-                        </small>
-                      )}
-                    </label>
-                  ))}
-                  {Object.entries(section.media).map(([slot, m]) => {
-                    const meta = snapshot.media.find((x) => x.src === m.src);
-                    const original = snapshot.media.find(
-                      (x) =>
-                        x.src ===
-                        source?.content.sections.find(
-                          (s) => s.id === section.id,
-                        )?.media[slot]?.src,
-                    );
-                    const ratioWarning =
-                      meta?.width &&
-                      meta?.height &&
-                      original?.width &&
-                      original?.height &&
-                      Math.abs(
-                        meta.width / meta.height -
-                          original.width / original.height,
-                      ) /
-                        (original.width / original.height) >
-                        0.2;
-                    return (
-                      <details
-                        className="cms-media-slot"
-                        key={`${section.id}-${slot}`}
-                      >
-                        <summary>
-                          {label(slot)}{" "}
-                          <span>
-                            {meta?.width} × {meta?.height}
-                          </span>
-                        </summary>
-                        {meta?.kind !== "video" && (
-                          <img src={m.src} alt="Selected artwork" />
+                  {isAdministrator && section.fields.editorNote && (
+                    <p className="cms-warning">
+                      Editor note: {section.fields.editorNote}
+                    </p>
+                  )}
+                  {Object.entries(section.fields)
+                    .filter(
+                      ([key]) =>
+                        key !== "editorNote" &&
+                        !technicalField(key) &&
+                        (isAdministrator ||
+                          doc?.brand !== "sippy" ||
+                          doc?.kind !== "product" ||
+                          (section.id === "hero"
+                            ? key === "flavour"
+                            : ["refreshment", "every-day"].includes(section.id)
+                              ? key === "heading" || /^item\d+Title$/.test(key)
+                              : true)),
+                    )
+                    .map(([key, value]) => (
+                      <label key={`${section.id}-${key}`}>
+                        {fieldName(key)}
+                        {sourceFor(section.id, key) && (
+                          <small
+                            className="cms-source-label"
+                            title={
+                              sourceFor(section.id, key)?.source_reference || ""
+                            }
+                          >
+                            {sourceLabel(sourceFor(section.id, key)!)}
+                          </small>
                         )}
-                        <label>
-                          Choose library image
+                        {doc.id === "settings" && section.id === "fonts" ? (
                           <select
-                            value={m.src}
+                            value={value}
                             onChange={(e) =>
                               changeSection({
-                                media: {
-                                  ...section.media,
-                                  [slot]: { ...m, src: e.target.value },
+                                fields: {
+                                  ...section.fields,
+                                  [key]: e.target.value,
                                 },
                               })
                             }
                           >
-                            {snapshot.media
-                              .filter((x) =>
-                                meta?.kind === "video"
-                                  ? x.kind === "video"
-                                  : x.kind === "image",
+                            <option value="">Original design defaults</option>
+                            {snapshot.fonts
+                              .filter((f) =>
+                                f.locales.includes(
+                                  key === "dari"
+                                    ? "fa-AF"
+                                    : key === "pashto"
+                                      ? "ps-AF"
+                                      : "en",
+                                ),
                               )
-                              .map((x) => (
-                                <option key={x.id} value={x.src}>
-                                  {x.name}
+                              .map((f) => (
+                                <option value={f.id} key={f.id}>
+                                  {f.name}
                                 </option>
                               ))}
                           </select>
-                        </label>
-                        <label>
-                          Replace with upload
-                          <input
-                            type="file"
-                            accept="image/png,image/jpeg,image/webp"
-                            disabled={busy}
-                            onChange={(e) => {
-                              const f = e.target.files?.[0];
-                              if (f) void upload(f, false, slot);
-                            }}
-                          />
-                        </label>
-                        <p className="cms-help">
-                          PNG, JPEG, WebP · max 12 MB. Product cutouts:
-                          transparent, at least 800 × 1200. Backgrounds: 1920 ×
-                          1080 recommended. Review all three devices.
-                        </p>
-                        {meta && meta.width && meta.width < 800 && (
-                          <p className="cms-warning">
-                            Low resolution for a large image slot. You can
-                            accept it and adjust the crop, or replace it.
-                          </p>
-                        )}
-                        {ratioWarning && (
-                          <p className="cms-warning">
-                            This image has a different shape from the source
-                            slot. Choose “Show whole image” or adjust the focal
-                            point, then review each device.
-                          </p>
-                        )}
-                        {original?.alpha && meta && !meta.alpha && (
-                          <p className="cms-warning">
-                            This slot uses a transparent cutout. This
-                            replacement has an opaque background.
-                          </p>
-                        )}
-                        <label>
-                          Image description
-                          <input
-                            value={m.alt}
+                        ) : key === "body" ||
+                          key.toLowerCase().includes("body") ||
+                          value.includes("\n") ? (
+                          <textarea
+                            onFocus={() => setFontTarget(key)}
+                            dir={locale === "en" ? "ltr" : "rtl"}
+                            value={value}
+                            rows={key === "body" ? 4 : 3}
                             onChange={(e) =>
                               changeSection({
-                                media: {
-                                  ...section.media,
-                                  [slot]: { ...m, alt: e.target.value },
+                                fields: {
+                                  ...section.fields,
+                                  [key]: e.target.value,
                                 },
                               })
                             }
                           />
-                        </label>
-                        <label>
-                          Fit
-                          <select
-                            value={m.fit}
+                        ) : (
+                          <input
+                            onFocus={() => setFontTarget(key)}
+                            dir={
+                              /(href|url)$/i.test(key)
+                                ? "ltr"
+                                : locale === "en"
+                                  ? "ltr"
+                                  : "rtl"
+                            }
+                            value={value}
                             onChange={(e) =>
                               changeSection({
-                                media: {
-                                  ...section.media,
-                                  [slot]: {
-                                    ...m,
-                                    fit: e.target.value as MediaSlot["fit"],
-                                  },
+                                fields: {
+                                  ...section.fields,
+                                  [key]: e.target.value,
                                 },
                               })
                             }
-                          >
-                            <option value="contain">Show whole image</option>
-                            <option value="cover">Fill and crop</option>
-                          </select>
-                        </label>
-                        {(["x", "y"] as const).map((axis) => (
-                          <label key={axis}>
-                            Focal point {axis.toUpperCase()} · {m[axis]}%
-                            <input
-                              type="range"
-                              min="0"
-                              max="100"
-                              value={m[axis]}
-                              onChange={(e) =>
-                                changeSection({
-                                  media: {
-                                    ...section.media,
-                                    [slot]: {
-                                      ...m,
-                                      [axis]: Number(e.target.value),
-                                    },
-                                  },
-                                })
-                              }
-                            />
-                          </label>
-                        ))}
-                      </details>
-                    );
-                  })}
-                  {!Object.keys(section.media).length &&
-                    doc.id !== "sippy-home" && (
-                      <button
-                        className="cms-secondary"
-                        onClick={() => {
-                          const image = snapshot.media.find(
-                            (m) => m.kind === "image",
-                          );
-                          if (image)
-                            changeSection({
-                              media: {
-                                product: {
-                                  src: image.src,
-                                  alt: "",
-                                  fit: "contain",
-                                  x: 50,
-                                  y: 50,
-                                },
-                              },
-                            });
-                        }}
-                      >
-                        + Add product image
-                      </button>
-                    )}
-                  <details id="typography" className="cms-typography">
-                    <summary>Typography & language</summary>
+                          />
+                        )}{" "}
+                        {locale !== "en" && (
+                          <small>
+                            English:{" "}
+                            {
+                              source?.content.sections.find(
+                                (s) => s.id === section.id,
+                              )?.fields[key]
+                            }
+                          </small>
+                        )}
+                        {value.length > 160 && /heading|title/i.test(key) && (
+                          <small className="cms-warning">
+                            Long heading: review wrapping on mobile.
+                          </small>
+                        )}
+                      </label>
+                    ))}
+                  <details id="typography" className="cms-typography" open>
+                    <summary>Font & text style</summary>
                     <label>
                       Apply to
                       <select
@@ -1097,10 +980,13 @@ export function Studio({ initial }: { initial: Snapshot }) {
                               : "Page default"}
                         </option>
                         {Object.keys(section.fields)
-                          .filter((k) => !/(href|url)$/i.test(k))
+                          .filter(
+                            (k) =>
+                              k !== "editorNote" && !/(href|url)$/i.test(k),
+                          )
                           .map((k) => (
                             <option key={k} value={k}>
-                              {label(k)} only
+                              {fieldName(k)} only
                             </option>
                           ))}
                       </select>
@@ -1129,19 +1015,403 @@ export function Studio({ initial }: { initial: Snapshot }) {
                       }
                     />
                     <p className="cms-help">
-                      Inheritance: global → language → brand → page → section →
-                      text. Only fonts with verified character coverage are
-                      listed.
+                      Fonts shown here support {localeNames[locale]}. Choose a
+                      text field above to change its style, or apply a style to
+                      the whole section.
                     </p>
                   </details>
+
+                  {isAdministrator && (
+                    <details className="cms-admin-settings">
+                      <summary>Administrator settings</summary>
+                      <p className="cms-help">
+                        Images, visibility, page settings and link destinations.
+                      </p>
+                      <label className="cms-check">
+                        <input
+                          type="checkbox"
+                          checked={section.visible}
+                          onChange={(e) =>
+                            changeSection({ visible: e.target.checked })
+                          }
+                        />
+                        Visible
+                      </label>{" "}
+                      {doc.id !== "sippy-home" && (
+                        <details>
+                          <summary>Advanced section settings</summary>
+                          <label>
+                            Display order
+                            <input
+                              type="number"
+                              min="0"
+                              max="999"
+                              value={section.order}
+                              onChange={(e) =>
+                                changeSection({ order: Number(e.target.value) })
+                              }
+                            />
+                          </label>
+                        </details>
+                      )}
+                      <details>
+                        <summary>Advanced page settings</summary>
+                        {doc.kind === "product" && (
+                          <label>
+                            Collection order
+                            <input
+                              type="number"
+                              min="0"
+                              max="999"
+                              value={edit.order ?? doc.position}
+                              onChange={(e) =>
+                                update({
+                                  ...edit,
+                                  order: Number(e.target.value),
+                                })
+                              }
+                            />
+                          </label>
+                        )}
+                        <label>
+                          Page title
+                          <input
+                            value={edit.title}
+                            onChange={(e) =>
+                              update({ ...edit, title: e.target.value })
+                            }
+                          />
+                        </label>
+                        <label>
+                          Search description
+                          <textarea
+                            value={edit.description}
+                            onChange={(e) =>
+                              update({ ...edit, description: e.target.value })
+                            }
+                          />
+                        </label>
+                        <label className="cms-check">
+                          <input
+                            type="checkbox"
+                            checked={edit.visible}
+                            onChange={(e) =>
+                              update({ ...edit, visible: e.target.checked })
+                            }
+                          />
+                          Visible on website
+                        </label>
+                        <label>
+                          Brand style
+                          <select
+                            value={edit.theme}
+                            onChange={(e) =>
+                              update({
+                                ...edit,
+                                theme: e.target.value as Content["theme"],
+                              })
+                            }
+                          >
+                            {[
+                              "group",
+                              "sippy",
+                              "milano",
+                              "chillup",
+                              "neutral",
+                            ].map((t) => (
+                              <option key={t}>{t}</option>
+                            ))}
+                          </select>
+                        </label>
+                      </details>
+                      {Object.entries(section.fields)
+                        .filter(([key]) => technicalField(key))
+                        .map(([key, value]) => (
+                          <label key={key}>
+                            {fieldName(key)}
+                            <input
+                              dir="ltr"
+                              value={value}
+                              onChange={(e) =>
+                                changeSection({
+                                  fields: {
+                                    ...section.fields,
+                                    [key]: e.target.value,
+                                  },
+                                })
+                              }
+                            />
+                          </label>
+                        ))}
+                      {Object.entries(section.media)
+                        .filter(
+                          ([slot]) =>
+                            !section.media.scene ||
+                            !["product", "background"].includes(slot),
+                        )
+                        .map(([slot, m]) => {
+                          const meta = snapshot.media.find(
+                            (x) => x.src === m.src,
+                          );
+                          const original = snapshot.media.find(
+                            (x) =>
+                              x.src ===
+                              source?.content.sections.find(
+                                (s) => s.id === section.id,
+                              )?.media[slot]?.src,
+                          );
+                          const ratioWarning =
+                            meta?.width &&
+                            meta?.height &&
+                            original?.width &&
+                            original?.height &&
+                            Math.abs(
+                              meta.width / meta.height -
+                                original.width / original.height,
+                            ) /
+                              (original.width / original.height) >
+                              0.2;
+                          return (
+                            <details
+                              className="cms-media-slot"
+                              key={`${section.id}-${slot}`}
+                            >
+                              <summary>
+                                Replace Image · {label(slot)}{" "}
+                                <span>
+                                  {meta?.width} × {meta?.height}
+                                </span>
+                              </summary>
+                              {meta?.kind !== "video" && (
+                                <img src={m.src} alt="Selected artwork" />
+                              )}
+                              <label>
+                                Choose an image
+                                <select
+                                  value={m.src}
+                                  onChange={(e) =>
+                                    changeSection({
+                                      media: {
+                                        ...section.media,
+                                        [slot]: { ...m, src: e.target.value },
+                                      },
+                                    })
+                                  }
+                                >
+                                  {snapshot.media
+                                    .filter((x) =>
+                                      meta?.kind === "video"
+                                        ? x.kind === "video"
+                                        : x.kind === "image",
+                                    )
+                                    .map((x) => (
+                                      <option key={x.id} value={x.src}>
+                                        {x.name}
+                                      </option>
+                                    ))}
+                                </select>
+                              </label>
+                              <label>
+                                Upload a replacement
+                                <input
+                                  type="file"
+                                  accept="image/png,image/jpeg,image/webp"
+                                  disabled={busy}
+                                  onChange={(e) => {
+                                    const f = e.target.files?.[0];
+                                    if (f) void upload(f, false, slot);
+                                  }}
+                                />
+                              </label>
+                              <p className="cms-help">
+                                PNG, JPEG or WebP, up to 12 MB.{" "}
+                                {original?.width && original?.height
+                                  ? `Recommended: ${original.width} × ${original.height} pixels, matching the original image.`
+                                  : "Use a clear, large image."}{" "}
+                                Check the result in Preview before saving.
+                              </p>
+                              {meta && meta.width && meta.width < 800 && (
+                                <p className="cms-warning">
+                                  Low resolution for a large image slot. You can
+                                  accept it and adjust the crop, or replace it.
+                                </p>
+                              )}
+                              {ratioWarning && (
+                                <p className="cms-warning">
+                                  This image has a different shape from the
+                                  source slot. Choose “Show whole image” or
+                                  adjust the focal point, then review each
+                                  device.
+                                </p>
+                              )}
+                              {original?.alpha && meta && !meta.alpha && (
+                                <p className="cms-warning">
+                                  This slot uses a transparent cutout. This
+                                  replacement has an opaque background.
+                                </p>
+                              )}
+                              <label>
+                                Image description
+                                <input
+                                  value={m.alt}
+                                  onChange={(e) =>
+                                    changeSection({
+                                      media: {
+                                        ...section.media,
+                                        [slot]: { ...m, alt: e.target.value },
+                                      },
+                                    })
+                                  }
+                                />
+                              </label>
+                              <details>
+                                <summary>Advanced image settings</summary>
+                                <label>
+                                  Image fit
+                                  <select
+                                    value={m.fit}
+                                    onChange={(e) =>
+                                      changeSection({
+                                        media: {
+                                          ...section.media,
+                                          [slot]: {
+                                            ...m,
+                                            fit: e.target
+                                              .value as MediaSlot["fit"],
+                                          },
+                                        },
+                                      })
+                                    }
+                                  >
+                                    <option value="contain">
+                                      Show whole image
+                                    </option>
+                                    <option value="cover">Fill and crop</option>
+                                  </select>
+                                </label>
+                                {(["x", "y"] as const).map((axis) => (
+                                  <label key={axis}>
+                                    Focal point {axis.toUpperCase()} · {m[axis]}
+                                    %
+                                    <input
+                                      type="range"
+                                      min="0"
+                                      max="100"
+                                      value={m[axis]}
+                                      onChange={(e) =>
+                                        changeSection({
+                                          media: {
+                                            ...section.media,
+                                            [slot]: {
+                                              ...m,
+                                              [axis]: Number(e.target.value),
+                                            },
+                                          },
+                                        })
+                                      }
+                                    />
+                                  </label>
+                                ))}
+                              </details>
+                            </details>
+                          );
+                        })}
+                      {!Object.keys(section.media).length &&
+                        doc.id !== "sippy-home" && (
+                          <button
+                            className="cms-secondary"
+                            onClick={() => {
+                              const image = snapshot.media.find(
+                                (m) => m.kind === "image",
+                              );
+                              if (image)
+                                changeSection({
+                                  media: {
+                                    product: {
+                                      src: image.src,
+                                      alt: "",
+                                      fit: "contain",
+                                      x: 50,
+                                      y: 50,
+                                    },
+                                  },
+                                });
+                            }}
+                          >
+                            + Add product image
+                          </button>
+                        )}
+                    </details>
+                  )}
                 </section>
-                {preview && <Preview data={preview} section={section.id} />}
+                {preview && (
+                  <Preview
+                    data={preview}
+                    section={section.id}
+                    onSelectSection={(id) => {
+                      if (edit.sections.some((s) => s.id === id))
+                        setSectionId(id);
+                    }}
+                  />
+                )}
               </div>
+              {snapshot.user.role === "administrator" &&
+                fieldSources.some(
+                  (s) => s.document_id === selected && s.locale === locale,
+                ) && (
+                  <details className="cms-review-report">
+                    <summary>Content sources & language review</summary>
+                    <p>
+                      Company wording and AI drafts are prefilled for your team
+                      to review. Font or image changes do not change the text
+                      source.
+                    </p>
+                    <div className="cms-table-wrap">
+                      <table>
+                        <thead>
+                          <tr>
+                            <th>Section / text</th>
+                            <th>Source</th>
+                            <th>Original wording / reference</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {fieldSources
+                            .filter(
+                              (s) =>
+                                s.document_id === selected &&
+                                s.locale === locale,
+                            )
+                            .map((s) => (
+                              <tr key={`${s.section_id}-${s.field}`}>
+                                <td>
+                                  {s.section_id === "$page"
+                                    ? "Page"
+                                    : edit.sections.find(
+                                        (x) => x.id === s.section_id,
+                                      )?.name || s.section_id}
+                                  <small>{fieldName(s.field)}</small>
+                                </td>
+                                <td>
+                                  {sourceLabel(s)}
+                                  <small>
+                                    {new Date(s.updated_at).toLocaleString()}
+                                  </small>
+                                </td>
+                                <td dir="auto">
+                                  {s.original_value || s.value}
+                                  <small>{s.source_reference}</small>
+                                </td>
+                              </tr>
+                            ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  </details>
+                )}
               <div className="cms-savebar">
                 <span>
-                  {dirty
-                    ? "You have unsaved changes"
-                    : `Saved version ${draft.version}`}
+                  {dirty ? "You have unsaved changes" : "All changes saved"}
                 </span>
                 <div>
                   <button
@@ -1156,19 +1426,31 @@ export function Studio({ initial }: { initial: Snapshot }) {
                   >
                     Cancel changes
                   </button>
+                  {!canPublish && (
+                    <button
+                      className="cms-secondary"
+                      disabled={busy}
+                      onClick={() => save("review")}
+                    >
+                      Send for review
+                    </button>
+                  )}
                   <button
                     className="cms-secondary"
-                    disabled={busy}
-                    onClick={() => save("review")}
+                    onClick={() =>
+                      document
+                        .querySelector(".cms-preview")
+                        ?.scrollIntoView({ behavior: "smooth", block: "start" })
+                    }
                   >
-                    Send for review
+                    Preview
                   </button>
                   <button
                     className="cms-secondary"
                     disabled={busy || !dirty}
                     onClick={() => save()}
                   >
-                    Save draft
+                    Save Draft
                   </button>
                   <button
                     className="cms-primary"
@@ -1181,18 +1463,14 @@ export function Studio({ initial }: { initial: Snapshot }) {
                           : ""
                     }
                     onClick={() =>
-                      perform(
-                        () =>
-                          api("publish", {
-                            id: selected,
-                            locale,
-                            version: draft.version,
-                          }),
-                        "Published. The public website now uses this revision.",
-                      )
+                      setPublishPrompt({
+                        id: selected,
+                        locale,
+                        version: draft.version,
+                      })
                     }
                   >
-                    {busy ? "Working…" : "Publish →"}
+                    {busy ? "Working…" : "Publish"}
                   </button>
                 </div>
               </div>
@@ -1252,6 +1530,20 @@ export function Studio({ initial }: { initial: Snapshot }) {
           )}
           {["media", "fonts"].includes(module) && (
             <>
+              <div className="cms-library-tabs">
+                <button
+                  className={module === "media" ? "active" : ""}
+                  onClick={() => chooseModule("media")}
+                >
+                  Images
+                </button>
+                <button
+                  className={module === "fonts" ? "active" : ""}
+                  onClick={() => chooseModule("fonts")}
+                >
+                  Fonts
+                </button>
+              </div>
               <form
                 className="cms-upload-box"
                 onSubmit={(e) => {
@@ -1264,9 +1556,7 @@ export function Studio({ initial }: { initial: Snapshot }) {
               >
                 <div>
                   <h2>
-                    {module === "fonts"
-                      ? "Add a licensed webfont"
-                      : "Add to your media library"}
+                    {module === "fonts" ? "Upload a font" : "Upload an image"}
                   </h2>
                   <p>
                     {module === "fonts"
@@ -1441,20 +1731,17 @@ export function Studio({ initial }: { initial: Snapshot }) {
                                 <button
                                   disabled={busy}
                                   onClick={() =>
-                                    perform(
-                                      () =>
-                                        api("publish", {
-                                          id: d.document_id,
-                                          locale: d.locale,
-                                          version: d.version,
-                                        }),
-                                      "Edition published.",
-                                    )
+                                    setPublishPrompt({
+                                      id: d.document_id,
+                                      locale: d.locale,
+                                      version: d.version,
+                                    })
                                   }
                                 >
                                   Publish
                                 </button>
-                                {d.published_id &&
+                                {isAdministrator &&
+                                  d.published_id &&
                                   !["home", "navigation", "settings"].includes(
                                     d.document_id,
                                   ) && (
@@ -1796,6 +2083,24 @@ export function Studio({ initial }: { initial: Snapshot }) {
           </section>
         </div>
       )}
+      {publishPrompt && (
+        <PublishDialog
+          name={
+            snapshot.documents.find((d) => d.id === publishPrompt.id)?.name ||
+            "this page"
+          }
+          language={localeNames[publishPrompt.locale]}
+          onAnswer={(confirmed) => {
+            const target = publishPrompt;
+            setPublishPrompt(null);
+            if (confirmed)
+              void perform(
+                () => api("publish", target),
+                "Published. Your changes are now on the website.",
+              );
+          }}
+        />
+      )}
       {discardPrompt && (
         <DiscardDialog
           onAnswer={(answer) => {
@@ -1804,6 +2109,67 @@ export function Studio({ initial }: { initial: Snapshot }) {
           }}
         />
       )}
+    </div>
+  );
+}
+function PublishDialog({
+  name,
+  language,
+  onAnswer,
+}: {
+  name: string;
+  language: string;
+  onAnswer: (answer: boolean) => void;
+}) {
+  const cancel = useRef<HTMLButtonElement>(null);
+  const previous = useRef<HTMLElement | null>(null);
+  useEffect(() => {
+    previous.current = document.activeElement as HTMLElement;
+    cancel.current?.focus();
+    return () => previous.current?.focus();
+  }, []);
+  return (
+    <div className="cms-modal-backdrop">
+      <section
+        className="cms-modal"
+        role="alertdialog"
+        aria-modal="true"
+        aria-labelledby="publish-title"
+        onKeyDown={(e) => {
+          if (e.key === "Escape") onAnswer(false);
+          if (e.key === "Tab") {
+            e.preventDefault();
+            const buttons = e.currentTarget.querySelectorAll("button");
+            (document.activeElement === buttons[0]
+              ? buttons[1]
+              : buttons[0]
+            ).focus();
+          }
+        }}
+      >
+        <h2 id="publish-title">Publish these changes?</h2>
+        <p>
+          <strong>
+            {name} · {language}
+          </strong>
+        </p>
+        <p>
+          Everyone visiting this page will see the saved draft. Check the
+          preview before continuing.
+        </p>
+        <div className="cms-form-grid">
+          <button
+            ref={cancel}
+            className="cms-secondary"
+            onClick={() => onAnswer(false)}
+          >
+            Keep editing
+          </button>
+          <button className="cms-primary" onClick={() => onAnswer(true)}>
+            Publish now
+          </button>
+        </div>
+      </section>
     </div>
   );
 }

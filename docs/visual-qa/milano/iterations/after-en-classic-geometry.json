@@ -1,0 +1,108 @@
+{
+  "elements": [
+    {
+      "height": 689.078125,
+      "name": "m-can m-classic-can",
+      "width": 681.25,
+      "x": 139.296875,
+      "y": 74.78125
+    },
+    {
+      "height": 213.40625,
+      "name": "classic.eyebrow",
+      "width": 170,
+      "x": 964.390625,
+      "y": 131.6875
+    },
+    {
+      "height": 3.390625,
+      "name": "m-rule",
+      "width": 167,
+      "x": 964.390625,
+      "y": 362.484375
+    },
+    {
+      "height": 72.5,
+      "name": "classic.heading",
+      "width": 430.296875,
+      "x": 1144.6875,
+      "y": 255.1875
+    },
+    {
+      "height": 43,
+      "name": "classic.body",
+      "width": 616.890625,
+      "x": 964.390625,
+      "y": 398.875
+    },
+    {
+      "height": 72,
+      "name": "m-icon",
+      "width": 72,
+      "x": 976.390625,
+      "y": 561.875
+    },
+    {
+      "height": 28.703125,
+      "name": "classic.benefit1",
+      "width": 94.078125,
+      "x": 965.34375,
+      "y": 648.0625
+    },
+    {
+      "height": 19,
+      "name": "classic.benefit1Body",
+      "width": 76.65625,
+      "x": 974.0625,
+      "y": 695.265625
+    },
+    {
+      "height": 72,
+      "name": "m-icon",
+      "width": 72,
+      "x": 1241.390625,
+      "y": 561.875
+    },
+    {
+      "height": 28.703125,
+      "name": "classic.benefit2",
+      "width": 83.171875,
+      "x": 1235.796875,
+      "y": 648.0625
+    },
+    {
+      "height": 19,
+      "name": "classic.benefit2Body",
+      "width": 105.0625,
+      "x": 1224.859375,
+      "y": 695.265625
+    },
+    {
+      "height": 72,
+      "name": "m-icon",
+      "width": 72,
+      "x": 1506.390625,
+      "y": 561.875
+    },
+    {
+      "height": 28.703125,
+      "name": "classic.benefit3",
+      "width": 42.875,
+      "x": 1520.953125,
+      "y": 648.0625
+    },
+    {
+      "height": 19,
+      "name": "classic.benefit3Body",
+      "width": 71.640625,
+      "x": 1506.5625,
+      "y": 695.265625
+    }
+  ],
+  "section": {
+    "height": 941,
+    "width": 1672,
+    "x": 0,
+    "y": 941
+  }
+}

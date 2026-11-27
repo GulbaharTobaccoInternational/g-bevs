@@ -1,0 +1,12 @@
+{
+  "differences": [],
+  "comparisons": 3840,
+  "checkedFields": [
+    "header",
+    "logo",
+    "controls",
+    "pack",
+    "stage"
+  ],
+  "tolerancePx": 1
+}

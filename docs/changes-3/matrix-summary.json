@@ -1,0 +1,46 @@
+{
+  "captured": 405,
+  "expected": 405,
+  "unique": 405,
+  "widths": [
+    {
+      "width": 1920,
+      "pages": 45
+    },
+    {
+      "width": 1600,
+      "pages": 45
+    },
+    {
+      "width": 1440,
+      "pages": 45
+    },
+    {
+      "width": 1280,
+      "pages": 45
+    },
+    {
+      "width": 1024,
+      "pages": 45
+    },
+    {
+      "width": 768,
+      "pages": 45
+    },
+    {
+      "width": 430,
+      "pages": 45
+    },
+    {
+      "width": 390,
+      "pages": 45
+    },
+    {
+      "width": 375,
+      "pages": 45
+    }
+  ],
+  "issues": [],
+  "wideComparisons": 729,
+  "wideDifferences": []
+}

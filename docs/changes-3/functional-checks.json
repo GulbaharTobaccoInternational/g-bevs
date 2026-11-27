@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-05",
+  "productionBuildId": "l8zIhLhPxGXMntkGyUaF-",
+  "cmsTests": {
+    "passed": 15,
+    "note": "Passed after component edits; later runtime edits were CSS only."
+  },
+  "http": {
+    "routes": 49,
+    "authorization": "pass",
+    "csrf": "pass",
+    "privatePreview": "pass",
+    "privateFiles": "pass",
+    "unpublishedTemplates": "pass",
+    "persistence": "verified across restart",
+    "drafts": 84
+  },
+  "browser": {
+    "mobileMenus": "Sippy EN and Milano PS, 375px, visible in bounds and Escape closes",
+    "language": "PS Milano -> EN Milano, same page retained",
+    "products": "PS Apple -> next Mango Drink -> previous Apple, correct pack and locale",
+    "cms": "Unsaved PS Guava Product information heading visible in mobile 390 preview; discarded; original restored; Save Draft disabled",
+    "droplets": "1920px centered Sippy: two independent falls, gone on re-entry, reset on refresh"
+  },
+  "contentSavedOrPublished": false,
+  "deployed": false
+}

@@ -1,5 +1,5 @@
 import { randomUUID } from "node:crypto";
-import { mkdir, writeFile, unlink, readFile } from "node:fs/promises";
+import { readFile } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 import * as fontkit from "fontkit";
@@ -136,40 +136,32 @@ export async function storeUpload(user: User, file: File, licensed: boolean) {
   }
   const name = `${id}.${ext}`,
     src = `/media/${name}`;
-  await mkdir(uploadDirectory(), { recursive: true });
-  await writeFile(
-    path.join(/* turbopackIgnore: true */ uploadDirectory(), name),
-    output,
-    { flag: "wx" },
-  );
-  try {
-    await (
-      await database()
-    ).transaction(async (tx) => {
-      await tx.query(
-        "INSERT INTO media(id,name,src,mime,width,height,bytes,alpha,kind,metadata,created_by) VALUES($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11)",
-        [
-          id,
-          file.name.slice(0, 150),
-          src,
-          mime,
-          width,
-          height,
-          output.length,
-          alpha,
-          kind,
-          JSON.stringify(metadata),
-          user.id,
-        ],
-      );
-      await audit(tx, user.id, `upload ${kind}`, null, null, { id });
-    });
-  } catch (e) {
-    await unlink(
-      path.join(/* turbopackIgnore: true */ uploadDirectory(), name),
+  await (
+    await database()
+  ).transaction(async (tx) => {
+    await tx.query(
+      "INSERT INTO media(id,name,src,mime,width,height,bytes,alpha,kind,metadata,created_by) VALUES($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11)",
+      [
+        id,
+        file.name.slice(0, 150),
+        src,
+        mime,
+        width,
+        height,
+        output.length,
+        alpha,
+        kind,
+        JSON.stringify(metadata),
+        user.id,
+      ],
     );
-    throw e;
-  }
+    // Store uploads with their metadata atomically. Serverless filesystems are ephemeral.
+    await tx.query("INSERT INTO media_files(src,data) VALUES($1,$2)", [
+      src,
+      output,
+    ]);
+    await audit(tx, user.id, `upload ${kind}`, null, null, { id });
+  });
   return {
     id,
     src,
@@ -249,13 +241,21 @@ export async function readUpload(name: string, user: User | null) {
     ).rows;
     if (!refs.length) throw new HttpError(404, "Not found.");
   }
+  const stored = (
+    await db.query<{ data: Uint8Array }>(
+      "SELECT data FROM media_files WHERE src=$1",
+      [src],
+    )
+  ).rows[0];
   return {
     mime: m.mime,
-    data: await readFile(
-      /* turbopackIgnore: true */ path.join(
-        /* turbopackIgnore: true */ uploadDirectory(),
-        name,
-      ),
-    ),
+    data: stored
+      ? Buffer.from(stored.data)
+      : await readFile(
+          /* turbopackIgnore: true */ path.join(
+            /* turbopackIgnore: true */ uploadDirectory(),
+            name,
+          ),
+        ),
   };
 }

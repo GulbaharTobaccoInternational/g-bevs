@@ -1,6 +1,6 @@
 import type { CSSProperties, ReactNode } from "react";
 
-/** Full-bleed desktop decoration; transparent to the existing mobile layout. */
+/** Desktop canvas-edge decoration; transparent to the existing mobile layout. */
 export function EdgeArtwork({
   side,
   width,
@@ -21,9 +21,9 @@ export function EdgeArtwork({
         {
           "--edge-top": `${y}px`,
           "--edge-height": `${height}px`,
-          "--edge-fluid-height": `${height / 12}vw`,
+          "--edge-fluid-height": `calc(${height / 12} * var(--site-unit))`,
           "--edge-width": `${width}px`,
-          "--edge-fluid-width": `${width / 12}vw`,
+          "--edge-fluid-width": `calc(${width / 12} * var(--site-unit))`,
         } as CSSProperties
       }
     >

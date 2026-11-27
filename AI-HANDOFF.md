@@ -1,3 +1,7 @@
+> Latest Milano layout correction: see `docs/visual-qa/milano/README.md` and its eight-page reference/overlay gallery. The approved Milano canvas is now 1672 × 941; retain the existing CMS and translations.
+
+> **Current Milano phase (27 November 2026):** See [Milano rebuild and QA](docs/milano-2026/validation.md). The new supplied PDF overrides older Milano references. Milano-only mode is enabled in `src/lib/site-mode.ts`.
+
 # Sippy English Homepage — Detailed AI Handoff
 
 Prepared: 15 October 2026.

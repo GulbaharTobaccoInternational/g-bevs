@@ -1,0 +1,80 @@
+PAGE 1
+G-Bevs Website Changes - Sippy
+The entire look was changed by codex and primarily it was like the fruits 
+animate and appear when the page is loaded and looks minimalistic, the 
+appearing fuits are single furits corresponding to the flavour of the 
+prouduct, now its a set of fruits sitting behind with no animation
+Easleir the prodyct was the hero in the centre of the banner not 
+touching anywhere and now its cropped by the banner and also not in 
+the middle and looks shit, it hs to look like the original website and is a 
+must
+This page is the heart of the website and has to look like the mockup 
+build and function like it
+1,
+ HOW IT IS NOW
+HOW IT WAS
+
+
+PAGE 2
+G-Bevs Website Changes - Sippy
+The splashes are isolated and cropped in the middle of the website and 
+some elemts are covering the footer , and other are low quality, in the 
+original it was so dynamic and perfectly placed and your responibitlity 
+is to respect that and also to recreate it as it is or even better even when 
+resposnive, if something doesnt suit you can regenreate a different 
+splash and if you do you have to make sure the colors match and it looks 
+better than the original website mockup not poorer.
+This grass also looks like stiched together images instead of one 
+continues surface
+Also make sure no water droplet interferes with the text, it has to be 
+outside the text so the legibility is not affected and once a water droplet 
+falls , it wont reappear unless page is refreshed
+1B
+, HOW IT IS NOW
+HOW IT WAS
+
+
+PAGE 3
+G-Bevs Website Changes - Sippy
+2, HOW IT IS NOW
+HOW IT WAS
+The banner beeath each product was supposed to look identical to the 
+existing one wheareas the codex made one looks super different ad the 
+prouct is clipped and no 3d look to it , which is supposed to be fixed
+Reference attached below (the same rule applies for the second banner 
+also, use the mockup website as the reference)
+There are references , if anything is missing , add those
+
+
+PAGE 4
+G-Bevs Website Changes - Sippy
+The hamburger expanition is geeting trimmed by the website when it 
+goes to the left side when we click pasto or dari
+1st important point , the website elemets can reamin where ver they are 
+we only ned the change in language, nothing else. the hamburger and 
+icons has the fixed place
+Now the expanded hamburger show english also which is not necesssary 
+or show everywhere , not just for sippy and chilup
+3,
+
+PAGE 5
+G-Bevs Website Changes - Sippy/Milano page
+This part is a literal disaster, first the entire website has collapsed, in dari 
+and pashto the entire placement of texts are wrong and it is super 
+collapsed and destroyed
+The same rule applies, the hamburger and the header elements like logo 
+nothing moves, it stays as it is, dont go to big lengths, its basically the 
+same as english but the text is different , fix it.
+There is a black bar behind the text which i dont know why
+And this is still a fixed width screen where if using a wide sceen, it has to 
+expand, not by zooming in the using AI , expand the existing bg to the 
+sides, without touching the existing one. donot redesign everything and 
+do crap like before
+4,
+
+PAGE 6
+G-Bevs Website Changes - Home page
+The same issue as this is a fixed screen size which is not responsive , 
+extend only the background if needed and donot touch the products, not 
+just here anywehrer other than in the banners.
+4,

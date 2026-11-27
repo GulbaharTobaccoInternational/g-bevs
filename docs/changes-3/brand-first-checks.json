@@ -1,0 +1,848 @@
+[
+  {
+    "locale": "en",
+    "id": "chillup",
+    "details": [
+      {
+        "banners": [
+          {
+            "bottom": -1479.6875,
+            "class": "br-benefits",
+            "contained": true,
+            "features": [
+              {
+                "bottom": -1479.6875,
+                "contentFits": true,
+                "top": -1592
+              },
+              {
+                "bottom": -1479.6875,
+                "contentFits": true,
+                "top": -1592
+              },
+              {
+                "bottom": -1479.6875,
+                "contentFits": true,
+                "top": -1592
+              }
+            ],
+            "top": -1592
+          }
+        ],
+        "copy": {
+          "bottom": -1620.453125,
+          "left": 112,
+          "right": 604,
+          "top": -2024
+        },
+        "frame": {
+          "bottom": -1360,
+          "height": 800,
+          "top": -2160,
+          "width": 1200
+        },
+        "section": "hero"
+      },
+      {
+        "banners": [
+          {
+            "bottom": -869.03125,
+            "class": "br-benefits",
+            "contained": true,
+            "features": [
+              {
+                "bottom": -869.03125,
+                "contentFits": true,
+                "top": -1007.84375
+              },
+              {
+                "bottom": -869.03125,
+                "contentFits": true,
+                "top": -1007.84375
+              },
+              {
+                "bottom": -869.03125,
+                "contentFits": true,
+                "top": -1007.84375
+              }
+            ],
+            "top": -1007.84375
+          },
+          {
+            "bottom": -920.5625,
+            "class": "br-side",
+            "contained": true,
+            "features": [
+              {
+                "bottom": -1167,
+                "contentFits": true,
+                "top": -1256.03125
+              },
+              {
+                "bottom": -1043.78125,
+                "contentFits": true,
+                "top": -1132.8125
+              },
+              {
+                "bottom": -920.5625,
+                "contentFits": true,
+                "top": -1009.59375
+              }
+            ],
+            "top": -1256.03125
+          }
+        ],
+        "copy": {
+          "bottom": -900.984375,
+          "left": 91.59375,
+          "right": 431.1875,
+          "top": -1270.21875
+        },
+        "frame": {
+          "bottom": -682.65625,
+          "height": 675.34375,
+          "top": -1358,
+          "width": 1200
+        },
+        "section": "pure"
+      },
+      {
+        "banners": [
+          {
+            "bottom": 661.3125,
+            "class": "br-benefits",
+            "contained": true,
+            "features": [
+              {
+                "bottom": 625.3125,
+                "contentFits": true,
+                "top": 453.28125
+              },
+              {
+                "bottom": 625.3125,
+                "contentFits": true,
+                "top": 453.28125
+              },
+              {
+                "bottom": 625.3125,
+                "contentFits": true,
+                "top": 453.28125
+              },
+              {
+                "bottom": 625.3125,
+                "contentFits": true,
+                "top": 453.28125
+              },
+              {
+                "bottom": 625.3125,
+                "contentFits": true,
+                "top": 453.28125
+              }
+            ],
+            "top": 429.28125
+          }
+        ],
+        "copy": {
+          "bottom": 290.1875,
+          "left": 126.390625,
+          "right": 534.390625,
+          "top": 29.6875
+        },
+        "frame": {
+          "bottom": 661.3125,
+          "height": 703.625,
+          "top": -42.3125,
+          "width": 1200
+        },
+        "section": "citrus"
+      }
+    ]
+  },
+  {
+    "locale": "en",
+    "id": "milano",
+    "details": [
+      {
+        "banners": [
+          {
+            "bottom": -1262.484375,
+            "class": "br-benefits",
+            "contained": true,
+            "features": [
+              {
+                "bottom": -1429.125,
+                "contentFits": true,
+                "top": -1468.125
+              },
+              {
+                "bottom": -1373.578125,
+                "contentFits": true,
+                "top": -1412.578125
+              },
+              {
+                "bottom": -1318.03125,
+                "contentFits": true,
+                "top": -1357.03125
+              },
+              {
+                "bottom": -1262.484375,
+                "contentFits": true,
+                "top": -1301.484375
+              }
+            ],
+            "top": -1468.125
+          }
+        ],
+        "copy": {
+          "bottom": -1504.59375,
+          "left": 90.390625,
+          "right": 582.390625,
+          "top": -1828.546875
+        },
+        "frame": {
+          "bottom": -1213.921875,
+          "height": 708.078125,
+          "top": -1922,
+          "width": 1200
+        },
+        "section": "hero"
+      },
+      {
+        "banners": [
+          {
+            "bottom": -631.078125,
+            "class": "br-benefits",
+            "contained": true,
+            "features": [
+              {
+                "bottom": -631.078125,
+                "contentFits": true,
+                "top": -758.1875
+              },
+              {
+                "bottom": -631.078125,
+                "contentFits": true,
+                "top": -758.1875
+              },
+              {
+                "bottom": -631.078125,
+                "contentFits": true,
+                "top": -758.1875
+              }
+            ],
+            "top": -758.1875
+          }
+        ],
+        "copy": {
+          "bottom": -888.09375,
+          "left": 722.796875,
+          "right": 1178.796875,
+          "top": -1108.515625
+        },
+        "frame": {
+          "bottom": -565.5625,
+          "height": 646.359375,
+          "top": -1211.921875,
+          "width": 1200
+        },
+        "section": "classic"
+      },
+      {
+        "banners": [],
+        "copy": {
+          "bottom": -95.0625,
+          "left": 96.390625,
+          "right": 366.390625,
+          "top": -360.84375
+        },
+        "frame": {
+          "bottom": 112.1875,
+          "height": 675.75,
+          "top": -563.5625,
+          "width": 1200
+        },
+        "section": "two-sides"
+      },
+      {
+        "banners": [],
+        "copy": {
+          "bottom": 481.890625,
+          "left": 108.390625,
+          "right": 540.390625,
+          "top": 272.640625
+        },
+        "frame": {
+          "bottom": 660.578125,
+          "height": 546.390625,
+          "top": 114.1875,
+          "width": 1200
+        },
+        "section": "motion"
+      }
+    ]
+  },
+  {
+    "locale": "fa-AF",
+    "id": "chillup",
+    "details": [
+      {
+        "banners": [
+          {
+            "bottom": -1451.65625,
+            "class": "br-benefits",
+            "contained": true,
+            "features": [
+              {
+                "bottom": -1451.65625,
+                "contentFits": true,
+                "top": -1579
+              },
+              {
+                "bottom": -1451.65625,
+                "contentFits": true,
+                "top": -1579
+              },
+              {
+                "bottom": -1451.65625,
+                "contentFits": true,
+                "top": -1579
+              }
+            ],
+            "top": -1579
+          }
+        ],
+        "copy": {
+          "bottom": -1525.0625,
+          "left": 112,
+          "right": 439.59375,
+          "top": -2011
+        },
+        "frame": {
+          "bottom": -1347,
+          "height": 800,
+          "top": -2147,
+          "width": 1200
+        },
+        "section": "hero"
+      },
+      {
+        "banners": [
+          {
+            "bottom": -871.171875,
+            "class": "br-benefits",
+            "contained": true,
+            "features": [
+              {
+                "bottom": -871.171875,
+                "contentFits": true,
+                "top": -994.84375
+              },
+              {
+                "bottom": -871.171875,
+                "contentFits": true,
+                "top": -994.84375
+              },
+              {
+                "bottom": -871.171875,
+                "contentFits": true,
+                "top": -994.84375
+              }
+            ],
+            "top": -994.84375
+          },
+          {
+            "bottom": -883.15625,
+            "class": "br-side",
+            "contained": true,
+            "features": [
+              {
+                "bottom": -1154,
+                "contentFits": true,
+                "top": -1243.03125
+              },
+              {
+                "bottom": -1030.78125,
+                "contentFits": true,
+                "top": -1119.8125
+              },
+              {
+                "bottom": -883.15625,
+                "contentFits": true,
+                "top": -996.59375
+              }
+            ],
+            "top": -1243.03125
+          }
+        ],
+        "copy": {
+          "bottom": -1046.65625,
+          "left": 91.59375,
+          "right": 431.1875,
+          "top": -1257.21875
+        },
+        "frame": {
+          "bottom": -669.65625,
+          "height": 675.34375,
+          "top": -1345,
+          "width": 1200
+        },
+        "section": "pure"
+      },
+      {
+        "banners": [
+          {
+            "bottom": 658.625,
+            "class": "br-benefits",
+            "contained": true,
+            "features": [
+              {
+                "bottom": 622.625,
+                "contentFits": true,
+                "top": 453.78125
+              },
+              {
+                "bottom": 622.625,
+                "contentFits": true,
+                "top": 453.78125
+              },
+              {
+                "bottom": 622.625,
+                "contentFits": true,
+                "top": 453.78125
+              },
+              {
+                "bottom": 622.625,
+                "contentFits": true,
+                "top": 453.78125
+              },
+              {
+                "bottom": 622.625,
+                "contentFits": true,
+                "top": 453.78125
+              }
+            ],
+            "top": 429.78125
+          }
+        ],
+        "copy": {
+          "bottom": 254.3125,
+          "left": 126.390625,
+          "right": 534.390625,
+          "top": 30.1875
+        },
+        "frame": {
+          "bottom": 658.625,
+          "height": 700.4375,
+          "top": -41.8125,
+          "width": 1200
+        },
+        "section": "citrus"
+      }
+    ]
+  },
+  {
+    "locale": "fa-AF",
+    "id": "milano",
+    "details": [
+      {
+        "banners": [
+          {
+            "bottom": -1264.484375,
+            "class": "br-benefits",
+            "contained": true,
+            "features": [
+              {
+                "bottom": -1431.125,
+                "contentFits": true,
+                "top": -1470.125
+              },
+              {
+                "bottom": -1375.578125,
+                "contentFits": true,
+                "top": -1414.578125
+              },
+              {
+                "bottom": -1320.03125,
+                "contentFits": true,
+                "top": -1359.03125
+              },
+              {
+                "bottom": -1264.484375,
+                "contentFits": true,
+                "top": -1303.484375
+              }
+            ],
+            "top": -1470.125
+          }
+        ],
+        "copy": {
+          "bottom": -1528.859375,
+          "left": 90.390625,
+          "right": 471.984375,
+          "top": -1830.546875
+        },
+        "frame": {
+          "bottom": -1215.921875,
+          "height": 708.078125,
+          "top": -1924,
+          "width": 1200
+        },
+        "section": "hero"
+      },
+      {
+        "banners": [
+          {
+            "bottom": -630.296875,
+            "class": "br-benefits",
+            "contained": true,
+            "features": [
+              {
+                "bottom": -630.296875,
+                "contentFits": true,
+                "top": -760.1875
+              },
+              {
+                "bottom": -630.296875,
+                "contentFits": true,
+                "top": -760.1875
+              },
+              {
+                "bottom": -630.296875,
+                "contentFits": true,
+                "top": -760.1875
+              }
+            ],
+            "top": -760.1875
+          }
+        ],
+        "copy": {
+          "bottom": -932.921875,
+          "left": 722.796875,
+          "right": 1178.796875,
+          "top": -1110.515625
+        },
+        "frame": {
+          "bottom": -567.5625,
+          "height": 646.359375,
+          "top": -1213.921875,
+          "width": 1200
+        },
+        "section": "classic"
+      },
+      {
+        "banners": [],
+        "copy": {
+          "bottom": -101.28125,
+          "left": 96.390625,
+          "right": 366.390625,
+          "top": -362.84375
+        },
+        "frame": {
+          "bottom": 110.1875,
+          "height": 675.75,
+          "top": -565.5625,
+          "width": 1200
+        },
+        "section": "two-sides"
+      },
+      {
+        "banners": [],
+        "copy": {
+          "bottom": 465.265625,
+          "left": 108.390625,
+          "right": 540.390625,
+          "top": 270.640625
+        },
+        "frame": {
+          "bottom": 658.578125,
+          "height": 546.390625,
+          "top": 112.1875,
+          "width": 1200
+        },
+        "section": "motion"
+      }
+    ]
+  },
+  {
+    "locale": "ps-AF",
+    "id": "chillup",
+    "details": [
+      {
+        "banners": [
+          {
+            "bottom": -1477.65625,
+            "class": "br-benefits",
+            "contained": true,
+            "features": [
+              {
+                "bottom": -1477.65625,
+                "contentFits": true,
+                "top": -1605
+              },
+              {
+                "bottom": -1477.65625,
+                "contentFits": true,
+                "top": -1605
+              },
+              {
+                "bottom": -1477.65625,
+                "contentFits": true,
+                "top": -1605
+              }
+            ],
+            "top": -1605
+          }
+        ],
+        "copy": {
+          "bottom": -1485.546875,
+          "left": 112,
+          "right": 439.59375,
+          "top": -2037
+        },
+        "frame": {
+          "bottom": -1373,
+          "height": 800,
+          "top": -2173,
+          "width": 1200
+        },
+        "section": "hero"
+      },
+      {
+        "banners": [
+          {
+            "bottom": -870.21875,
+            "class": "br-benefits",
+            "contained": true,
+            "features": [
+              {
+                "bottom": -870.21875,
+                "contentFits": true,
+                "top": -1020.84375
+              },
+              {
+                "bottom": -870.21875,
+                "contentFits": true,
+                "top": -1020.84375
+              },
+              {
+                "bottom": -870.21875,
+                "contentFits": true,
+                "top": -1020.84375
+              }
+            ],
+            "top": -1020.84375
+          },
+          {
+            "bottom": -909.15625,
+            "class": "br-side",
+            "contained": true,
+            "features": [
+              {
+                "bottom": -1180,
+                "contentFits": true,
+                "top": -1269.03125
+              },
+              {
+                "bottom": -1056.78125,
+                "contentFits": true,
+                "top": -1145.8125
+              },
+              {
+                "bottom": -909.15625,
+                "contentFits": true,
+                "top": -1022.59375
+              }
+            ],
+            "top": -1269.03125
+          }
+        ],
+        "copy": {
+          "bottom": -1072.65625,
+          "left": 91.59375,
+          "right": 431.1875,
+          "top": -1283.21875
+        },
+        "frame": {
+          "bottom": -695.65625,
+          "height": 675.34375,
+          "top": -1371,
+          "width": 1200
+        },
+        "section": "pure"
+      },
+      {
+        "banners": [
+          {
+            "bottom": 658.65625,
+            "class": "br-benefits",
+            "contained": true,
+            "features": [
+              {
+                "bottom": 622.65625,
+                "contentFits": true,
+                "top": 427.78125
+              },
+              {
+                "bottom": 622.65625,
+                "contentFits": true,
+                "top": 427.78125
+              },
+              {
+                "bottom": 622.65625,
+                "contentFits": true,
+                "top": 427.78125
+              },
+              {
+                "bottom": 622.65625,
+                "contentFits": true,
+                "top": 427.78125
+              },
+              {
+                "bottom": 622.65625,
+                "contentFits": true,
+                "top": 427.78125
+              }
+            ],
+            "top": 403.78125
+          }
+        ],
+        "copy": {
+          "bottom": 228.3125,
+          "left": 126.390625,
+          "right": 534.390625,
+          "top": 4.1875
+        },
+        "frame": {
+          "bottom": 658.65625,
+          "height": 726.46875,
+          "top": -67.8125,
+          "width": 1200
+        },
+        "section": "citrus"
+      }
+    ]
+  },
+  {
+    "locale": "ps-AF",
+    "id": "milano",
+    "details": [
+      {
+        "banners": [
+          {
+            "bottom": -1264.484375,
+            "class": "br-benefits",
+            "contained": true,
+            "features": [
+              {
+                "bottom": -1431.125,
+                "contentFits": true,
+                "top": -1470.125
+              },
+              {
+                "bottom": -1375.578125,
+                "contentFits": true,
+                "top": -1414.578125
+              },
+              {
+                "bottom": -1320.03125,
+                "contentFits": true,
+                "top": -1359.03125
+              },
+              {
+                "bottom": -1264.484375,
+                "contentFits": true,
+                "top": -1303.484375
+              }
+            ],
+            "top": -1470.125
+          }
+        ],
+        "copy": {
+          "bottom": -1528.859375,
+          "left": 90.390625,
+          "right": 471.984375,
+          "top": -1830.546875
+        },
+        "frame": {
+          "bottom": -1215.921875,
+          "height": 708.078125,
+          "top": -1924,
+          "width": 1200
+        },
+        "section": "hero"
+      },
+      {
+        "banners": [
+          {
+            "bottom": -630.296875,
+            "class": "br-benefits",
+            "contained": true,
+            "features": [
+              {
+                "bottom": -630.296875,
+                "contentFits": true,
+                "top": -760.1875
+              },
+              {
+                "bottom": -630.296875,
+                "contentFits": true,
+                "top": -760.1875
+              },
+              {
+                "bottom": -630.296875,
+                "contentFits": true,
+                "top": -760.1875
+              }
+            ],
+            "top": -760.1875
+          }
+        ],
+        "copy": {
+          "bottom": -932.921875,
+          "left": 722.796875,
+          "right": 1178.796875,
+          "top": -1110.515625
+        },
+        "frame": {
+          "bottom": -567.5625,
+          "height": 646.359375,
+          "top": -1213.921875,
+          "width": 1200
+        },
+        "section": "classic"
+      },
+      {
+        "banners": [],
+        "copy": {
+          "bottom": -101.28125,
+          "left": 96.390625,
+          "right": 366.390625,
+          "top": -362.84375
+        },
+        "frame": {
+          "bottom": 110.1875,
+          "height": 675.75,
+          "top": -565.5625,
+          "width": 1200
+        },
+        "section": "two-sides"
+      },
+      {
+        "banners": [],
+        "copy": {
+          "bottom": 465.265625,
+          "left": 108.390625,
+          "right": 540.390625,
+          "top": 270.640625
+        },
+        "frame": {
+          "bottom": 658.578125,
+          "height": 546.390625,
+          "top": 112.1875,
+          "width": 1200
+        },
+        "section": "motion"
+      }
+    ]
+  }
+]
