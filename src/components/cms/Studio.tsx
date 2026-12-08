@@ -58,6 +58,7 @@ export type Snapshot = {
   activity: Activity[];
   users: User[];
   shared: Record<string, Partial<Record<Locale, Content>>>;
+  editorialReviews?: { locale: Locale; section_id: string; field: string }[];
   fieldSources?: FieldSource[];
 };
 const modules = [

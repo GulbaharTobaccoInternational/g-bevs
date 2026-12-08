@@ -7,7 +7,7 @@ import { dashboard } from "@/lib/cms/service";
 import { Login } from "@/components/cms/Login";
 import { Studio, type Snapshot } from "@/components/cms/Studio";
 import { MilanoStudio } from "@/components/cms/MilanoStudio";
-import { MILANO_ONLY_MODE } from "@/lib/site-mode";
+import { BRAND_PREVIEW_MODE } from "@/lib/site-mode";
 export const dynamic = "force-dynamic";
 export const metadata = {
   title: "G-Bevs Content Studio",
@@ -24,7 +24,7 @@ export default async function Admin() {
     return <Login needsSetup={!count} />;
   }
   const initial = JSON.parse(JSON.stringify(await dashboard(user))) as Snapshot;
-  return MILANO_ONLY_MODE ? (
+  return BRAND_PREVIEW_MODE ? (
     <MilanoStudio initial={initial} />
   ) : (
     <Studio initial={initial} />

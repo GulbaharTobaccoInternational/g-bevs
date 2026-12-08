@@ -68,7 +68,7 @@ test("wrong PIN attempts are rejected and rate limited in persistent storage", a
   );
 });
 
-test("shared preview actor can publish Milano and cannot administer other brands", async () => {
+test("shared preview actor can publish both active brands while Sippy stays restricted", async () => {
   const actor = await stagingPublisher();
   const docs = (
     await (
@@ -97,7 +97,14 @@ test("shared preview actor can publish Milano and cannot administer other brands
       docs.find((d) => d.id === "chillup-home")!,
       "publish",
     ),
-    false,
+    true,
+  );
+  assert(
+    !permitted(
+      actor,
+      docs.find((d) => d.id === "sippy-home")!,
+      "publish",
+    ),
   );
   assert.equal((await stagingPublisher()).id, actor.id);
 });

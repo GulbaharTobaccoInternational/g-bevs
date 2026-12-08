@@ -1,3 +1,4 @@
+import { claimField } from "./chillup-2026";
 import type { Content, Locale } from "./model";
 import type { SQL } from "./db";
 
@@ -138,7 +139,10 @@ export async function recordManualTextChanges(
       locale,
       value: entry.value,
       source: "manual",
-      reviewStatus: "approved",
+      reviewStatus:
+        id === "chillup-home" && claimField(entry.sectionId, entry.field)
+          ? "needs-review"
+          : "approved",
     });
   }
 }

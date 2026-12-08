@@ -1,8 +1,11 @@
-> **Current deployment workflow (27 November 2026):** GitHub branch `main` in [GulbaharTobaccoInternational/g-bevs](https://github.com/GulbaharTobaccoInternational/g-bevs). Vercel project `g-bevs`, with managed PostgreSQL, a reversible shared-PIN staging gate and the simplified Milano editor. See [deployment and continuation instructions](docs/DEPLOYMENT.md). Use Node 24. Keep environment values private.
-
-> **Current Milano phase (27 November 2026):** See [Milano rebuild and QA](docs/milano-2026/validation.md). The new supplied PDF overrides older Milano references. Milano-only mode is enabled in `src/lib/site-mode.ts`.
-
 # G-Bevs website and Content Studio
+
+The internal staging website presents [Milano](https://g-bevs.vercel.app/en/milano) and [Chillup](https://g-bevs.vercel.app/en/chillup) in English, Dari and Pashto. The site PIN also opens the [editor](https://g-bevs.vercel.app/admin). Sippy remains restricted.
+
+Use Node 24 and the existing GitHub `main` → Vercel `g-bevs` workflow. See [deployment instructions](docs/DEPLOYMENT.md), [Chillup reconstruction and review notes](docs/CHILLUP.md) and [Milano QA](docs/milano-2026/validation.md).
+
+## Earlier project history
+
 
 Latest correction pass: [Changes 3 — centered layout and visual corrections](docs/changes-3/validation.md). The original Framer reference uses a 1200px canvas; the entire site now follows that centered maximum width, with responsive layouts below it, corrected RTL feature banners and footers, and 405 production screenshot checks. [Page/PDF checklist](docs/changes-3/checklist.md).
 

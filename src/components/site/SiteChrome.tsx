@@ -7,7 +7,13 @@ import {
   useLocalLink,
   useSite,
 } from "./ContentContext";
-export function SiteHeader({ product = false }: { product?: boolean }) {
+export function SiteHeader({
+  product = false,
+  presentation,
+}: {
+  product?: boolean;
+  presentation?: "milano" | "chillup";
+}) {
   const d = useSite(),
     link = useLocalLink();
   const [open, setOpen] = useState(false);
@@ -36,21 +42,41 @@ export function SiteHeader({ product = false }: { product?: boolean }) {
   return (
     <header
       ref={headerRef}
-      className={`site-header ${product ? "product-header" : ""}`}
+      dir="ltr"
+      className={
+        presentation
+          ? `brand-stage-header ${presentation === "milano" ? "m-header" : "c-header"}`
+          : `site-header ${product ? "product-header" : ""}`
+      }
     >
-      <a href={link("/")} className="site-wordmark">
-        {identity?.media.logo ? (
+      <a
+        href={link(presentation ? "/" + presentation : "/")}
+        className={presentation ? "stage-logo" : "site-wordmark"}
+      >
+        {presentation ? (
+          <img
+            alt={presentation === "milano" ? "Milano" : "Chillup"}
+            src={
+              presentation === "milano"
+                ? "/assets/reference/milano-logo.webp"
+                : "/assets/chillup-2026/logo.webp"
+            }
+          />
+        ) : identity?.media.logo ? (
           <Media slot={identity.media.logo} eager />
         ) : (
           identity?.fields.name || d.settings.title
         )}
       </a>
-      <div className="site-header-controls">
-        <LanguageLinks />
+      <div className={presentation ? "stage-controls" : "site-header-controls"}>
+        <LanguageLinks fixedLabels={!!presentation} />
         <button
           ref={buttonRef}
           className="brand-menu-button"
-          aria-label={open ? labels.menuClose : labels.menuOpen}
+          aria-label={
+            (open ? labels.menuClose : labels.menuOpen) ||
+            (open ? "Close menu" : "Open menu")
+          }
           aria-expanded={open}
           aria-controls="brand-menu"
           onClick={() => setOpen(!open)}
@@ -68,7 +94,12 @@ export function SiteHeader({ product = false }: { product?: boolean }) {
             aria-label={labels.menuOpen}
           >
             {d.navigation.sections
-              .filter((s) => s.layout === "links" && s.visible)
+              .filter(
+                (s) =>
+                  s.layout === "links" &&
+                  s.visible &&
+                  (!presentation || ["milano", "chillup"].includes(s.id)),
+              )
               .sort((a, b) => a.order - b.order)
               .map((s) => (
                 <a
@@ -77,11 +108,19 @@ export function SiteHeader({ product = false }: { product?: boolean }) {
                   aria-current={s.id === d.document.brand ? "page" : undefined}
                   onClick={() => setOpen(false)}
                 >
-                  <SharedCopy
-                    source="navigation"
-                    section={s.id}
-                    field="label"
-                  />
+                  {presentation && d.locale === "en" ? (
+                    s.id === "milano" ? (
+                      "Milano Energy Drink"
+                    ) : (
+                      "Chillup Soft Drink"
+                    )
+                  ) : (
+                    <SharedCopy
+                      source="navigation"
+                      section={s.id}
+                      field="label"
+                    />
+                  )}
                 </a>
               ))}
           </nav>

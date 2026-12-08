@@ -10,15 +10,15 @@ import {
   type Locale,
 } from "./model";
 import type { SiteData } from "@/components/site/ContentContext";
-import { MILANO_ONLY_MODE } from "../site-mode";
+import { BRAND_PREVIEW_MODE, activeDocument } from "../site-mode";
 export async function loadPage(
   slug: string,
   locale: Locale,
   preview = false,
 ): Promise<SiteData> {
-  if (MILANO_ONLY_MODE && !preview) {
+  if (BRAND_PREVIEW_MODE) {
     if (slug === "home") redirect(`/${locale}/milano`);
-    if (slug !== "milano") notFound();
+    if (!activeDocument(slug + "-home")) notFound();
   }
   const docs = await listDocuments(),
     doc = docs.find((d) => d.slug === slug);
@@ -60,7 +60,9 @@ export async function loadPage(
     );
   };
   const products = [];
-  for (const p of docs.filter((x) => x.kind === "product")) {
+  for (const p of docs.filter(
+    (x) => !BRAND_PREVIEW_MODE && x.kind === "product",
+  )) {
     const published =
       (await getPublished(p.id, actualLocale)) ||
       (await getPublished(p.id, "en"));

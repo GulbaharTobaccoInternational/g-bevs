@@ -12,7 +12,7 @@ import {
   saveDraft,
   upsertUser,
 } from "@/lib/cms/service";
-import { MILANO_ONLY_MODE } from "@/lib/site-mode";
+import { BRAND_PREVIEW_MODE, activeDocument } from "@/lib/site-mode";
 import { milanoTextEditOnly } from "@/lib/cms/milano-edit-policy";
 import { contentSchema } from "@/lib/cms/model";
 export const runtime = "nodejs";
@@ -63,11 +63,11 @@ export async function POST(request: Request) {
       throw new HttpError(413, "Content is too large.");
     const u = await user();
     const a = actionSchema.parse(await request.json());
-    if (MILANO_ONLY_MODE && u.role !== "administrator") {
-      if (a.id !== "milano-home" || !["save", "publish"].includes(a.op))
+    if (BRAND_PREVIEW_MODE && u.role !== "administrator") {
+      if (!a.id || !activeDocument(a.id) || !["save", "publish"].includes(a.op))
         throw new HttpError(
           403,
-          "This workspace permits Milano text and typography editing only.",
+          "This workspace permits Milano and Chillup text and typography editing only.",
         );
       if (a.op === "save") {
         const before = await getDraft(a.id, a.locale);

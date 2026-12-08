@@ -1,6 +1,12 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
 import type { Snapshot } from "./Studio";
+import {
+  chillupSections,
+  chillupNames,
+  chillupFields,
+  claimField,
+} from "@/lib/cms/chillup-2026";
 import { TypeControls } from "./TypographyControls";
 import { Preview } from "./Preview";
 import {
@@ -12,8 +18,8 @@ import {
   type Typography,
 } from "@/lib/cms/model";
 import type { SiteData } from "../site/ContentContext";
-const order = ["hero", "classic", "two-sides", "motion"];
-const names = [
+const milanoOrder = ["hero", "classic", "two-sides", "motion"];
+const milanoNames = [
   "Own the Energy",
   "Classic Energy",
   "Two Sides of Energy",
@@ -31,6 +37,12 @@ const fieldLabel = (key: string) =>
     green: "Green Power heading",
     greenBody: "Green Power description",
   })[key] ||
+  (/^(side[1-3]|gathering|fresh|cool|together)(Title|Body)$/.test(key)
+    ? key
+        .replace(/^side(\d)/, "Right feature $1")
+        .replace(/Title$/, " heading")
+        .replace(/Body$/, " description")
+    : null) ||
   key.replace(
     /^benefit(\d+)(Body)?$/,
     (_, n, body) => `Feature ${n} ${body ? "description" : "label"}`,
@@ -45,9 +57,18 @@ export function MilanoStudio({ initial }: { initial: Snapshot }) {
     [message, setMessage] = useState(""),
     [error, setError] = useState(""),
     [fullscreen, setFullscreen] = useState(false);
-  const doc = snapshot.documents.find((d) => d.id === "milano-home");
+  const [brand, setBrand] = useState(
+    initial.documents.some((d) => d.id === "milano-home")
+      ? "milano"
+      : "chillup",
+  );
+  const docId = brand + "-home",
+    chill = brand === "chillup",
+    order: string[] = chill ? chillupSections : milanoOrder,
+    names = chill ? chillupNames : milanoNames;
+  const doc = snapshot.documents.find((d) => d.id === docId);
   const draft = snapshot.drafts.find(
-    (d) => d.document_id === "milano-home" && d.locale === locale,
+    (d) => d.document_id === docId && d.locale === locale,
   );
   const [edit, setEdit] = useState<Content | null>(
     draft ? structuredClone(draft.content) : null,
@@ -84,14 +105,14 @@ export function MilanoStudio({ initial }: { initial: Snapshot }) {
       content: edit,
       settings: get("settings")!,
       navigation: get("navigation")!,
-      brand: get("milano")!,
+      brand: get(brand)!,
       locale,
       requestedLocale: locale,
       fonts: snapshot.fonts,
       products: [],
       preview: true,
     };
-  }, [doc, edit, snapshot, locale]);
+  }, [doc, edit, snapshot, locale, brand]);
   const change = (value: string) => {
     if (!edit || !section) return;
     setEdit({
@@ -121,20 +142,28 @@ export function MilanoStudio({ initial }: { initial: Snapshot }) {
     setDirty(true);
     setMessage("");
   };
-  const [nextLocale, setNextLocale] = useState<Locale | null>(null);
-  const switchLanguage = (l: Locale) => {
+  const [nextLocale, setNextLocale] = useState<{
+    locale: Locale;
+    brand: string;
+  } | null>(null);
+  const switchLanguage = (l: Locale, b = brand) => {
     if (dirty) {
-      setNextLocale(l);
+      setNextLocale({ locale: l, brand: b });
       return;
     }
-    loadLocale(l);
+    loadLocale(l, b);
   };
-  const loadLocale = (l: Locale) => {
+  const loadLocale = (l: Locale, b: string) => {
+    if (b !== brand) {
+      setBrand(b);
+      setSectionId("hero");
+      setField("heading");
+    }
     setLocale(l);
     setEdit(
       structuredClone(
         snapshot.drafts.find(
-          (d) => d.document_id === "milano-home" && d.locale === l,
+          (d) => d.document_id === b + "-home" && d.locale === l,
         )!.content,
       ),
     );
@@ -155,7 +184,7 @@ export function MilanoStudio({ initial }: { initial: Snapshot }) {
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
             op: action,
-            id: "milano-home",
+            id: docId,
             locale,
             version,
             ...(action === "save" ? { content: edit } : {}),
@@ -171,9 +200,7 @@ export function MilanoStudio({ initial }: { initial: Snapshot }) {
         setSnapshot((prev) => ({
           ...prev,
           drafts: prev.drafts.map((d) =>
-            d.document_id === "milano-home" && d.locale === locale
-              ? current
-              : d,
+            d.document_id === docId && d.locale === locale ? current : d,
           ),
         }));
         setDirty(false);
@@ -198,10 +225,10 @@ export function MilanoStudio({ initial }: { initial: Snapshot }) {
   if (!doc || !draft || !edit || !section || !preview)
     return (
       <div className="cms m-studio">
-        <h1>Milano editor</h1>
+        <h1>Brand editor</h1>
         <p>
-          Your account does not have access to Milano. Ask an administrator for
-          access.
+          Your account does not have access to an active brand. Ask an
+          administrator for access.
         </p>
         <a href="/">View website</a>
       </div>
@@ -240,16 +267,22 @@ export function MilanoStudio({ initial }: { initial: Snapshot }) {
     ],
     motion: ["eyebrow", "heading", "body"],
   };
-  const fields = visibleFields[section.id] || [];
+  const fields = chill
+    ? chillupFields(section.id)
+    : visibleFields[section.id] || [];
+  const needsReview = snapshot.editorialReviews?.some(
+    (x) =>
+      x.locale === locale && x.section_id === section.id && x.field === field,
+  );
   return (
     <div className={`cms m-studio ${fullscreen ? "m-studio-fullscreen" : ""}`}>
       <header className="m-studio-header">
         <div>
-          <strong>Milano</strong>
+          <strong>{chill ? "Chillup" : "Milano"}</strong>
           <span>Text & typography</span>
         </div>
         <div>
-          <a href={`/${locale}/milano`} target="_blank" rel="noreferrer">
+          <a href={`/${locale}/${brand}`} target="_blank" rel="noreferrer">
             View website
           </a>
           <button type="button" onClick={() => setFullscreen(!fullscreen)}>
@@ -297,6 +330,24 @@ export function MilanoStudio({ initial }: { initial: Snapshot }) {
         </div>
         <aside className="m-studio-controls" inert={busy}>
           <label>
+            Brand
+            <select
+              value={brand}
+              disabled={busy}
+              onChange={(e) => switchLanguage(locale, e.target.value)}
+            >
+              {["milano", "chillup"]
+                .filter((b) =>
+                  snapshot.documents.some((d) => d.id === b + "-home"),
+                )
+                .map((b) => (
+                  <option key={b} value={b}>
+                    {b === "milano" ? "Milano" : "Chillup"}
+                  </option>
+                ))}
+            </select>
+          </label>
+          <label>
             Section
             <select
               value={sectionId}
@@ -333,7 +384,9 @@ export function MilanoStudio({ initial }: { initial: Snapshot }) {
                 You have unsaved text changes. Save Draft before switching, or
                 discard these changes.
               </p>
-              <button onClick={() => loadLocale(nextLocale)}>
+              <button
+                onClick={() => loadLocale(nextLocale.locale, nextLocale.brand)}
+              >
                 Discard and switch
               </button>
               <button onClick={() => setNextLocale(null)}>Keep editing</button>
@@ -358,6 +411,15 @@ export function MilanoStudio({ initial }: { initial: Snapshot }) {
               onChange={(e) => change(e.target.value)}
             />
           </label>
+          {chill && claimField(sectionId, field) ? (
+            <p className="m-studio-help">
+              Company verification required for this product claim.
+            </p>
+          ) : chill && needsReview ? (
+            <p className="m-studio-help">
+              Editorial review requested for this wording.
+            </p>
+          ) : null}
           <h2>Typography</h2>
           <TypeControls
             value={section.elementTypography[field] || {}}

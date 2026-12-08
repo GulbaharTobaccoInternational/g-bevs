@@ -7,6 +7,7 @@ import { DropletMotion } from "./DropletMotion";
 import { ReferenceProductPage } from "./ReferencePages";
 import { ReferenceLanding, ReferenceBrandPage } from "./BrandReference";
 import { WebsiteShell } from "./WebsiteShell";
+import { Chillup } from "./Chillup";
 import { Milano } from "./Milano";
 export function PublicRenderer({ data }: { data: SiteData }) {
   useEffect(() => {
@@ -35,6 +36,8 @@ export function PublicRenderer({ data }: { data: SiteData }) {
         )}
         {data.document.id === "milano-home" ? (
           <Milano />
+        ) : data.document.id === "chillup-home" ? (
+          <Chillup />
         ) : data.document.id === "home" ? (
           <ReferenceLanding />
         ) : data.document.id === "sippy-home" ? (

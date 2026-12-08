@@ -1,3 +1,4 @@
+import { releaseChillup } from "./chillup-release";
 import { applyReferenceArtDirection } from "./reference-art-direction";
 import { applyMilano2026, milanoFonts } from "./milano-2026";
 import { applyReferenceContent } from "./reference-content";
@@ -834,5 +835,6 @@ export function ensureSeed() {
           ],
         );
     });
+    await releaseChillup(db);
   })());
 }

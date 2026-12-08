@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke-width: 5.4403px;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5 {
+        stroke: #dfe62d;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2 {
+        stroke-width: 9.1554px;
+      }
+
+      .cls-3 {
+        stroke-width: 3.9205px;
+      }
+
+      .cls-4 {
+        stroke-width: 6.2643px;
+      }
+
+      .cls-5 {
+        stroke-width: 3.7502px;
+      }
+    </style>
+  </defs>
+  <ellipse class="cls-2" cx="150.0002" cy="150" rx="132.4485" ry="132.4335"/>
+  <ellipse class="cls-4" cx="114.4565" cy="116.2975" rx="39.1981" ry="39.1938"/>
+  <circle class="cls-5" cx="194.3459" cy="100.2992" r="23.4664"/>
+  <circle class="cls-1" cx="187.958" cy="189.8434" r="34.0424"/>
+  <circle class="cls-3" cx="111.0551" cy="199.3524" r="24.5323"/>
+</svg>

@@ -1,2 +1,6 @@
-/** Temporary local development mode. Set false and rebuild to restore all brands. */
-export const MILANO_ONLY_MODE = true;
+/** Limit the internal presentation to completed brand pages. */
+export const BRAND_PREVIEW_MODE = true;
+export const activeBrands = ["milano", "chillup"] as const;
+export function activeDocument(id?: string) {
+  return activeBrands.some((brand) => id === brand + "-home");
+}

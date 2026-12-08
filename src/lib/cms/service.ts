@@ -542,6 +542,13 @@ export async function dashboard(user: User) {
     activity,
     users,
     shared,
+    editorialReviews: ids.includes("chillup-home")
+      ? (
+          await db.query<{ locale: Locale; section_id: string; field: string }>(
+            "SELECT locale,section_id,field FROM content_field_sources WHERE document_id='chillup-home' AND review_status='needs-review'",
+          )
+        ).rows
+      : [],
     fieldSources:
       user.role === "administrator"
         ? (

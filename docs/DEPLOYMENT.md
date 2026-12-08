@@ -24,7 +24,7 @@ Set the following server environment variables in both Production and Preview:
 
 Never prefix these variables with `NEXT_PUBLIC_` or commit their values. The PIN is verified on the server. The signed, HTTP-only access cookie lasts seven days, covers the website and CMS, and is invalidated by rotating the PIN or signing secret. Incorrect attempts are limited per connecting IP using PostgreSQL. Protected responses are private and not cached publicly.
 
-The CMS uses a restricted Milano publisher actor to preserve revision and audit records. It permits text and typography edits and publishing. Administrative settings, other brands, artwork and layout changes are unavailable. The original account login implementation remains intact: setting `STAGING_SHARED_ACCESS=false` and redeploying restores it. Do this only when intentionally ending internal presentation mode, because it also removes the public website PIN gate.
+The CMS uses a restricted Milano and Chillup publisher actor to preserve revision and audit records. It permits text and typography edits and publishing. Administrative settings, other brands, artwork and layout changes are unavailable. The original account login implementation remains intact: setting `STAGING_SHARED_ACCESS=false` and redeploying restores it. Do this only when intentionally ending internal presentation mode, because it also removes the public website PIN gate.
 
 ## Persistent content and uploads
 
@@ -52,3 +52,5 @@ node --env-file=.env.local scripts/staging-http-smoke.mjs
 Browser verification must additionally cover actual edit/preview/save/publish, restoration of test copy, refreshed content, desktop/mobile layouts and language switching. Local screenshots are in `docs/deployment-qa/` and are excluded from Git. Complete live verification before reporting deployment success. Preserve the PDF-matched Milano artwork and layout; the header language selector is gold and segmented.
 
 The local LaunchAgent `com.gbevs.website.local` keeps port 3000 available. Do not open the same PGlite database from two processes. Production hosting uses managed PostgreSQL instead of the filesystem database.
+
+For the December two-brand release and its one-time content update, see [Chillup release notes](CHILLUP.md).

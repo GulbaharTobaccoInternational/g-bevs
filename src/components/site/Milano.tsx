@@ -1,6 +1,7 @@
 "use client";
+import { SiteHeader } from "./SiteChrome";
 import { type CSSProperties } from "react";
-import { LanguageLinks, typographyStyle, useSite } from "./ContentContext";
+import { typographyStyle, useSite } from "./ContentContext";
 import type { Section } from "@/lib/cms/model";
 
 const root = "/assets/milano-2026/";
@@ -89,15 +90,7 @@ export function Milano() {
         >
           {section.id === "hero" && (
             <>
-              <header className="m-header">
-                <a
-                  href={`/${data.requestedLocale}/milano`}
-                  aria-label="Milano home"
-                >
-                  <img src="/assets/reference/milano-logo.webp" alt="Milano" />
-                </a>
-                <LanguageLinks fixedLabels />
-              </header>
+              <SiteHeader presentation="milano" />
               <div className="m-hero-copy" dir={direction}>
                 <Heading section={section} hero />
                 <div className="m-slogan">

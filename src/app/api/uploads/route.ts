@@ -1,3 +1,4 @@
+import { BRAND_PREVIEW_MODE } from "@/lib/site-mode";
 import { requestUser } from "@/lib/cms/request-user";
 import { checkOrigin, HttpError } from "@/lib/cms/auth";
 import {
@@ -25,6 +26,8 @@ export async function POST(request: Request) {
   try {
     checkOrigin(request);
     const u = await user();
+    if (BRAND_PREVIEW_MODE && u.role !== "administrator")
+      throw new HttpError(403, "Media is managed by the website design.");
     const f = await limitedForm(request);
     const file = f.get("file");
     if (!(file instanceof File)) throw new HttpError(400, "Select a file.");
@@ -50,7 +53,10 @@ export async function GET(request: Request) {
 export async function DELETE(request: Request) {
   try {
     checkOrigin(request);
-    await deleteUpload(await user(), String((await request.json()).id));
+    const u = await user();
+    if (BRAND_PREVIEW_MODE && u.role !== "administrator")
+      throw new HttpError(403, "Media is managed by the website design.");
+    await deleteUpload(u, String((await request.json()).id));
     return Response.json({ ok: true });
   } catch (e) {
     return failure(e);

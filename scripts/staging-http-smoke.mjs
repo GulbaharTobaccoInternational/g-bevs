@@ -30,17 +30,24 @@ assert(studio.includes("m-studio"));
 assert(!studio.includes("Sign in to your workspace"));
 const snapshot = await (await auth("/api/cms")).json();
 assert.equal(snapshot.user.role, "publisher");
-assert(snapshot.documents.every(d => d.id === "milano-home" || d.brand === "milano"));
+assert(snapshot.documents.every(d => ["milano","chillup"].includes(d.brand)) && ["milano-home","chillup-home"].every(id=>snapshot.documents.some(d=>d.id===id)));
 for (const locale of ["en", "fa-AF", "ps-AF"]) {
   const response = await auth(`/${locale}/milano`);
   assert.equal(response.status, 200);
   const html = await response.text();
   assert(html.includes("milano-new"));
   assert(html.includes(`href="/${locale}/milano" aria-current="page"`));
-  assert.equal((await auth(`/${locale}/chillup`)).status, 404);
+  const chill=await auth(`/${locale}/chillup`);assert.equal(chill.status,200);assert((await chill.text()).includes("chillup-stage"));
+  assert.equal((await auth(`/${locale}/sippy-home-english`)).status,404);
 }
 assert.equal((await auth("/api/cms", { method: "POST", headers: { Origin: "https://invalid.example", "Content-Type": "application/json" }, body: "{}" })).status, 403);
 assert.equal((await auth("/api/cms", { method: "POST", headers: { Origin: origin, "Content-Type": "application/json" }, body: JSON.stringify({op:"user",data:{}}) })).status, 403);
+for(const id of ["milano-home","chillup-home"]){
+ const d=snapshot.drafts.find(d=>d.document_id===id&&d.locale==="en");
+ const altered=structuredClone(d.content);altered.sections[0].visible=!altered.sections[0].visible;
+ assert.equal((await auth("/api/cms",{method:"POST",headers:{Origin:origin,"Content-Type":"application/json"},body:JSON.stringify({op:"save",id,locale:"en",version:d.version,content:altered})})).status,403);
+}
+assert.equal((await auth("/api/uploads",{method:"POST",headers:{Origin:origin}})).status,403);
 const files = await readdir("public", { recursive: true, withFileTypes: true });
 let verified = 0;
 const assets = files.filter(f => f.isFile() && !f.name.startsWith(".")).map(f => `${f.parentPath}/${f.name}`);
