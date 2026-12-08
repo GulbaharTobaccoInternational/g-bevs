@@ -35,6 +35,13 @@
   font-weight: 700;
   font-display: swap;
 }
+/* The editor exposes the genuine italic as an independently selectable family. */
+@font-face {
+  font-family: Milano Barlow Black;
+  src: url("/fonts/milano/barlow-black-italic.ttf");
+  font-weight: 900;
+  font-display: swap;
+}
 /* Milano's approved PDF canvas is 1672 × 941, independent of other brands. */
 .backdrop-milano {
   --approved-site-width: 1672px;
@@ -123,7 +130,7 @@
   border-radius: 999px;
   color: #eadbb7;
   text-decoration: none;
-  white-space: nowrap;
+  white-space: pre-line;
   background: transparent;
 }
 .milano-new .site-languages a[aria-current] {
@@ -280,7 +287,7 @@
     700 4.33cqw/1.05 Milano Barlow,
     sans-serif;
 }
-.milano-new .m-classic-copy > .m-body {
+.milano-new .m-classic-intro > .m-body {
   font-size: 1.65cqw;
   margin-top: 2cqw;
 }
@@ -400,34 +407,6 @@
   width: 100%;
   pointer-events: none;
 }
-.milano-new .m-motion-can {
-  position: absolute;
-  object-fit: contain;
-  width: auto;
-  bottom: 11cqw;
-  transform: rotate(23deg);
-  transform-origin: center bottom;
-}
-.milano-new .m-motion-can:nth-child(1) {
-  height: 15cqw;
-  left: 0;
-}
-.milano-new .m-motion-can:nth-child(2) {
-  height: 21cqw;
-  left: 8cqw;
-}
-.milano-new .m-motion-can:nth-child(3) {
-  height: 28cqw;
-  left: 17cqw;
-}
-.milano-new .m-motion-can:nth-child(4) {
-  height: 35cqw;
-  left: 28cqw;
-}
-.milano-new .m-motion-can:nth-child(5) {
-  height: 42cqw;
-  left: 41cqw;
-}
 .milano-new [dir="rtl"] {
   font-family: "Milano Naskh", serif;
 }
@@ -513,334 +492,6 @@
   color: #d9b15a;
   text-decoration: none;
 }
-@media (max-width: 1100px) and (min-width: 701px) {
-  .milano-new .m-section {
-    padding-bottom: 5cqw;
-  }
-  .milano-new .m-classic-copy > .m-body {
-    font-size: 18px;
-  }
-  .milano-new .m-hero-features {
-    width: 85%;
-    min-width: 0;
-  }
-  .milano-new .m-hero-feature {
-    min-height: 38px;
-  }
-  .milano-new .m-classic-features {
-    margin-top: 4cqw;
-  }
-  .milano-new .m-classic-features article {
-    padding-inline: 2px;
-  }
-  .milano-new .m-variant .m-body {
-    font-size: 16px;
-  }
-  .milano-new [dir="rtl"] .m-hero-feature {
-    font-size: 18px;
-  }
-}
-@media (max-width: 700px) {
-  .milano-new .m-section {
-    padding: 36px 24px;
-    min-height: 0;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 30px;
-    background-position: center;
-  }
-  .milano-new .m-hero {
-    padding-top: 100px;
-  }
-  .milano-new .m-header {
-    inset: 20px 24px auto;
-  }
-  .milano-new .m-header > a {
-    width: clamp(88px, 28vw, 112px);
-    flex-shrink: 0;
-  }
-  .milano-new .site-languages {
-    flex-basis: clamp(164px, 48vw, 180px);
-    width: clamp(164px, 48vw, 180px);
-    gap: 2px;
-    font-size: 11px;
-  }
-  .milano-new .site-languages a {
-    padding: 5px 4px;
-  }
-  .milano-new .m-heading {
-    gap: 8px;
-  }
-  .milano-new .m-heading :is(h1, h2),
-  .milano-new .m-eyebrow {
-    font-size: clamp(40px, 10cqw, 66px);
-    line-height: 1.1;
-  }
-  .milano-new .m-hero-heading .m-eyebrow {
-    font-size: 17cqw;
-    line-height: 0.95;
-  }
-  .milano-new .m-hero-heading h1 {
-    font-size: 24cqw;
-    line-height: 0.95;
-  }
-  .milano-new .m-slogan {
-    margin-top: 14px;
-    font-size: 17px;
-    gap: 12px;
-  }
-  .milano-new .m-slogan .m-icon {
-    width: 34px;
-  }
-  .milano-new .m-body {
-    font-size: 17px;
-    line-height: 1.6;
-    margin-top: 18px;
-  }
-  .milano-new .m-hero-features {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    width: 100%;
-    min-width: 0;
-    gap: 16px;
-    margin-top: 26px;
-  }
-  .milano-new .m-hero-feature {
-    font-size: 15px;
-    flex-direction: column;
-    text-align: center;
-    gap: 10px;
-    padding-bottom: 12px;
-    min-width: 0;
-  }
-  .milano-new .m-icon {
-    width: 42px;
-    height: 42px;
-  }
-  .milano-new .m-hero-feature:not(:last-child):after {
-    inset-inline: 15%;
-    height: 1px;
-  }
-  .milano-new .m-hero-can {
-    width: 45%;
-    margin: 0;
-    justify-self: center;
-  }
-  .milano-new .m-classic-can {
-    width: 90%;
-    max-width: 420px;
-    margin: 0;
-    justify-self: center;
-    grid-row: 2;
-  }
-  .milano-new .m-classic-copy {
-    padding: 0;
-  }
-  .milano-new .m-classic-title {
-    gap: 14px;
-  }
-  .milano-new .m-number {
-    font-size: 29cqw;
-    letter-spacing: -1.5cqw;
-  }
-  .milano-new .m-number-group {
-    gap: 14px;
-  }
-  .milano-new .m-rule {
-    width: 20cqw;
-  }
-  .milano-new .m-classic-title h2 {
-    font-size: 9cqw;
-  }
-  .milano-new .m-classic-copy > .m-body {
-    font-size: 18px;
-    margin-top: 20px;
-  }
-  .milano-new .m-classic-features {
-    margin: 30px 0 0;
-    gap: 12px;
-  }
-  .milano-new .m-classic-features article {
-    gap: 12px;
-    padding: 0 4px;
-  }
-  .milano-new .m-classic-features h3 {
-    font-size: 16px;
-  }
-  .milano-new .m-feature-body {
-    font-size: 14px;
-  }
-  .milano-new .m-classic-features article:not(:last-child):after {
-    right: -6px;
-    top: 8px;
-    bottom: 8px;
-  }
-  .milano-new .m-promo {
-    max-width: none;
-  }
-  .milano-new .m-promo > .m-body {
-    margin-top: 20px;
-  }
-  .milano-new .m-contact-button {
-    width: 220px;
-    min-height: 52px;
-    font-size: 17px;
-    margin-top: 24px;
-    gap: 30px;
-    padding: 12px;
-  }
-  .milano-new .m-variant {
-    padding-top: 10px;
-    align-items: center;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-    max-width: 440px;
-    width: 100%;
-    justify-self: center;
-  }
-  .milano-new .m-variant .m-can {
-    width: 100px;
-  }
-  .milano-new .m-variant-classic {
-    grid-template-columns: 35% 65%;
-  }
-  .milano-new .m-variant-green {
-    grid-template-columns: 50% 50%;
-  }
-  .milano-new .m-variant-copy {
-    padding-top: 2cqw;
-  }
-  .milano-new .m-variant h3 {
-    font-size: 28px;
-  }
-  .milano-new .m-variant .m-body {
-    font-size: 18px;
-  }
-  .milano-new .m-variant .m-rule {
-    width: 50px;
-    margin-top: 16px;
-  }
-  .milano-new .m-motion-copy .m-body {
-    margin-top: 20px;
-  }
-  .milano-new .m-motion-cans {
-    height: 78cqw;
-    width: 100%;
-  }
-  .milano-new .m-motion-can {
-    bottom: 10cqw;
-  }
-  .milano-new .m-motion-can:nth-child(1) {
-    height: 24cqw;
-    left: -4cqw;
-  }
-  .milano-new .m-motion-can:nth-child(2) {
-    height: 32cqw;
-    left: 5cqw;
-  }
-  .milano-new .m-motion-can:nth-child(3) {
-    height: 41cqw;
-    left: 17cqw;
-  }
-  .milano-new .m-motion-can:nth-child(4) {
-    height: 50cqw;
-    left: 31cqw;
-  }
-  .milano-new .m-motion-can:nth-child(5) {
-    height: 60cqw;
-    left: 48cqw;
-  }
-  .milano-new [dir="rtl"] .m-hero-heading .m-eyebrow {
-    font-size: 16cqw;
-  }
-  .milano-new [dir="rtl"] .m-hero-heading h1 {
-    font-size: 22cqw;
-  }
-  .milano-new [dir="rtl"] .m-slogan {
-    font-size: 20px;
-  }
-  .milano-new [dir="rtl"] .m-body {
-    font-size: 20px;
-  }
-  .milano-new [dir="rtl"] .m-hero-feature {
-    font-size: 18px;
-  }
-  .milano-new [dir="rtl"] .m-classic-title h2 {
-    font-size: 7.5cqw;
-  }
-  .milano-new [dir="rtl"].m-promo .m-heading :is(h2, .m-eyebrow),
-  .milano-new [dir="rtl"].m-motion-copy .m-heading :is(h2, .m-eyebrow) {
-    font-size: 11cqw;
-  }
-  .milano-new .m-variant-copy[dir="rtl"] h3 {
-    font-size: 27px;
-  }
-  .milano-new .m-footer {
-    padding: 30px 24px;
-    flex-direction: column;
-    align-items: start;
-  }
-  .milano-new .m-footer div {
-    gap: 12px;
-  }
-}
-
-/* Reference coordinates govern artwork; text and icon rows remain Grid/Flex. */
-@font-face {
-  font-family: Milano Barlow Black;
-  src: url("/fonts/milano/barlow-black-italic.ttf");
-  font-weight: 900;
-  font-display: swap;
-}
-
-/* Classic: measured can bounds and baseline-aligned title from PDF pages 3–4. */
-
-/* Two Sides: independently registered text/can pairs, sharing the PDF's anchors. */
-
-/* Motion cans use the PDF's common 24.08357° rotation, without stretching PNGs. */
-
-@media (max-width: 700px) {
-  .milano-new .m-section {
-    background-size: cover;
-  }
-  .milano-new .m-hero-feature .m-icon {
-    width: 42px;
-    height: 42px;
-  }
-}
-@media (min-width: 701px) and (max-width: 1100px) {
-  .milano-new .m-two-sides {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 28px;
-    padding-block: 40px;
-  }
-  .milano-new .m-promo {
-    grid-column: 1 / -1;
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 28px;
-    max-width: none;
-  }
-  .milano-new .m-promo .m-heading {
-    grid-row: 1 / 3;
-  }
-  .milano-new .m-promo > .m-body {
-    margin-top: 0;
-  }
-  .milano-new .m-contact-button {
-    width: 220px;
-    min-height: 52px;
-    margin-top: 14px;
-  }
-  .milano-new .m-variant {
-    padding-top: 0;
-  }
-  .milano-new .m-variant .m-can {
-    width: 80px;
-  }
-  .milano-new .m-variant h3,
-  .milano-new .m-variant-copy[dir="rtl"] h3 {
-    font-size: 24px;
-  }
-}
 @container (min-width: 1101px) {
   .milano-new .m-hero {
     display: block;
@@ -862,13 +513,16 @@
   }
   .milano-new .m-hero-heading {
     display: grid;
-    grid-template-rows: calc(113 * var(--m-unit)) auto;
+    grid-template-rows: auto auto;
     gap: 0;
-    height: calc(316.3 * var(--m-unit));
+    min-height: calc(316.3 * var(--m-unit));
+    align-content: start;
   }
   .milano-new .m-hero-heading .m-eyebrow {
     font-size: calc(133.7 * var(--m-unit));
-    line-height: 1;
+    line-height: 0.845;
+    padding-top: calc(10.35 * var(--m-unit));
+    margin-bottom: calc(-10.35 * var(--m-unit));
   }
   .milano-new .m-hero-heading h1 {
     font-size: calc(203.3 * var(--m-unit));
@@ -878,10 +532,10 @@
   .milano-new .m-slogan {
     margin: 0 0 0 calc(2.8 * var(--m-unit));
     gap: calc(2.3 * var(--m-unit));
-    height: calc(34 * var(--m-unit));
+    min-height: calc(34 * var(--m-unit));
     font-size: calc(26.4 * var(--m-unit));
     line-height: 1.3;
-    white-space: nowrap;
+    white-space: pre-line;
   }
   .milano-new .m-slogan .m-icon {
     width: calc(70.7 * var(--m-unit));
@@ -899,8 +553,7 @@
     gap: calc(21.8 * var(--m-unit));
   }
   .milano-new .m-hero-feature {
-    min-height: 0;
-    height: calc(50 * var(--m-unit));
+    min-height: calc(50 * var(--m-unit));
     padding: 0;
     gap: calc(17.3 * var(--m-unit));
     font-size: calc(20 * var(--m-unit));
@@ -919,10 +572,12 @@
   }
   .milano-new .m-hero-copy[dir="rtl"] .m-hero-heading .m-eyebrow {
     font-size: calc(109 * var(--m-unit));
-    line-height: 1.2;
+    padding-top: 0;
+    margin-bottom: 0;
+    line-height: calc(113 * var(--m-unit));
     font-weight: 400;
     position: relative;
-    top: calc(24 * var(--m-unit));
+    top: calc(32 * var(--m-unit));
   }
   .milano-new .m-hero-copy[dir="rtl"] .m-hero-heading h1 {
     font-size: calc(154 * var(--m-unit));
@@ -952,7 +607,7 @@
   }
   .milano-new .m-hero-copy[dir="rtl"] .m-hero-feature {
     font-size: calc(20 * var(--m-unit));
-    white-space: nowrap;
+    white-space: pre-line;
   }
   .milano-new .m-classic {
     display: block;
@@ -991,21 +646,20 @@
   .milano-new .m-classic-title h2 {
     font-size: calc(72.5 * var(--m-unit));
     line-height: 1;
-    white-space: nowrap;
+    white-space: pre-line;
     position: relative;
     top: calc(0.26 * var(--m-unit));
     letter-spacing: calc(0.45 * var(--m-unit));
   }
-  .milano-new .m-classic-copy > .m-body {
+  .milano-new .m-classic-intro > .m-body {
     font-size: calc(27.8 * var(--m-unit));
     line-height: calc(43 * var(--m-unit));
     margin-top: calc(33 * var(--m-unit));
   }
   .milano-new .m-classic-features {
-    grid-template-columns: repeat(3, calc(96 * var(--m-unit)));
-    justify-content: space-between;
-    width: calc(626 * var(--m-unit));
-    margin: calc(120 * var(--m-unit)) 0 0;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: calc(795 * var(--m-unit));
+    margin: calc(120 * var(--m-unit)) 0 0 calc(-84.5 * var(--m-unit));
     gap: 0;
   }
   .milano-new .m-classic-features article {
@@ -1023,19 +677,20 @@
     font-size: calc(22.1 * var(--m-unit));
     line-height: calc(28.7 * var(--m-unit));
     margin-top: calc(14.2 * var(--m-unit));
-    white-space: nowrap;
+    white-space: pre-line;
   }
   .milano-new .m-classic-features .m-feature-body {
-    font-size: calc(13.6 * var(--m-unit));
+    font-size: max(13px, calc(13.6 * var(--m-unit)));
     line-height: calc(19 * var(--m-unit));
     margin-top: calc(18.5 * var(--m-unit));
-    white-space: nowrap;
+    white-space: pre-line;
   }
   .milano-new .m-classic-features article:not(:last-child)::after {
-    right: calc(-85 * var(--m-unit));
+    right: 0;
     top: calc(22.5 * var(--m-unit));
     bottom: auto;
-    height: calc(123 * var(--m-unit));
+    min-height: calc(123 * var(--m-unit));
+    bottom: 0;
   }
   .milano-new .m-classic-copy[dir="rtl"] .m-classic-title {
     gap: calc(44 * var(--m-unit));
@@ -1046,12 +701,12 @@
     top: calc(3.64 * var(--m-unit));
     letter-spacing: 0;
   }
-  .milano-new .m-classic-copy[dir="rtl"] > .m-body {
+  .milano-new .m-classic-copy[dir="rtl"] .m-classic-intro > .m-body {
     font-size: calc(32 * var(--m-unit));
-    white-space: nowrap;
+    white-space: pre-line;
   }
   .milano-new .m-classic-copy[dir="rtl"] .m-classic-features .m-feature-body {
-    font-size: calc(10.8 * var(--m-unit));
+    font-size: max(14px, calc(14 * var(--m-unit)));
   }
   .milano-new .m-classic .m-number {
     -webkit-text-stroke-width: calc(1.35 * var(--m-unit));
@@ -1059,7 +714,7 @@
   .milano-new .m-classic .m-rule {
     background: #edb900;
   }
-  .milano-new .m-classic-copy:not([dir="rtl"]) > .m-body {
+  .milano-new .m-classic-copy:not([dir="rtl"]) .m-classic-intro > .m-body {
     position: relative;
     top: calc(-3 * var(--m-unit));
   }
@@ -1069,9 +724,11 @@
   }
   .milano-new .m-classic-copy[dir="rtl"] .m-classic-features {
     position: relative;
-    left: calc(9.1 * var(--m-unit));
+    direction: ltr;
+    margin-left: 0;
+    margin-right: calc(-92 * var(--m-unit));
   }
-  .milano-new .m-classic-copy[dir="rtl"] > .m-body {
+  .milano-new .m-classic-copy[dir="rtl"] .m-classic-intro > .m-body {
     position: relative;
     top: calc(11 * var(--m-unit));
   }
@@ -1253,38 +910,6 @@
     width: 100%;
     height: calc(941 * var(--m-unit));
   }
-  .milano-new .m-motion-can {
-    width: auto;
-    bottom: auto;
-    max-width: none;
-    transform: rotate(24.08357deg);
-    transform-origin: top left;
-  }
-  .milano-new .m-motion-can:nth-child(1) {
-    height: calc(259.6 * var(--m-unit));
-    left: calc(534.126 * var(--m-unit));
-    top: calc(456.8922 * var(--m-unit));
-  }
-  .milano-new .m-motion-can:nth-child(2) {
-    height: calc(339.7621 * var(--m-unit));
-    left: calc(662.5173 * var(--m-unit));
-    top: calc(382.9177 * var(--m-unit));
-  }
-  .milano-new .m-motion-can:nth-child(3) {
-    height: calc(439.6247 * var(--m-unit));
-    left: calc(834.2473 * var(--m-unit));
-    top: calc(291.8857 * var(--m-unit));
-  }
-  .milano-new .m-motion-can:nth-child(4) {
-    height: calc(543.3018 * var(--m-unit));
-    left: calc(1035.5358 * var(--m-unit));
-    top: calc(192.7811 * var(--m-unit));
-  }
-  .milano-new .m-motion-can:nth-child(5) {
-    height: calc(655.8438 * var(--m-unit));
-    left: calc(1251.3257 * var(--m-unit));
-    top: calc(84.8614 * var(--m-unit));
-  }
   .milano-new[data-locale="fa-AF"]
     .m-hero-copy[dir="rtl"]
     .m-hero-heading
@@ -1293,50 +918,550 @@
   }
 }
 
-/* Mobile keeps the full arrow and the five-can sequence in one cropped art plane. */
-@media (max-width: 700px) {
-  .milano-new .m-variant-classic,
+.milano-new .m-variant-stage {
+  display: contents;
+}
+.milano-new .m-section [data-content] {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.milano-new .m-contact-button svg {
+  flex: none;
+}
+.milano-new .m-classic-features article {
+  min-width: 0;
+}
+.milano-new .m-motion-cans {
+  container-type: inline-size;
+  --crop-x: 0;
+  --art-width: 1672;
+}
+.milano-new .m-motion-can {
+  position: absolute;
+  object-fit: contain;
+  --u: calc(100cqw / var(--art-width));
+  width: auto;
+  max-width: none;
+  bottom: auto;
+  left: calc((var(--x) - var(--crop-x)) * var(--u));
+  top: calc(var(--y) * var(--u));
+  height: calc(var(--h) * var(--u));
+  transform: rotate(24.08357deg);
+  transform-origin: top left;
+}
+.milano-new .m-motion-can:nth-child(1) {
+  --x: 534.126;
+  --y: 456.8922;
+  --h: 259.6;
+}
+.milano-new .m-motion-can:nth-child(2) {
+  --x: 662.5173;
+  --y: 382.9177;
+  --h: 339.7621;
+}
+.milano-new .m-motion-can:nth-child(3) {
+  --x: 834.2473;
+  --y: 291.8857;
+  --h: 439.6247;
+}
+.milano-new .m-motion-can:nth-child(4) {
+  --x: 1035.5358;
+  --y: 192.7811;
+  --h: 543.3018;
+}
+.milano-new .m-motion-can:nth-child(5) {
+  --x: 1251.3257;
+  --y: 84.8614;
+  --h: 655.8438;
+}
+@container (min-width:1101px) {
+  .milano-new .m-section {
+    background-position: center top;
+    background-size: 100% auto;
+  }
+  .milano-new .m-classic-title h2 {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  .milano-new .m-classic-features article {
+    padding-inline: calc(18 * var(--m-unit));
+  }
+  .milano-new .m-hero-copy,
+  .milano-new .m-classic-copy,
+  .milano-new .m-promo,
+  .milano-new .m-motion-copy {
+    padding-bottom: calc(30 * var(--m-unit));
+  }
+  .milano-new .m-hero-copy > .m-body {
+    line-height: 1.73;
+  }
+  .milano-new .m-hero-copy[dir="rtl"] > .m-body {
+    line-height: 2.18;
+  }
+  .milano-new .m-classic-intro > .m-body {
+    line-height: 1.55;
+  }
+  .milano-new .m-classic-copy[dir="rtl"] .m-classic-intro > .m-body {
+    line-height: 1.35;
+  }
+  .milano-new .m-two-sides {
+    display: grid;
+    grid-template-columns: 39.01% 30.32% 1fr;
+    align-items: start;
+  }
+  .milano-new .m-variant {
+    position: relative;
+    left: auto;
+    top: auto;
+    margin-top: calc(369.163 * var(--m-unit));
+    padding-bottom: calc(36 * var(--m-unit));
+  }
   .milano-new .m-variant-green {
-    grid-template-columns: 1fr 1fr;
+    margin-top: calc(368.175 * var(--m-unit));
+  }
+  .milano-new .m-variant-copy {
+    min-width: 0;
+    padding-inline-end: calc(8 * var(--m-unit));
+  }
+  .milano-new .m-promo .m-contact-button {
+    padding-inline: calc(18 * var(--m-unit));
+    min-height: max(44px, calc(79 * var(--m-unit)));
+  }
+}
+@container (max-width:1100px) {
+  .milano-new .m-section {
+    --pad: clamp(18px, 4.4cqw, 48px);
+    min-height: 0;
+    padding: 0;
+    gap: 0;
+    align-items: start;
+  }
+  .milano-new .m-hero {
+    background: none;
+    grid-template-columns: 53% 47%;
+    grid-template-rows:
+      minmax(clamp(290px, 43cqw, 455px), auto) minmax(
+        clamp(64px, 8.2cqw, 78px),
+        auto
+      )
+      auto;
+    padding: 82px var(--pad) 30px;
+  }
+  .milano-new .m-header {
+    inset: 16px var(--pad) auto;
+  }
+  .milano-new .m-header > a {
+    width: clamp(83px, 16cqw, 165px);
+  }
+  .milano-new .m-header .site-languages {
+    width: clamp(157px, 27cqw, 218px);
+    flex-basis: auto;
+    gap: 1px;
+    padding: 2px;
+    font-size: 12px;
+  }
+  .milano-new .m-header .site-languages a {
+    min-height: 44px;
+    padding: 4px;
+  }
+  .milano-new .m-header .brand-menu-button {
+    width: 44px;
+    height: 44px;
+  }
+  .milano-new .m-hero::before,
+  .milano-new .m-classic::before {
+    content: "";
+    grid-area: 1/1/2/-1;
+    align-self: stretch;
+    z-index: -1;
+    margin-inline: calc(-1 * var(--pad));
+    background-repeat: no-repeat;
+  }
+  .milano-new .m-hero::before {
+    margin-top: -82px;
+    background-image:
+      linear-gradient(to bottom, transparent 76%, #000),
+      linear-gradient(to right, #000d, #000a 46%, transparent 72%),
+      url("/assets/milano-2026/hero-bg.webp");
+    background-size:
+      100% 100%,
+      100% 100%,
+      cover;
+    background-position: center;
+  }
+  .milano-new .m-hero-copy,
+  .milano-new .m-classic-copy {
+    display: contents;
+  }
+  .milano-new .m-hero-intro {
+    grid-area: 1/1;
+    align-self: center;
+    padding: 12px 0 18px;
+  }
+  .milano-new .m-hero-heading {
+    gap: 0;
+  }
+  .milano-new .m-hero-heading .m-eyebrow {
+    font-size: clamp(43px, 9.9cqw, 106px);
+    line-height: 0.98;
+  }
+  .milano-new .m-hero-heading h1 {
+    font-size: clamp(58px, 15.6cqw, 165px);
+    line-height: 0.98;
+  }
+  .milano-new [dir="rtl"] .m-hero-heading .m-eyebrow {
+    font-size: clamp(32px, 6.45cqw, 72px);
+    line-height: 1.5;
+    font-weight: 400;
+  }
+  .milano-new [dir="rtl"] .m-hero-heading h1 {
+    font-size: clamp(50px, 12cqw, 132px);
+    line-height: 1.25;
+    font-weight: 400;
+  }
+  .milano-new .m-slogan,
+  .milano-new [dir="rtl"] .m-slogan {
+    direction: inherit;
+    flex-direction: row;
+    justify-content: start;
+    gap: 8px;
+    margin: 14px 0 0;
+    font-size: clamp(15px, 2.4cqw, 23px);
+    line-height: 1.45;
+  }
+  .milano-new .m-slogan .m-icon {
+    width: clamp(24px, 4.2cqw, 46px);
+  }
+  .milano-new .m-hero-can {
+    grid-area: 1/2;
+    align-self: center;
+    justify-self: center;
+    width: clamp(118px, 20cqw, 206px);
+    margin: 0;
+  }
+  .milano-new .m-body,
+  .milano-new [dir="rtl"] .m-body {
+    font-size: clamp(17px, 2.45cqw, 22px);
+    line-height: 1.5;
+    margin: 0;
+  }
+  .milano-new [dir="rtl"] .m-body {
+    font-size: clamp(18px, 2.55cqw, 24px);
+    line-height: 1.6;
+  }
+  .milano-new .m-hero-copy > .m-body {
+    grid-area: 2/1/3/-1;
+    align-self: center;
+  }
+  .milano-new .m-hero-features {
+    grid-area: 3/1/4/-1;
+    direction: inherit;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: 100%;
+    min-width: 0;
+    margin: 22px 0 0;
+    gap: 14px;
+  }
+  .milano-new .m-hero-feature,
+  .milano-new [dir="rtl"] .m-hero-feature {
+    font-size: clamp(15px, 1.9cqw, 19px);
+    line-height: 1.45;
+    gap: 9px;
+    min-height: 55px;
+    padding-bottom: 8px;
+    align-items: center;
+  }
+  .milano-new .m-hero-feature .m-icon {
+    width: clamp(33px, 4cqw, 42px);
+    height: auto;
+    aspect-ratio: 1;
+  }
+  .milano-new .m-hero-feature::after {
+    content: "";
+    position: absolute;
+    inset-inline: calc(clamp(33px, 4cqw, 42px) + 9px) 0;
+    bottom: 0;
+    height: 1px;
+    background: #a27b2b;
+  }
+  .milano-new .m-hero-feature:not(:last-child)::after {
+    inset-inline: calc(clamp(33px, 4cqw, 42px) + 9px) 0;
+  }
+  .milano-new .m-classic {
+    grid-template-columns: 47% 53%;
+    padding: 24px var(--pad) 36px;
+    background: none;
+    grid-template-rows: minmax(36cqw, auto) auto;
+  }
+  .milano-new .m-classic::before {
+    background-image:
+      linear-gradient(90deg, transparent 30%, #000 70%),
+      url("/assets/milano-2026/classic-bg.webp");
+    background-position: left center;
+    background-size:
+      100% 100%,
+      auto 100%;
+  }
+  .milano-new .m-classic-can {
+    grid-area: 1/1;
+    align-self: center;
+    justify-self: start;
+    width: 92%;
+    margin: 0;
+  }
+  .milano-new .m-classic-intro {
+    grid-area: 1/2;
+    align-self: center;
+    padding: 12px 0 14px 10px;
+  }
+  .milano-new .m-classic-title {
+    align-items: baseline;
+    gap: 12px;
+  }
+  .milano-new .m-number-group {
+    gap: 8px;
+  }
+  .milano-new .m-number {
+    font-size: clamp(50px, 9.6cqw, 105px);
+    letter-spacing: 0;
+  }
+  .milano-new .m-number-group .m-rule {
+    width: 100%;
+  }
+  .milano-new .m-classic-title h2,
+  .milano-new [dir="rtl"] .m-classic-title h2 {
+    font-size: clamp(26px, 4.2cqw, 47px);
+    line-height: 1.13;
+  }
+  .milano-new [dir="rtl"] .m-classic-title h2 {
+    line-height: 1.5;
+  }
+  .milano-new .m-classic-intro > .m-body {
+    font-size: clamp(17px, 2.45cqw, 22px);
+    margin-top: 16px;
+  }
+  .milano-new .m-classic-features .m-feature-body {
+    min-height: calc(3 * clamp(14px, 1.8cqw, 17px));
+  }
+  .milano-new .m-classic-features {
+    grid-area: 2/1/3/-1;
+    gap: 0;
+    margin: 26px 0 0;
+  }
+  .milano-new .m-classic-features article {
+    padding: 0 clamp(4px, 1.7cqw, 20px);
+    gap: 9px;
+  }
+  .milano-new .m-classic-features article:not(:last-child)::after {
+    right: 0;
+    top: 8px;
+    bottom: 3px;
+  }
+  .milano-new .m-classic-features .m-icon {
+    width: clamp(38px, 5cqw, 52px);
+    height: auto;
+    aspect-ratio: 1;
+  }
+  .milano-new .m-classic-features h3 {
+    font-size: clamp(16px, 2.1cqw, 22px);
+    line-height: 1.35;
+  }
+  .milano-new .m-feature-body,
+  .milano-new [dir="rtl"] .m-classic-features .m-feature-body {
+    font-size: clamp(14px, 1.8cqw, 17px);
+    line-height: 1.5;
+  }
+  .milano-new .m-two-sides {
+    background: none;
+    grid-template-columns: 34% repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    padding: 20px 0 38px;
+  }
+  .milano-new .m-promo {
+    align-self: center;
+    max-width: none;
+    padding: 0 var(--pad);
+  }
+  .milano-new .m-heading {
+    gap: 0;
+  }
+  .milano-new :is(.m-promo, .m-motion-copy) .m-heading :is(h2, .m-eyebrow) {
+    font-size: clamp(38px, 5.7cqw, 65px);
+    line-height: 1.02;
+  }
+  .milano-new
+    :is(.m-promo, .m-motion-copy)[dir="rtl"]
+    .m-heading
+    :is(h2, .m-eyebrow) {
+    font-size: clamp(32px, 4.9cqw, 54px);
+    line-height: 1.45;
+  }
+  .milano-new :is(.m-promo, .m-motion-copy) > .m-body {
+    margin-top: 14px;
+  }
+  .milano-new .m-contact-button {
+    width: fit-content;
+    min-width: min(100%, 160px);
+    min-height: 48px;
+    max-width: 100%;
+    padding: 9px 16px;
+    margin-top: 18px;
+    gap: 16px;
+    font-size: 17px;
+    text-align: center;
+  }
+  .milano-new .m-variant {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 0;
+  }
+  .milano-new .m-variant-stage {
+    order: -1;
+    position: relative;
+    display: grid;
+    justify-items: center;
+    align-items: end;
+    aspect-ratio: 470/700;
+    background-image: url("/assets/milano-2026/variants-bg.webp");
+    background-repeat: no-repeat;
+    background-size: 355.745% auto;
+    /* The source cans meet the floor at y=700. Crop the artboard from y=148. */
+    background-position: var(--beam) 61.4%;
+    padding-bottom: 0;
+  }
+  .milano-new .m-variant-classic {
+    --beam: 54.48%;
+  }
+  .milano-new .m-variant-green {
+    --beam: 99.85%;
+  }
+  .milano-new .m-variant-stage .m-can {
+    position: absolute;
+    width: 26%;
+    height: auto;
+    bottom: 21.14%;
+    left: 37%;
+    margin: 0;
+  }
+  .milano-new .m-variant-copy {
+    text-align: center;
+    padding: 6px 10px 0;
+  }
+  .milano-new .m-variant-copy h3,
+  .milano-new .m-variant-copy[dir="rtl"] h3 {
+    font-size: clamp(23px, 3.3cqw, 37px);
+    line-height: 1.3;
+  }
+  .milano-new .m-variant-copy[dir="rtl"] h3 {
+    font-family: "Milano Naskh", serif;
+  }
+  .milano-new .m-variant-copy .m-body {
+    min-height: calc(3.2 * clamp(16px, 2cqw, 20px));
+    margin-top: 7px;
+    font-size: clamp(16px, 2cqw, 20px);
+  }
+  .milano-new .m-variant-copy .m-rule {
+    width: 40px;
+    margin: 14px auto 0;
   }
   .milano-new .m-motion {
-    background-size: 129.4118cqw auto;
-    background-position: right 0 bottom 36px;
+    padding: 20px 0;
+    background: none;
+    grid-template-columns: 33% 67%;
+    align-items: center;
+  }
+  .milano-new .m-motion-copy {
+    padding-inline: var(--pad) 0;
   }
   .milano-new .m-motion-cans {
-    width: 100cqw;
-    height: 72.8328cqw;
-    margin-left: -24px;
+    --crop-x: 380;
+    --art-width: 1292;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1292/941;
+    background: url("/assets/milano-2026/motion-bg.webp") right center / auto
+      100% no-repeat;
   }
-  .milano-new .m-motion-can {
-    bottom: auto;
-    transform: rotate(24.08357deg);
-    transform-origin: top left;
-    max-width: none;
+  .milano-new .m-footer {
+    padding: 28px 4.4%;
+    gap: 14px;
   }
-  .milano-new .m-motion-can:nth-child(1) {
-    height: 20.09288cqw;
-    left: 11.92926cqw;
-    top: 35.36318cqw;
+  .milano-new .m-footer > img {
+    width: clamp(94px, 17cqw, 145px);
   }
-  .milano-new .m-motion-can:nth-child(2) {
-    height: 26.29737cqw;
-    left: 21.86667cqw;
-    top: 29.6376cqw;
+}
+@container (max-width:620px) {
+  .milano-new .m-hero {
+    padding-top: 70px;
+    grid-template-rows: minmax(65cqw, auto) minmax(88px, auto) auto;
   }
-  .milano-new .m-motion-can:nth-child(3) {
-    height: 34.02668cqw;
-    left: 35.15846cqw;
-    top: 22.59177cqw;
+  .milano-new .m-header {
+    inset-block-start: 12px;
   }
-  .milano-new .m-motion-can:nth-child(4) {
-    height: 42.05122cqw;
-    left: 50.73806cqw;
-    top: 14.92114cqw;
+  .milano-new .m-hero::before {
+    margin-top: -70px;
   }
-  .milano-new .m-motion-can:nth-child(5) {
-    height: 50.7619cqw;
-    left: 67.44007cqw;
-    top: 6.56822cqw;
+  .milano-new .m-hero-can {
+    width: 34cqw;
   }
+  .milano-new .m-hero-features {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 12px;
+    gap: 10px 16px;
+  }
+  .milano-new .m-hero-copy > .m-body {
+    align-self: center;
+  }
+  .milano-new .m-classic {
+    grid-template-columns: 48% 52%;
+    grid-template-rows: minmax(max(228px, 54cqw), auto) auto;
+  }
+  .milano-new .m-classic-title {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 8px;
+  }
+  .milano-new .m-classic-intro > .m-body {
+    margin-top: 10px;
+  }
+  .milano-new .m-two-sides {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-top: 24px;
+  }
+  .milano-new .m-promo {
+    grid-column: 1/-1;
+    min-height: max(244px, 45cqw);
+    padding-bottom: 10px;
+  }
+  .milano-new .m-motion {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 20px 0 0;
+  }
+  .milano-new .m-motion-copy {
+    min-height: max(175px, 33cqw);
+    padding: 0 var(--pad) 8px;
+  }
+}
+
+/* Custom sizes in the editor need proportional line boxes at every breakpoint.
+   A line height set explicitly in the editor still takes precedence. */
+.milano-new .m-section [data-content][data-custom-size] {
+  line-height: 1.35;
+}
+.milano-new .m-section [dir="rtl"] [data-content][data-custom-size] {
+  line-height: 1.55;
+}
+
+.milano-new .m-footer .m-back-to-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55em;
+  min-height: 44px;
+  text-underline-offset: 0.2em;
+}
+.milano-new .m-back-to-top:is(:hover, :focus-visible) {
+  text-decoration: underline;
 }

@@ -1,0 +1,6 @@
+*
+!.gitignore
+!README.md
+!review/
+!review/*.webp
+!verification.json

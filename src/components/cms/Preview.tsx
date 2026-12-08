@@ -20,6 +20,22 @@ export function Preview({
     [size, setSize] = useState(1440),
     [warning, setWarning] = useState(false);
   useEffect(() => {
+    const frame = ref.current;
+    if (!frame) return;
+    const connect = () => {
+      const root = frame.contentDocument?.getElementById("preview-root");
+      setTarget(root?.dataset.ready === "true" ? root : null);
+    };
+    // The iframe can finish hydrating before the parent, including on reload.
+    frame.addEventListener("load", connect);
+    frame.addEventListener("gbevs-preview-ready", connect);
+    connect();
+    return () => {
+      frame.removeEventListener("load", connect);
+      frame.removeEventListener("gbevs-preview-ready", connect);
+    };
+  }, []);
+  useEffect(() => {
     const doc = ref.current?.contentDocument;
     if (!doc || !target) return;
     doc.documentElement.lang = data.locale;
@@ -31,7 +47,7 @@ export function Preview({
       const selected = doc.querySelector(`[data-section="${section}"]`);
       if (selected) {
         (selected as HTMLElement).style.outline = "3px dashed #b59a57";
-        const selection = `${data.document.id}:${data.locale}:${section}`;
+        const selection = `${data.document.id}:${data.locale}:${section}:${size}`;
         if (lastSelection.current !== selection)
           selected.scrollIntoView({ block: "center" });
         lastSelection.current = selection;
@@ -43,7 +59,7 @@ export function Preview({
       );
     }, 200);
     return () => clearTimeout(id);
-  }, [data, section, target]);
+  }, [data, section, size, target]);
   useEffect(() => {
     const element = windowRef.current;
     if (!element) return;
@@ -106,24 +122,6 @@ export function Preview({
             height: Math.ceil(area.height / scale),
             transform: `scale(${scale})`,
             transformOrigin: "top left",
-          }}
-          onLoad={() => {
-            const frame = ref.current;
-            const ready = () =>
-              setTarget(
-                frame?.contentDocument?.getElementById("preview-root") || null,
-              );
-            if (
-              frame?.contentDocument?.getElementById("preview-root")?.dataset
-                .ready === "true"
-            )
-              ready();
-            else
-              frame?.contentWindow?.addEventListener(
-                "gbevs-preview-ready",
-                ready,
-                { once: true },
-              );
           }}
         />
       </div>

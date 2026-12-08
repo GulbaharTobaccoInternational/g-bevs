@@ -1,0 +1,48 @@
+{
+  "milanoLayouts": 30,
+  "matchedProductAndLogoPositions": true,
+  "missingImages": 0,
+  "geometryIssues": 0,
+  "uncaughtErrors": 0,
+  "chillupPixelDifferences": [
+    {
+      "locale": "en",
+      "viewportWidth": 390,
+      "matchedElements": 138,
+      "changedPixels": 0
+    },
+    {
+      "locale": "en",
+      "viewportWidth": 1440,
+      "matchedElements": 138,
+      "changedPixels": 0
+    },
+    {
+      "locale": "fa-AF",
+      "viewportWidth": 390,
+      "matchedElements": 138,
+      "changedPixels": 0
+    },
+    {
+      "locale": "fa-AF",
+      "viewportWidth": 1440,
+      "matchedElements": 138,
+      "changedPixels": 0
+    },
+    {
+      "locale": "ps-AF",
+      "viewportWidth": 390,
+      "matchedElements": 138,
+      "changedPixels": 0
+    },
+    {
+      "locale": "ps-AF",
+      "viewportWidth": 1440,
+      "matchedElements": 138,
+      "changedPixels": 0
+    }
+  ],
+  "comparison": "Previous Vercel staging and corrected local production, software-rendered Chrome",
+  "httpAssetsVerified": 182,
+  "unitTestsPassed": 24
+}

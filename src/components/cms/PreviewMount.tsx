@@ -6,7 +6,7 @@ export function PreviewMount() {
   useEffect(() => {
     const root = document.getElementById("preview-root")!;
     root.dataset.ready = "true";
-    window.dispatchEvent(new Event("gbevs-preview-ready"));
+    window.frameElement?.dispatchEvent(new Event("gbevs-preview-ready"));
   }, []);
   return <div id="preview-root" />;
 }

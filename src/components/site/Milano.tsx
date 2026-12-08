@@ -43,6 +43,7 @@ function Text({
     <Tag
       className={className}
       data-content={`${section.id}.${field}`}
+      data-custom-size={style.fontSize ? true : undefined}
       style={style}
     >
       {text}
@@ -80,7 +81,12 @@ export function Milano() {
     .filter((s): s is Section => !!s?.visible);
   const direction = data.locale === "en" ? "ltr" : "rtl";
   return (
-    <main className="milano-new" data-locale={data.locale} dir="ltr">
+    <main
+      id="milano-top"
+      className="milano-new"
+      data-locale={data.locale}
+      dir="ltr"
+    >
       {sections.map((section) => (
         <section
           key={section.id}
@@ -92,10 +98,12 @@ export function Milano() {
             <>
               <SiteHeader presentation="milano" />
               <div className="m-hero-copy" dir={direction}>
-                <Heading section={section} hero />
-                <div className="m-slogan">
-                  <Icon n={1} />
-                  <Text section={section} field="subtitle" />
+                <div className="m-hero-intro">
+                  <Heading section={section} hero />
+                  <div className="m-slogan">
+                    <Icon n={1} />
+                    <Text section={section} field="subtitle" />
+                  </div>
                 </div>
                 <Text section={section} field="body" className="m-body" />
                 <div className="m-hero-features">
@@ -114,18 +122,20 @@ export function Milano() {
             <>
               <Can name="classic" className="m-classic-can" />
               <div className="m-classic-copy" dir={direction}>
-                <div className="m-classic-title">
-                  <div className="m-number-group">
-                    <Text
-                      section={section}
-                      field="eyebrow"
-                      className="m-number"
-                    />
-                    <span className="m-rule" />
+                <div className="m-classic-intro">
+                  <div className="m-classic-title">
+                    <div className="m-number-group">
+                      <Text
+                        section={section}
+                        field="eyebrow"
+                        className="m-number"
+                      />
+                      <span className="m-rule" />
+                    </div>
+                    <Text section={section} field="heading" as="h2" />
                   </div>
-                  <Text section={section} field="heading" as="h2" />
+                  <Text section={section} field="body" className="m-body" />
                 </div>
-                <Text section={section} field="body" className="m-body" />
                 <div className="m-classic-features" dir="ltr">
                   {[2, 7, 5].map((n, i) => (
                     <article key={n} dir={direction}>
@@ -152,7 +162,9 @@ export function Milano() {
                 <Heading section={section} />
                 <Text section={section} field="body" className="m-body" />
                 <a className="m-contact-button" href="#contact">
-                  <Text section={section} field="cta" as="span" />
+                  <span dir={direction}>
+                    <Text section={section} field="cta" as="span" />
+                  </span>
                   <svg
                     viewBox="0 0 30 24"
                     width="24"
@@ -184,7 +196,9 @@ export function Milano() {
                     />
                     <span className="m-rule" />
                   </div>
-                  <Can name={can} />
+                  <div className="m-variant-stage">
+                    <Can name={can} />
+                  </div>
                 </div>
               ))}
             </>
@@ -213,7 +227,7 @@ export function Milano() {
           )}
         </section>
       ))}
-      <footer className="m-footer" id="contact">
+      <footer className="m-footer" id="contact" tabIndex={-1}>
         <img src="/assets/reference/milano-logo.webp" alt="Milano" />
         <div>
           {(() => {
@@ -231,6 +245,16 @@ export function Milano() {
               </>
             );
           })()}
+          <a className="m-back-to-top" dir={direction} href="#milano-top">
+            {
+              {
+                en: "Back to top",
+                "fa-AF": "بازگشت به بالا",
+                "ps-AF": "بېرته پورته",
+              }[data.locale]
+            }
+            <span aria-hidden="true">↑</span>
+          </a>
         </div>
       </footer>
     </main>
