@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
+import { sippyProductOrder } from "@/lib/sippy-catalog";
 import type { Snapshot } from "./Studio";
 import {
   chillupSections,
@@ -25,9 +26,50 @@ const milanoNames = [
   "Two Sides of Energy",
   "Energy in Motion",
 ];
+const sippySections: Record<string, { name: string; fields: string[] }> = {
+  intro: {
+    name: "Introduction",
+    fields: ["heading", "eyebrow", "subtitle", "body", "button"],
+  },
+  benefits: {
+    name: "Product features",
+    fields: ["leaf", "flask", "fruit", "snow", "carton"],
+  },
+  ...Object.fromEntries(
+    [
+      ["real-fruit", "Real fruit"],
+      ["natural-flavour", "Natural flavour"],
+      ["every-moment", "Every moment"],
+    ].map(([id, name]) => [
+      id,
+      { name, fields: ["heading", "subtitle", "body"] },
+    ]),
+  ),
+  hero: { name: "Product hero", fields: ["flavour"] },
+  details: { name: "Product introduction", fields: ["heading", "body"] },
+  "flavour-notes": {
+    name: "Flavour notes",
+    fields: [1, 2, 3, 4].flatMap((i) => [`item${i}Title`, `item${i}Body`]),
+  },
+  refreshment: {
+    name: "Feature banner",
+    fields: ["heading", ...[1, 2, 3, 4].map((i) => `item${i}Title`)],
+  },
+  "every-day": {
+    name: "Refreshment banner",
+    fields: ["heading", ...[1, 2, 3, 4, 5].map((i) => `item${i}Title`)],
+  },
+};
 const fieldLabel = (key: string) =>
   ({
     eyebrow: "First heading line",
+    flavour: "Flavour name",
+    button: "Button label",
+    leaf: "Leaf caption",
+    flask: "Flask caption",
+    snow: "Snowflake caption",
+    fruit: "Fruit caption",
+    carton: "Carton caption",
     heading: "Main heading",
     subtitle: "Slogan",
     body: "Description",
@@ -43,6 +85,12 @@ const fieldLabel = (key: string) =>
         .replace(/Title$/, " heading")
         .replace(/Body$/, " description")
     : null) ||
+  (/^item[1-5](Title|Body)$/.test(key)
+    ? key.replace(
+        /^item(\d)(Title|Body)$/,
+        (_, n, k) => `Feature ${n} ${k === "Body" ? "description" : "label"}`,
+      )
+    : null) ||
   key.replace(
     /^benefit(\d+)(Body)?$/,
     (_, n, body) => `Feature ${n} ${body ? "description" : "label"}`,
@@ -50,22 +98,23 @@ const fieldLabel = (key: string) =>
 export function MilanoStudio({ initial }: { initial: Snapshot }) {
   const [snapshot, setSnapshot] = useState(initial),
     [locale, setLocale] = useState<Locale>("en");
-  const [sectionId, setSectionId] = useState("hero"),
+  const initialBrand =
+    ["milano", "chillup", "sippy"].find((b) =>
+      initial.documents.some((d) => d.id === b + "-home"),
+    ) || "milano";
+  const [brand, setBrand] = useState(initialBrand);
+  const [docId, setDocId] = useState(initialBrand + "-home");
+  const [sectionId, setSectionId] = useState(
+      initialBrand === "sippy" ? "intro" : "hero",
+    ),
     [field, setField] = useState("heading");
   const [dirty, setDirty] = useState(false),
     [busy, setBusy] = useState(false),
     [message, setMessage] = useState(""),
     [error, setError] = useState(""),
     [fullscreen, setFullscreen] = useState(false);
-  const [brand, setBrand] = useState(
-    initial.documents.some((d) => d.id === "milano-home")
-      ? "milano"
-      : "chillup",
-  );
-  const docId = brand + "-home",
-    chill = brand === "chillup",
-    order: string[] = chill ? chillupSections : milanoOrder,
-    names = chill ? chillupNames : milanoNames;
+  const chill = brand === "chillup",
+    sippy = brand === "sippy";
   const doc = snapshot.documents.find((d) => d.id === docId);
   const draft = snapshot.drafts.find(
     (d) => d.document_id === docId && d.locale === locale,
@@ -74,6 +123,23 @@ export function MilanoStudio({ initial }: { initial: Snapshot }) {
     draft ? structuredClone(draft.content) : null,
   );
   const section = edit?.sections.find((s) => s.id === sectionId);
+  const order: string[] = sippy
+    ? (edit?.sections || [])
+        .filter((s) => s.visible && !!sippySections[s.id])
+        .sort((a, b) => a.order - b.order)
+        .map((s) => s.id)
+    : chill
+      ? chillupSections
+      : milanoOrder;
+  const names = sippy
+    ? order.map((id) => sippySections[id].name)
+    : chill
+      ? chillupNames
+      : milanoNames;
+  const chooseSection = (id: string) => {
+    setSectionId(id);
+    setField(sippy ? sippySections[id].fields[0] : "heading");
+  };
   useEffect(() => {
     const stop = (e: BeforeUnloadEvent) => {
       if (dirty) {
@@ -109,7 +175,16 @@ export function MilanoStudio({ initial }: { initial: Snapshot }) {
       locale,
       requestedLocale: locale,
       fonts: snapshot.fonts,
-      products: [],
+      products: snapshot.documents
+        .filter((p) => p.brand === brand && p.kind === "product")
+        .sort(
+          (a, b) =>
+            sippyProductOrder.indexOf(a.id) - sippyProductOrder.indexOf(b.id),
+        )
+        .flatMap((document) => {
+          const content = get(document.id);
+          return content?.visible ? [{ document, content }] : [];
+        }),
       preview: true,
     };
   }, [doc, edit, snapshot, locale, brand]);
@@ -145,26 +220,31 @@ export function MilanoStudio({ initial }: { initial: Snapshot }) {
   const [nextLocale, setNextLocale] = useState<{
     locale: Locale;
     brand: string;
+    page: string;
   } | null>(null);
-  const switchLanguage = (l: Locale, b = brand) => {
+  const switchLanguage = (
+    l: Locale,
+    b = brand,
+    page = b === brand ? docId : b + "-home",
+  ) => {
     if (dirty) {
-      setNextLocale({ locale: l, brand: b });
+      setNextLocale({ locale: l, brand: b, page });
       return;
     }
-    loadLocale(l, b);
+    loadLocale(l, b, page);
   };
-  const loadLocale = (l: Locale, b: string) => {
-    if (b !== brand) {
+  const loadLocale = (l: Locale, b: string, page: string) => {
+    if (page !== docId) {
+      setDocId(page);
       setBrand(b);
-      setSectionId("hero");
-      setField("heading");
+      setSectionId(page === "sippy-home" ? "intro" : "hero");
+      setField(b === "sippy" && page !== "sippy-home" ? "flavour" : "heading");
     }
     setLocale(l);
     setEdit(
       structuredClone(
-        snapshot.drafts.find(
-          (d) => d.document_id === b + "-home" && d.locale === l,
-        )!.content,
+        snapshot.drafts.find((d) => d.document_id === page && d.locale === l)!
+          .content,
       ),
     );
     setDirty(false);
@@ -267,22 +347,27 @@ export function MilanoStudio({ initial }: { initial: Snapshot }) {
     ],
     motion: ["eyebrow", "heading", "body"],
   };
-  const fields = chill
-    ? chillupFields(section.id)
-    : visibleFields[section.id] || [];
+  const fields = sippy
+    ? sippySections[section.id].fields
+    : chill
+      ? chillupFields(section.id)
+      : visibleFields[section.id] || [];
   const needsReview = snapshot.editorialReviews?.some(
     (x) =>
-      x.locale === locale && x.section_id === section.id && x.field === field,
+      x.document_id === docId &&
+      x.locale === locale &&
+      x.section_id === section.id &&
+      x.field === field,
   );
   return (
     <div className={`cms m-studio ${fullscreen ? "m-studio-fullscreen" : ""}`}>
       <header className="m-studio-header">
         <div>
-          <strong>{chill ? "Chillup" : "Milano"}</strong>
+          <strong>{sippy ? "Sippy" : chill ? "Chillup" : "Milano"}</strong>
           <span>Text & typography</span>
         </div>
         <div>
-          <a href={`/${locale}/${brand}`} target="_blank" rel="noreferrer">
+          <a href={`/${locale}/${doc.slug}`} target="_blank" rel="noreferrer">
             View website
           </a>
           <button type="button" onClick={() => setFullscreen(!fullscreen)}>
@@ -322,8 +407,7 @@ export function MilanoStudio({ initial }: { initial: Snapshot }) {
             section={sectionId}
             onSelectSection={(id) => {
               if (order.includes(id)) {
-                setSectionId(id);
-                setField("heading");
+                chooseSection(id);
               }
             }}
           />
@@ -336,25 +420,51 @@ export function MilanoStudio({ initial }: { initial: Snapshot }) {
               disabled={busy}
               onChange={(e) => switchLanguage(locale, e.target.value)}
             >
-              {["milano", "chillup"]
+              {["milano", "chillup", "sippy"]
                 .filter((b) =>
                   snapshot.documents.some((d) => d.id === b + "-home"),
                 )
                 .map((b) => (
                   <option key={b} value={b}>
-                    {b === "milano" ? "Milano" : "Chillup"}
+                    {b === "sippy"
+                      ? "Sippy"
+                      : b === "milano"
+                        ? "Milano"
+                        : "Chillup"}
                   </option>
                 ))}
             </select>
           </label>
+          {sippy && (
+            <label>
+              Page
+              <select
+                value={docId}
+                onChange={(e) => switchLanguage(locale, brand, e.target.value)}
+              >
+                <option value="sippy-home">Homepage</option>
+                <optgroup label="Product pages">
+                  {sippyProductOrder.map((id) => {
+                    const product = snapshot.documents.find((d) => d.id === id);
+                    return (
+                      product && (
+                        <option key={id} value={id}>
+                          {product.name}
+                        </option>
+                      )
+                    );
+                  })}
+                </optgroup>
+              </select>
+            </label>
+          )}
           <label>
             Section
             <select
               value={sectionId}
               disabled={busy}
               onChange={(e) => {
-                setSectionId(e.target.value);
-                setField("heading");
+                chooseSection(e.target.value);
               }}
             >
               {order.map((id, i) => (
@@ -385,7 +495,13 @@ export function MilanoStudio({ initial }: { initial: Snapshot }) {
                 discard these changes.
               </p>
               <button
-                onClick={() => loadLocale(nextLocale.locale, nextLocale.brand)}
+                onClick={() =>
+                  loadLocale(
+                    nextLocale.locale,
+                    nextLocale.brand,
+                    nextLocale.page,
+                  )
+                }
               >
                 Discard and switch
               </button>
@@ -415,7 +531,7 @@ export function MilanoStudio({ initial }: { initial: Snapshot }) {
             <p className="m-studio-help">
               Company verification required for this product claim.
             </p>
-          ) : chill && needsReview ? (
+          ) : (sippy || chill) && needsReview ? (
             <p className="m-studio-help">
               Editorial review requested for this wording.
             </p>

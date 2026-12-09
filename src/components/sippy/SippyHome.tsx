@@ -16,7 +16,7 @@ import { Benefits } from "./Benefits";
 import { StoryCopy } from "./StoryCopy";
 import { Footer } from "./Footer";
 import droplets from "@/data/droplets.json";
-import { products, reference, mangoLink } from "@/data/sippy";
+import { reference, mangoLink } from "@/data/sippy";
 
 // The reference repeats one droplet at exactly the same coordinates. Render it
 // once so a stationary duplicate cannot remain behind when that water falls.
@@ -240,6 +240,7 @@ export function SippyHome() {
               <Artwork
                 asset="angled-pack-1.webp"
                 compactAsset="tropical-nectar.webp"
+                href="/products/tropical-nectar"
                 x={574}
                 y={1156}
                 width={626}
@@ -257,6 +258,7 @@ export function SippyHome() {
               <Artwork
                 asset="angled-pack-2.webp"
                 compactAsset="apple-drink.webp"
+                href="/products/apple-drink"
                 x={0}
                 y={1535}
                 width={644}
@@ -331,6 +333,7 @@ export function SippyHome() {
               <Artwork
                 asset="angled-pack-3.webp"
                 compactAsset="mango-nectar.webp"
+                href="/products/mango-nectar"
                 x={524}
                 y={2985.453}
                 width={676}
@@ -367,6 +370,7 @@ export function SippyHome() {
               <Artwork
                 asset="angled-pack-4.webp"
                 compactAsset="mango-drink.webp"
+                href="/products/mango-drink"
                 x={0}
                 y={3688.437}
                 width={619}
@@ -422,6 +426,7 @@ export function SippyHome() {
               <Artwork
                 asset="angled-pack-5.webp"
                 compactAsset="peach-nectar.webp"
+                href="/products/peach-nectar"
                 x={562}
                 y={4722.578}
                 width={638}
@@ -457,6 +462,7 @@ export function SippyHome() {
               <Artwork
                 asset="angled-pack-6.webp"
                 compactAsset="tropical-drink.webp"
+                href="/products/tropical-drink"
                 x={0}
                 y={5735.531}
                 width={583}

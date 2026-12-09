@@ -67,7 +67,7 @@ export async function POST(request: Request) {
       if (!a.id || !activeDocument(a.id) || !["save", "publish"].includes(a.op))
         throw new HttpError(
           403,
-          "This workspace permits Milano and Chillup text and typography editing only.",
+          "This workspace permits brand text and typography editing only.",
         );
       if (a.op === "save") {
         const before = await getDraft(a.id, a.locale);

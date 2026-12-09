@@ -77,7 +77,7 @@ export function Navigation() {
         </svg>
       </a>
       <div className="languages">
-        <LanguageLinks />
+        <LanguageLinks fixedLabels />
       </div>
     </header>
   );

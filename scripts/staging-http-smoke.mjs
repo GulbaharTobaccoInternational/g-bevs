@@ -30,7 +30,7 @@ assert(studio.includes("m-studio"));
 assert(!studio.includes("Sign in to your workspace"));
 const snapshot = await (await auth("/api/cms")).json();
 assert.equal(snapshot.user.role, "publisher");
-assert(snapshot.documents.every(d => ["milano","chillup"].includes(d.brand)) && ["milano-home","chillup-home"].every(id=>snapshot.documents.some(d=>d.id===id)));
+assert(snapshot.documents.every(d => ["milano","chillup","sippy"].includes(d.brand)) && ["milano-home","chillup-home","sippy-home","tropical-nectar"].every(id=>snapshot.documents.some(d=>d.id===id)));
 for (const locale of ["en", "fa-AF", "ps-AF"]) {
   const response = await auth(`/${locale}/milano`);
   assert.equal(response.status, 200);
@@ -38,11 +38,12 @@ for (const locale of ["en", "fa-AF", "ps-AF"]) {
   assert(html.includes("milano-new"));
   assert(html.includes(`href="/${locale}/milano" aria-current="page"`));
   const chill=await auth(`/${locale}/chillup`);assert.equal(chill.status,200);assert((await chill.text()).includes("chillup-stage"));
-  assert.equal((await auth(`/${locale}/sippy-home-english`)).status,404);
+  assert.equal((await auth(`/${locale}/sippy-home-english`)).status,200);
+  for (const doc of snapshot.documents.filter(d=>d.kind==="product")){const res=await auth(`/${locale}/${doc.slug}`);assert.equal(res.status,200);assert((await res.text()).includes("sippy-refreshment-banner"));}
 }
 assert.equal((await auth("/api/cms", { method: "POST", headers: { Origin: "https://invalid.example", "Content-Type": "application/json" }, body: "{}" })).status, 403);
 assert.equal((await auth("/api/cms", { method: "POST", headers: { Origin: origin, "Content-Type": "application/json" }, body: JSON.stringify({op:"user",data:{}}) })).status, 403);
-for(const id of ["milano-home","chillup-home"]){
+for(const id of ["milano-home","chillup-home","sippy-home","tropical-nectar"]){
  const d=snapshot.drafts.find(d=>d.document_id===id&&d.locale==="en");
  const altered=structuredClone(d.content);altered.sections[0].visible=!altered.sections[0].visible;
  assert.equal((await auth("/api/cms",{method:"POST",headers:{Origin:origin,"Content-Type":"application/json"},body:JSON.stringify({op:"save",id,locale:"en",version:d.version,content:altered})})).status,403);

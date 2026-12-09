@@ -10,20 +10,19 @@ import {
   type Locale,
 } from "./model";
 import type { SiteData } from "@/components/site/ContentContext";
+import { cache } from "react";
+import { sippyProductOrder } from "../sippy-catalog";
 import { BRAND_PREVIEW_MODE, activeDocument } from "../site-mode";
-export async function loadPage(
+export const loadPage = cache(async function loadPage(
   slug: string,
   locale: Locale,
   preview = false,
 ): Promise<SiteData> {
-  if (BRAND_PREVIEW_MODE) {
-    if (slug === "home") redirect(`/${locale}/milano`);
-    if (!activeDocument(slug + "-home")) notFound();
-  }
   const docs = await listDocuments(),
     doc = docs.find((d) => d.slug === slug);
   if (
     !doc ||
+    (BRAND_PREVIEW_MODE && doc.id !== "home" && !activeDocument(doc.id)) ||
     doc.kind === "settings" ||
     doc.kind === "navigation" ||
     doc.kind === "brand"
@@ -59,33 +58,48 @@ export async function loadPage(
       }
     );
   };
-  const products = [];
-  for (const p of docs.filter(
-    (x) => !BRAND_PREVIEW_MODE && x.kind === "product",
-  )) {
-    const published =
-      (await getPublished(p.id, actualLocale)) ||
-      (await getPublished(p.id, "en"));
-    if (published?.content.visible)
-      products.push({ document: p, content: published.content });
-  }
+  const productDocs = docs.filter(
+    (p) =>
+      p.kind === "product" &&
+      doc.brand === p.brand &&
+      (!BRAND_PREVIEW_MODE || activeDocument(p.id)),
+  );
+  const products = await Promise.all(
+    productDocs.map(async (document) => {
+      const edition =
+        (await getPublished(document.id, actualLocale)) ||
+        (await getPublished(document.id, "en"));
+      return edition?.content.visible
+        ? { document, content: edition.content }
+        : null;
+    }),
+  );
+  const [settings, navigation, brand, pageFonts] = await Promise.all([
+    shared("settings"),
+    shared("navigation"),
+    doc.brand ? shared(doc.brand) : null,
+    fonts(),
+  ]);
   return {
     document: doc,
     content,
-    settings: await shared("settings"),
-    navigation: await shared("navigation"),
-    brand: doc.brand ? await shared(doc.brand) : null,
+    settings,
+    navigation,
+    brand,
     locale: actualLocale,
     requestedLocale: locale,
-    fonts: await fonts(),
-    products: products.sort(
-      (a, b) =>
-        (a.content.order ?? a.document.position) -
-        (b.content.order ?? b.document.position),
-    ),
+    fonts: pageFonts,
+    products: products
+      .filter((p) => p !== null)
+      .sort((a, b) =>
+        doc.brand === "sippy"
+          ? sippyProductOrder.indexOf(a.document.id) -
+            sippyProductOrder.indexOf(b.document.id)
+          : a.document.position - b.document.position,
+      ),
     preview,
   };
-}
+});
 export async function pageMetadata(
   slug: string,
   locale: Locale,

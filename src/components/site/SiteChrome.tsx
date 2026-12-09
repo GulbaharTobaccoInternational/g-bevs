@@ -69,7 +69,9 @@ export function SiteHeader({
         )}
       </a>
       <div className={presentation ? "stage-controls" : "site-header-controls"}>
-        <LanguageLinks fixedLabels={!!presentation} />
+        <LanguageLinks
+          fixedLabels={!!presentation || d.document.brand === "sippy"}
+        />
         <button
           ref={buttonRef}
           className="brand-menu-button"
@@ -98,7 +100,8 @@ export function SiteHeader({
                 (s) =>
                   s.layout === "links" &&
                   s.visible &&
-                  (!presentation || ["milano", "chillup"].includes(s.id)),
+                  (!presentation ||
+                    ["sippy", "milano", "chillup"].includes(s.id)),
               )
               .sort((a, b) => a.order - b.order)
               .map((s) => (
@@ -109,7 +112,9 @@ export function SiteHeader({
                   onClick={() => setOpen(false)}
                 >
                   {presentation && d.locale === "en" ? (
-                    s.id === "milano" ? (
+                    s.id === "sippy" ? (
+                      "Sippy Juices"
+                    ) : s.id === "milano" ? (
                       "Milano Energy Drink"
                     ) : (
                       "Chillup Soft Drink"

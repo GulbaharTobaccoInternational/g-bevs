@@ -68,7 +68,7 @@ test("wrong PIN attempts are rejected and rate limited in persistent storage", a
   );
 });
 
-test("shared preview actor can publish both active brands while Sippy stays restricted", async () => {
+test("shared preview actor can publish all three active brands", async () => {
   const actor = await stagingPublisher();
   const docs = (
     await (
@@ -100,7 +100,7 @@ test("shared preview actor can publish both active brands while Sippy stays rest
     true,
   );
   assert(
-    !permitted(
+    permitted(
       actor,
       docs.find((d) => d.id === "sippy-home")!,
       "publish",

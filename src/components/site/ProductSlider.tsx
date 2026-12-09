@@ -5,19 +5,7 @@ import Link from "next/link";
 import { Copy, Media, useLocalLink, useSite } from "./ContentContext";
 import { SiteHeader } from "./SiteChrome";
 
-/** Order and three separate fruit entrances follow the recorded product carousel. */
-export const sippyProductOrder = [
-  "orange-nectar",
-  "peach-nectar",
-  "tropical-nectar",
-  "guava-nectar",
-  "mango-nectar",
-  "apple-drink",
-  "mango-drink",
-  "colada-drink",
-  "tropical-drink",
-];
-
+import { sippyProductOrder } from "@/lib/sippy-catalog";
 export function ProductSlider() {
   const d = useSite(),
     link = useLocalLink(),
@@ -72,11 +60,13 @@ export function ProductSlider() {
           className={`slider-fruit-enter slider-fruit-${i}`}
           aria-hidden="true"
         >
-          <Media
-            slot={s.media[`fruit${i}`] || s.media.fruit}
-            className="slider-fruit"
-            eager
-          />
+          <div className="sippy-fruit-float">
+            <Media
+              slot={s.media[`fruit${i}`] || s.media.fruit}
+              className="slider-fruit"
+              eager
+            />
+          </div>
         </div>
       ))}
       {products.length > 1 && (

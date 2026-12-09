@@ -53,15 +53,11 @@ test("Chillup release provides four editable, complete sections in each publishe
     before,
   );
 });
-test("presentation routing admits exactly the two completed brand pages", () => {
+test("presentation routing admits the completed brand pages and Sippy products", () => {
   assert(activeDocument("milano-home"));
   assert(activeDocument("chillup-home"));
-  for (const id of [
-    "sippy-home",
-    "chillup-lemon-lime",
-    undefined,
-    "settings",
-    "chillup",
-  ])
+  assert(activeDocument("sippy-home"));
+  assert(activeDocument("tropical-nectar"));
+  for (const id of ["chillup-lemon-lime", undefined, "settings", "chillup"])
     assert(!activeDocument(id));
 });

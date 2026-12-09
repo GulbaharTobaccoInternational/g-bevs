@@ -1,3 +1,4 @@
+import { activeBrands } from "../site-mode";
 import { randomBytes } from "node:crypto";
 import { database } from "./db";
 import { passwordHash } from "./auth";
@@ -13,7 +14,10 @@ export async function stagingPublisher(): Promise<User> {
       [id],
     )
   ).rows[0];
-  if (existing) return existing;
+  if (existing) {
+    // The PIN session grants only the released brand documents. Preserve account state.
+    return { ...existing, brands: [...activeBrands] };
+  }
   await db.query(
     "INSERT INTO users(id,email,name,password_hash,role,brands) VALUES($1,$2,$3,$4,'publisher',$5) ON CONFLICT(id) DO NOTHING",
     [
@@ -21,7 +25,7 @@ export async function stagingPublisher(): Promise<User> {
       "brand-preview@internal.invalid",
       "G-Bevs Internal Preview",
       await passwordHash(randomBytes(48).toString("hex")),
-      JSON.stringify(["milano", "chillup"]),
+      JSON.stringify(activeBrands),
     ],
   );
   return (

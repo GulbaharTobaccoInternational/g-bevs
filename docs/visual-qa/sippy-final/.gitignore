@@ -1,0 +1,12 @@
+# Full-resolution local browser evidence and reference metadata.
+after/
+before/
+banners/
+reference/
+responsive/
+regression/
+
+index.html
+regression-result.json
+live-checks.json
+!sippy-all-18-banners.webp

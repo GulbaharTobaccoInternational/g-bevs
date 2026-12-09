@@ -10,7 +10,6 @@ import {
   dropletWaterBounds,
   type DropletRect,
 } from "./droplet-motion";
-import "./droplet-motion.css";
 
 type Entry = {
   id: string;
@@ -26,19 +25,19 @@ type Entry = {
 };
 
 // A draft/text render or effect remount must not bring a fallen drop back.
-// The root is weakly held; a real page refresh creates a fresh document and set.
-const fallenByRoot = new WeakMap<HTMLElement, Map<string, Set<string>>>();
+// The document is weakly held; a real page refresh creates a fresh document and set.
+const fallenByDocument = new WeakMap<Document, Map<string, Set<string>>>();
 
-function pageFallenSet(root: HTMLElement) {
-  let pages = fallenByRoot.get(root);
-  if (!pages) fallenByRoot.set(root, (pages = new Map()));
-  const page = window.location.pathname;
+function pageFallenSet(document: Document, page: string) {
+  let pages = fallenByDocument.get(document);
+  if (!pages) fallenByDocument.set(document, (pages = new Map()));
+
   let fallen = pages.get(page);
   if (!fallen) pages.set(page, (fallen = new Set()));
   return fallen;
 }
 
-function documentRect(rect: DropletRect): DropletRect {
+function documentRect(rect: DropletRect, window: Window): DropletRect {
   return {
     left: rect.left + window.scrollX,
     top: rect.top + window.scrollY,
@@ -49,6 +48,8 @@ function documentRect(rect: DropletRect): DropletRect {
 
 /** Protect actual text lines and complete interactive controls, not empty columns. */
 function textObstacles(root: HTMLElement): DropletRect[] {
+  const document = root.ownerDocument,
+    window = document.defaultView!;
   const bounds: DropletRect[] = [];
   root
     .querySelectorAll<HTMLElement>(
@@ -60,12 +61,13 @@ function textObstacles(root: HTMLElement): DropletRect[] {
       if (style.display === "none" || style.visibility === "hidden") return;
       if (element.matches("a,button,input,select,textarea,[role=button]")) {
         const rect = element.getBoundingClientRect();
-        if (rect.width && rect.height) bounds.push(documentRect(rect));
+        if (rect.width && rect.height) bounds.push(documentRect(rect, window));
       } else if (element.textContent?.trim()) {
         const range = document.createRange();
         range.selectNodeContents(element);
         for (const rect of range.getClientRects()) {
-          if (rect.width && rect.height) bounds.push(documentRect(rect));
+          if (rect.width && rect.height)
+            bounds.push(documentRect(rect, window));
         }
       }
     });
@@ -73,15 +75,17 @@ function textObstacles(root: HTMLElement): DropletRect[] {
 }
 
 /** Sippy's original independent water layers; no new decoration is added here. */
-export function DropletMotion() {
+export function DropletMotion({ page }: { page: string }) {
   const marker = useRef<HTMLSpanElement>(null);
   useEffect(() => {
     const root = marker.current?.parentElement;
     if (!root || typeof Element.prototype.animate !== "function") return;
+    const document = root.ownerDocument,
+      window = document.defaultView!;
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
     const coarse = window.matchMedia("(hover: none), (pointer: coarse)");
     const entries = new Map<HTMLElement, Entry>();
-    const fallen = pageFallenSet(root);
+    const fallen = pageFallenSet(document, page);
     let obstacles: DropletRect[] = [];
     let frame = 0;
     let safetyFrame = 0;
@@ -105,7 +109,8 @@ export function DropletMotion() {
 
     const safePath = (entry: Entry) => {
       const rect =
-        entry.restingRect || documentRect(entry.box.getBoundingClientRect());
+        entry.restingRect ||
+        documentRect(entry.box.getBoundingClientRect(), window);
       if (!rect.width || !rect.height) return null;
       const water = dropletWaterBounds(rect, entry.area);
       const desired = Math.min(
@@ -182,7 +187,9 @@ export function DropletMotion() {
         .forEach((box) => {
           if (entries.has(box)) return;
           const image =
-            box instanceof HTMLImageElement ? box : box.querySelector("img");
+            box instanceof window.HTMLImageElement
+              ? box
+              : box.querySelector("img");
           if (!image) return;
           const kind =
             box.dataset.waterDroplet ||
@@ -241,7 +248,10 @@ export function DropletMotion() {
         imageStyle.transform === "none" ? "" : imageStyle.transform;
       const start = `${baseTransform} translate(0,0)`;
       const fallenTransform = `${baseTransform} translate(${entry.path.drift}px,${entry.path.distance}px) rotate(3deg) scale(.94)`;
-      entry.restingRect = documentRect(entry.box.getBoundingClientRect());
+      entry.restingRect = documentRect(
+        entry.box.getBoundingClientRect(),
+        window,
+      );
       entry.consumed = true;
       fallen.add(entry.id);
       entry.box.dataset.dropletState = "falling";
@@ -349,7 +359,8 @@ export function DropletMotion() {
     document.fonts.addEventListener("loadingdone", queueSafety);
     const timer = window.setInterval(() => {
       if (
-        (!coarse.matches && innerWidth > DROPLET_MOTION.automaticViewportMax) ||
+        (!coarse.matches &&
+          window.innerWidth > DROPLET_MOTION.automaticViewportMax) ||
         reduced.matches ||
         document.hidden
       )
@@ -364,7 +375,7 @@ export function DropletMotion() {
       disposed = true;
       cancelAnimationFrame(frame);
       cancelAnimationFrame(safetyFrame);
-      clearInterval(timer);
+      window.clearInterval(timer);
       observer.disconnect();
       mutations.disconnect();
       resize.disconnect();
@@ -380,6 +391,6 @@ export function DropletMotion() {
         if (entry.animation) settleGone(entry);
       delete root.dataset.dropletMotionReady;
     };
-  }, []);
+  }, [page]);
   return <span ref={marker} hidden aria-hidden="true" />;
 }

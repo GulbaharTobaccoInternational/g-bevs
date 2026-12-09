@@ -1,6 +1,11 @@
-/** Limit the internal presentation to completed brand pages. */
+import { sippyProductOrder } from "./sippy-catalog";
+
 export const BRAND_PREVIEW_MODE = true;
-export const activeBrands = ["milano", "chillup"] as const;
+export const activeBrands = ["milano", "chillup", "sippy"] as const;
 export function activeDocument(id?: string) {
-  return activeBrands.some((brand) => id === brand + "-home");
+  return (
+    !!id &&
+    (activeBrands.some((brand) => id === brand + "-home") ||
+      sippyProductOrder.includes(id))
+  );
 }

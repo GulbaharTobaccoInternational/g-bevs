@@ -1,3 +1,4 @@
+import { releaseSippy } from "./sippy-release";
 import { releaseChillup } from "./chillup-release";
 import { applyReferenceArtDirection } from "./reference-art-direction";
 import { applyMilano2026, milanoFonts } from "./milano-2026";
@@ -698,7 +699,7 @@ export function ensureSeed() {
   return (globals.gBevsSeed ??= (async () => {
     const db = await database();
     if ((await db.query("SELECT id FROM documents LIMIT 1")).rows.length)
-      return;
+      return releaseSippy(db);
     const docs = initialDocuments();
     const assetFiles = await readdir("public/assets", { recursive: true });
     const sippy = docs.find((x) => x.doc.id === "sippy-home")!;
@@ -836,5 +837,6 @@ export function ensureSeed() {
         );
     });
     await releaseChillup(db);
+    await releaseSippy(db);
   })());
 }

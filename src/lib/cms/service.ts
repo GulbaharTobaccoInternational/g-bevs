@@ -1,3 +1,4 @@
+import { BRAND_PREVIEW_MODE, activeDocument } from "../site-mode";
 import { randomUUID } from "node:crypto";
 import { recordManualTextChanges } from "./translation-metadata";
 import { z } from "zod";
@@ -493,7 +494,13 @@ export async function upsertUser(actor: User, input: unknown) {
 }
 export async function dashboard(user: User) {
   const db = await database();
-  const documents = (await listDocuments()).filter((d) => permitted(user, d));
+  const documents = (await listDocuments()).filter(
+    (d) =>
+      permitted(user, d) &&
+      (!BRAND_PREVIEW_MODE ||
+        user.role === "administrator" ||
+        activeDocument(d.id)),
+  );
   const ids = documents.map((d) => d.id);
   const drafts = (
     await db.query<Draft>(
@@ -542,13 +549,17 @@ export async function dashboard(user: User) {
     activity,
     users,
     shared,
-    editorialReviews: ids.includes("chillup-home")
-      ? (
-          await db.query<{ locale: Locale; section_id: string; field: string }>(
-            "SELECT locale,section_id,field FROM content_field_sources WHERE document_id='chillup-home' AND review_status='needs-review'",
-          )
-        ).rows
-      : [],
+    editorialReviews: (
+      await db.query<{
+        document_id: string;
+        locale: Locale;
+        section_id: string;
+        field: string;
+      }>(
+        "SELECT document_id,locale,section_id,field FROM content_field_sources WHERE document_id=ANY($1::text[]) AND review_status='needs-review'",
+        [ids],
+      )
+    ).rows,
     fieldSources:
       user.role === "administrator"
         ? (

@@ -23,7 +23,12 @@ export function PublicRenderer({ data }: { data: SiteData }) {
   return (
     <ContentProvider data={data}>
       <WebsiteShell brand={data.document.brand} locale={data.locale}>
-        {data.document.brand === "sippy" && <DropletMotion />}
+        {data.document.brand === "sippy" && (
+          <DropletMotion
+            key={data.document.id}
+            page={data.document.id + "-" + data.locale}
+          />
+        )}
         {data.preview && (
           <div className="preview-banner">
             {f.draftNotice || "Draft preview"}

@@ -2,7 +2,10 @@
 import { ProductSlider } from "./ProductSlider";
 import { Copy, Media, useSite } from "./ContentContext";
 import { SiteFooter } from "./SiteChrome";
-import { PremiumSippyPromo } from "./PremiumSippyPromo";
+import {
+  SippyProductFeatureBanner,
+  SippyRefreshmentBanner,
+} from "./SippyProductBanners";
 import type { Section } from "@/lib/cms/model";
 
 function ProductDetails({ section: s }: { section: Section }) {
@@ -19,7 +22,15 @@ function ProductDetails({ section: s }: { section: Section }) {
         {[1, 2, 3, 4].map((i) => (
           <article key={i}>
             <Media
-              slot={s.media[`item${i}`]}
+              slot={
+                s.media[`item${i}`]?.src ===
+                "/assets/generated/peach-fruit.webp"
+                  ? {
+                      ...s.media[`item${i}`],
+                      src: "/assets/reference/peach-single.webp",
+                    }
+                  : s.media[`item${i}`]
+              }
               className="benefit-illustration"
             />
             <Copy section={s.id} field={`item${i}Title`} as="h3" />
@@ -39,7 +50,9 @@ function ProductDetails({ section: s }: { section: Section }) {
         ))}
       </section>
     );
-  return <PremiumSippyPromo section={s} />;
+  if (s.id === "refreshment") return <SippyProductFeatureBanner section={s} />;
+  if (s.id === "every-day") return <SippyRefreshmentBanner section={s} />;
+  return null;
 }
 export function ReferenceProductPage() {
   const d = useSite();

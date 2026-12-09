@@ -1,0 +1,122 @@
+[
+  {
+    "name": "apple-drink-feature.webp",
+    "src": "/assets/sippy-2026/apple-drink-feature.webp",
+    "width": 879,
+    "height": 766,
+    "bytes": 235042,
+    "alpha": true
+  },
+  {
+    "name": "apple-drink-glass.webp",
+    "src": "/assets/sippy-2026/apple-drink-glass.webp",
+    "width": 757,
+    "height": 728,
+    "bytes": 152244,
+    "alpha": true
+  },
+  {
+    "name": "colada-drink.webp",
+    "src": "/assets/sippy-2026/colada-drink.webp",
+    "width": 1000,
+    "height": 1000,
+    "bytes": 220946,
+    "alpha": false
+  },
+  {
+    "name": "grapes.webp",
+    "src": "/assets/sippy-2026/grapes.webp",
+    "width": 480,
+    "height": 328,
+    "bytes": 30902,
+    "alpha": true
+  },
+  {
+    "name": "guava-nectar-feature.webp",
+    "src": "/assets/sippy-2026/guava-nectar-feature.webp",
+    "width": 879,
+    "height": 765,
+    "bytes": 255902,
+    "alpha": true
+  },
+  {
+    "name": "guava-nectar-glass.webp",
+    "src": "/assets/sippy-2026/guava-nectar-glass.webp",
+    "width": 757,
+    "height": 728,
+    "bytes": 133962,
+    "alpha": true
+  },
+  {
+    "name": "mango-drink.webp",
+    "src": "/assets/sippy-2026/mango-drink.webp",
+    "width": 1000,
+    "height": 1000,
+    "bytes": 202774,
+    "alpha": false
+  },
+  {
+    "name": "mango-nectar-feature.webp",
+    "src": "/assets/sippy-2026/mango-nectar-feature.webp",
+    "width": 879,
+    "height": 766,
+    "bytes": 237154,
+    "alpha": false
+  },
+  {
+    "name": "mango-nectar-glass.webp",
+    "src": "/assets/sippy-2026/mango-nectar-glass.webp",
+    "width": 757,
+    "height": 728,
+    "bytes": 110760,
+    "alpha": false
+  },
+  {
+    "name": "orange-nectar.webp",
+    "src": "/assets/sippy-2026/orange-nectar.webp",
+    "width": 1000,
+    "height": 1000,
+    "bytes": 223524,
+    "alpha": false
+  },
+  {
+    "name": "peach-nectar.webp",
+    "src": "/assets/sippy-2026/peach-nectar.webp",
+    "width": 1000,
+    "height": 1000,
+    "bytes": 255562,
+    "alpha": false
+  },
+  {
+    "name": "tropical-drink-feature.webp",
+    "src": "/assets/sippy-2026/tropical-drink-feature.webp",
+    "width": 879,
+    "height": 765,
+    "bytes": 260214,
+    "alpha": true
+  },
+  {
+    "name": "tropical-drink-glass.webp",
+    "src": "/assets/sippy-2026/tropical-drink-glass.webp",
+    "width": 759,
+    "height": 726,
+    "bytes": 136284,
+    "alpha": true
+  },
+  {
+    "name": "tropical-glass.webp",
+    "src": "/assets/sippy-2026/tropical-glass.webp",
+    "width": 1000,
+    "height": 948,
+    "bytes": 219640,
+    "alpha": true
+  },
+  {
+    "name": "tropical-nectar.webp",
+    "src": "/assets/sippy-2026/tropical-nectar.webp",
+    "width": 1000,
+    "height": 1000,
+    "bytes": 246700,
+    "alpha": false
+  }
+]
