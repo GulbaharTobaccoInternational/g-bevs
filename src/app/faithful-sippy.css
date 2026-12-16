@@ -631,3 +631,100 @@
     overflow: visible;
   }
 }
+
+/* Keep the reading edge inside the narrowest part of each diagonal.
+   The desktop artwork and the text share a centred 1200px canvas. */
+.locale-rtl .sippy-page :is(.introduction, .story-copy) {
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+.locale-rtl .sippy-page .introduction .explore {
+  max-width: 100%;
+  height: auto;
+  min-height: 64px;
+  text-align: center;
+  padding: 12px 18px;
+}
+@media (min-width: 1024px) {
+  .locale-rtl .sippy-page :is(.introduction, .real-fruit, .natural-flavour) {
+    left: 7%;
+    width: 37%;
+  }
+  .locale-rtl .sippy-page .introduction {
+    gap: 12px;
+  }
+  .locale-rtl .sippy-page .introduction .explore {
+    min-height: 78px;
+  }
+  .locale-rtl .sippy-page .every-moment {
+    left: 54%;
+    width: 36%;
+  }
+  .locale-rtl .sippy-page :is(.introduction h1, .story-copy h2) {
+    font-size: clamp(52px, calc(5.1 * var(--site-unit)), 62px);
+    line-height: 1.32;
+    text-wrap: balance;
+  }
+  .locale-rtl .sippy-page .introduction .intro-script {
+    font-size: 46px;
+  }
+  .locale-rtl .sippy-page .benefits {
+    left: 55%;
+  }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .locale-rtl .sippy-page .responsive-section {
+    column-gap: 40px;
+  }
+  .locale-rtl .sippy-page .benefits {
+    padding-left: 18px;
+  }
+  .locale-rtl .sippy-page .introduction {
+    gap: 10px;
+  }
+  .locale-rtl .sippy-page .introduction .intro-description {
+    margin-top: 10px;
+    font-size: 21px;
+  }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  /* Keep the paired apples within the edge of the spray. */
+  .sippy-page .apple-splash-window .art-apple {
+    left: 16%;
+    width: 22%;
+  }
+  .sippy-page .apple-splash-window .art-apple:last-child {
+    left: 21%;
+  }
+  .sippy-page .product-art .apple-splash-window {
+    mask-image: linear-gradient(to right, black 44%, transparent 51%);
+  }
+  .sippy-page .product-art .bottom-splash-window {
+    mask-image: linear-gradient(to right, black 38%, transparent 51%);
+  }
+  .sippy-page .product-art .mango-splash-window,
+  .sippy-page .product-art .peach-splash-window {
+    mask-image: linear-gradient(to left, black 38%, transparent 51%);
+  }
+  .locale-rtl .sippy-page :is(.fruit-nectar, .flavour-art) .splash-window {
+    left: calc(-100% - 72px);
+  }
+}
+
+@media (min-width: 1024px) {
+  .locale-en .sippy-page .real-fruit {
+    left: 6%;
+  }
+  /* The two diagonal splashes narrow the available space on wider screens. */
+  .locale-en .sippy-page .natural-flavour {
+    top: clamp(4952px, calc(4661px + 28.42 * var(--site-unit)), 5002px);
+    gap: 10px;
+  }
+  .locale-en .sippy-page .natural-flavour h2 {
+    font-size: clamp(53px, calc(5.1 * var(--site-unit)), 61px);
+  }
+  .locale-en .sippy-page .natural-flavour .description {
+    font-size: 21px;
+    line-height: 1.4;
+  }
+}

@@ -1,20 +1,24 @@
 "use client";
 import { SiteHeader } from "./SiteChrome";
 import { type CSSProperties } from "react";
-import { typographyStyle, useSite } from "./ContentContext";
+import { topLabel } from "@/lib/cms/visual-fields";
+import { SharedCopy, typographyStyle, useSite } from "./ContentContext";
 import type { Section } from "@/lib/cms/model";
 
 const root = "/assets/milano-2026/";
 function Can({ name, className = "" }: { name: string; className?: string }) {
   return (
-    <img
-      className={`m-can ${className}`}
-      src={`${root}${name}-can.webp`}
-      alt={
-        name === "green" ? "Milano Green Power" : "Milano Classic Energy Drink"
-      }
-      draggable={false}
-    />
+    <span className={`m-can can-hover ${className}`}>
+      <img
+        src={`${root}${name}-can.webp`}
+        alt={
+          name === "green"
+            ? "Milano Green Power"
+            : "Milano Classic Energy Drink"
+        }
+        draggable={false}
+      />
+    </span>
   );
 }
 function Text({
@@ -23,13 +27,16 @@ function Text({
   as: Tag = "p",
   className = "",
 }: {
-  section: Section;
+  section: Section | undefined;
   field: string;
   as?: "p" | "h1" | "h2" | "h3" | "span";
   className?: string;
 }) {
   const data = useSite();
-  const text = section.fields[field];
+  if (!section) return null;
+  const text =
+    section.fields[field] ||
+    (field === "backToTop" ? topLabel[data.locale] : "");
   if (!text) return null;
   const style: CSSProperties = typographyStyle(
     {
@@ -214,13 +221,14 @@ export function Milano() {
                 aria-label="Five Milano Classic cans increasing in size"
               >
                 {[1, 2, 3, 4, 5].map((n) => (
-                  <img
-                    key={n}
-                    src={`${root}motion-can.webp`}
-                    className="m-motion-can"
-                    alt={n === 5 ? "Milano Classic Energy Drink" : ""}
-                    aria-hidden={n !== 5}
-                  />
+                  <span key={n} className="m-motion-can can-hover">
+                    <img
+                      draggable={false}
+                      src={`${root}motion-can.webp`}
+                      alt={n === 5 ? "Milano Classic Energy Drink" : ""}
+                      aria-hidden={n !== 5}
+                    />
+                  </span>
                 ))}
               </div>
             </>
@@ -236,23 +244,33 @@ export function Milano() {
             )?.fields;
             return (
               <>
-                {f?.email && <a href={`mailto:${f.email}`}>{f.email}</a>}
+                {f?.email && (
+                  <a href={`mailto:${f.email}`}>
+                    <SharedCopy
+                      source="settings"
+                      section="identity"
+                      field="email"
+                    />
+                  </a>
+                )}
                 {f?.phone && (
                   <a href={`tel:${f.phone.replace(/[^+0-9]/g, "")}`}>
-                    {f.phone}
+                    <SharedCopy
+                      source="settings"
+                      section="identity"
+                      field="phone"
+                    />
                   </a>
                 )}
               </>
             );
           })()}
           <a className="m-back-to-top" dir={direction} href="#milano-top">
-            {
-              {
-                en: "Back to top",
-                "fa-AF": "بازگشت به بالا",
-                "ps-AF": "بېرته پورته",
-              }[data.locale]
-            }
+            <Text
+              section={sections.find((s) => s.id === "motion")}
+              field="backToTop"
+              as="span"
+            />
             <span aria-hidden="true">↑</span>
           </a>
         </div>

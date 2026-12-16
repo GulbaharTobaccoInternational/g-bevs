@@ -1,6 +1,6 @@
 # G-Bevs continuation
 
-The active staging brands are Milano and Chillup. Keep the shared PIN gate, brand-specific language links, Sippy restriction and simplified two-brand editor. Use the linked `g-bevs` Vercel project and the existing repository on `main`. Read [Chillup](docs/CHILLUP.md) and [Deployment](docs/DEPLOYMENT.md) first. Keep raw artboards, local QA and database backups private.
+The active staging brands are Sippy, Milano and Chillup. Keep the shared PIN gate, brand-specific language links and the visual editor at /admin. The editor uses live editions and publishes one field at a time. Keep the approved Apple Fruit Drink artwork unchanged. New Sippy scenes are in public/assets/sippy-series with original carton photographs layered separately. Use the linked `g-bevs` Vercel project and the existing repository on `main`. Read [Chillup](docs/CHILLUP.md) and [Deployment](docs/DEPLOYMENT.md) first. Keep raw artboards, local QA and database backups private.
 
 ## Historical handoff
 

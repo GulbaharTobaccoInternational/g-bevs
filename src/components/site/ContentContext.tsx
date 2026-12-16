@@ -143,9 +143,11 @@ export function useAsset(asset: string): MediaSlot | undefined {
 }
 export function SharedCopy({
   source,
+  fallback,
   section,
   field,
 }: {
+  fallback?: string;
   source: "settings" | "navigation" | "brand";
   section: string;
   field: string;
@@ -157,9 +159,11 @@ export function SharedCopy({
     ?.fields[
     d.locale === "en" ? "english" : d.locale === "fa-AF" ? "dari" : "pashto"
   ];
-  if (!s?.visible || !s.fields[field]) return null;
+  if (!s?.visible || !(s.fields[field] || fallback)) return null;
   return (
     <span
+      data-source={source}
+      data-content={`${section}.${field}`}
       style={typographyStyle(
         {
           ...d.settings.typography,
@@ -171,7 +175,7 @@ export function SharedCopy({
         d.fonts,
       )}
     >
-      {s.fields[field]}
+      {s.fields[field] || fallback}
     </span>
   );
 }
@@ -231,8 +235,16 @@ export function LanguageLinks({
           aria-current={l === d.requestedLocale ? "page" : undefined}
           lang={l}
         >
-          {(!fixedLabels && labels[["english", "dari", "pashto"][i]]) ||
-            ["English", "Dari", "Pashto"][i]}
+          {fixedLabels ? (
+            ["English", "Dari", "Pashto"][i]
+          ) : (
+            <SharedCopy
+              source="navigation"
+              section="labels"
+              field={["english", "dari", "pashto"][i]}
+              fallback={["English", "Dari", "Pashto"][i]}
+            />
+          )}
         </a>
       ))}
     </nav>

@@ -1,6 +1,6 @@
 "use client";
 import type { CSSProperties } from "react";
-import { Copy, Media, useSite } from "./ContentContext";
+import { Copy, Media, useSection, useSite } from "./ContentContext";
 import type { Section } from "@/lib/cms/model";
 
 const icons = [
@@ -41,14 +41,24 @@ function BannerCopy({ section, count }: { section: Section; count: number }) {
 }
 export function SippyProductFeatureBanner({ section }: { section: Section }) {
   const { document: d } = useSite();
+  const hero = useSection("hero");
+  // The approved Apple shot already contains its carton. All other new
+  // plates use the unmodified product photograph, including its lettering.
+  const original = section.media.bannerArt;
+  const composite =
+    d.id !== "apple-drink" && !original?.src.startsWith("/media/");
+  const plate = composite
+    ? { ...original, src: `/assets/sippy-series/${d.id}-feature.webp` }
+    : original;
+  const carton = composite ? hero?.media.product : section.media.cartonOverlay;
   return (
     <section
       className="sippy-banner sippy-feature-banner"
       data-section={section.id}
     >
       <div className="sippy-banner-art" aria-hidden="true">
-        <Media slot={section.media.bannerArt} className="sippy-scene" />
-        {section.media.cartonOverlay && (
+        <Media slot={plate} className="sippy-scene" />
+        {carton && (
           <div
             className="sippy-carton-angle"
             style={
@@ -56,15 +66,18 @@ export function SippyProductFeatureBanner({ section }: { section: Section }) {
                 "--pack-ratio": d.id.endsWith("-drink")
                   ? 687 / 1534
                   : 572 / 1384,
-                "--pack-image": `url("${section.media.cartonOverlay.src}")`,
+                "--pack-image": `url("${carton.src}")`,
               } as CSSProperties
             }
           >
             <Media
-              slot={section.media.cartonOverlay}
+              slot={{ ...carton, alt: "" }}
               className={`sippy-banner-carton carton-${d.id}`}
             />
           </div>
+        )}
+        {composite && (
+          <Media slot={plate} className="sippy-scene sippy-foreground" />
         )}
       </div>
       <BannerCopy section={section} count={4} />
@@ -72,6 +85,14 @@ export function SippyProductFeatureBanner({ section }: { section: Section }) {
   );
 }
 export function SippyRefreshmentBanner({ section }: { section: Section }) {
+  const {
+    document: { id },
+  } = useSite();
+  const original = section.media.bannerArt;
+  const glass =
+    id === "apple-drink" || original?.src.startsWith("/media/")
+      ? original
+      : { ...original, src: `/assets/sippy-series/${id}-glass.webp` };
   return (
     <section
       className="sippy-banner sippy-refreshment-banner"
@@ -79,7 +100,7 @@ export function SippyRefreshmentBanner({ section }: { section: Section }) {
     >
       <BannerCopy section={section} count={5} />
       <div className="sippy-banner-art" aria-hidden="true">
-        <Media slot={section.media.bannerArt} className="sippy-glass" />
+        <Media slot={glass} className="sippy-glass" />
       </div>
     </section>
   );

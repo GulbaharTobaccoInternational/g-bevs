@@ -26,7 +26,7 @@ const Cookie = setCookie.split(";")[0];
 const auth = (path, options = {}) => request(path, { ...options, headers: { ...options.headers, Cookie } });
 assert.equal((await auth("/admin")).status, 200);
 const studio = await (await auth("/admin")).text();
-assert(studio.includes("m-studio"));
+assert(studio.includes("visual-editor"));
 assert(!studio.includes("Sign in to your workspace"));
 const snapshot = await (await auth("/api/cms")).json();
 assert.equal(snapshot.user.role, "publisher");

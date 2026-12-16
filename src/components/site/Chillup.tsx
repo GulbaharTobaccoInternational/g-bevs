@@ -36,11 +36,13 @@ function Scene({ s }: { s: Section }) {
   return (
     <div className="c-scene">
       <div className="c-art">
-        <img
-          className="c-can"
-          src={root + (s.id === "pure" ? "upright" : "angled") + ".webp"}
-          alt="Chillup Lemon & Lime"
-        />
+        <span className="c-can can-hover">
+          <img
+            draggable={false}
+            src={root + (s.id === "pure" ? "upright" : "angled") + ".webp"}
+            alt="Chillup Lemon & Lime"
+          />
+        </span>
       </div>
     </div>
   );

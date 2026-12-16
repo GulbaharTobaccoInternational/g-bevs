@@ -24,7 +24,7 @@ Set the following server environment variables in both Production and Preview:
 
 Never prefix these variables with `NEXT_PUBLIC_` or commit their values. The PIN is verified on the server. The signed, HTTP-only access cookie lasts seven days, covers the website and CMS, and is invalidated by rotating the PIN or signing secret. Incorrect attempts are limited per connecting IP using PostgreSQL. Protected responses are private and not cached publicly.
 
-The CMS uses a restricted Milano and Chillup publisher actor to preserve revision and audit records. It permits text and typography edits and publishing. Administrative settings, other brands, artwork and layout changes are unavailable. The original account login implementation remains intact: setting `STAGING_SHARED_ACCESS=false` and redeploying restores it. Do this only when intentionally ending internal presentation mode, because it also removes the public website PIN gate.
+The PIN session uses a restricted publisher account. The visual editor publishes one displayed text field and its typography for the selected language, including shared navigation and footer text. It records a revision and audit entry. Unrelated drafts stay private, and a conflicting draft on the selected field blocks the update. User management, media, links and layout are outside the visual editor. The original account login implementation remains available. Setting `STAGING_SHARED_ACCESS=false` and redeploying restores it. Do this only when intentionally ending internal presentation mode, because it also removes the public website PIN gate.
 
 ## Persistent content and uploads
 

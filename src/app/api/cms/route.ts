@@ -1,3 +1,4 @@
+import { publishText } from "@/lib/cms/visual-service";
 import { requestUser } from "@/lib/cms/request-user";
 import { z } from "zod";
 import { checkOrigin, HttpError } from "@/lib/cms/auth";
@@ -18,7 +19,15 @@ import { contentSchema } from "@/lib/cms/model";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 const actionSchema = z.object({
-  op: z.enum(["save", "publish", "restore", "archive", "create", "user"]),
+  op: z.enum([
+    "updateText",
+    "save",
+    "publish",
+    "restore",
+    "archive",
+    "create",
+    "user",
+  ]),
   id: z.string().optional(),
   locale: z.enum(locales).default("en"),
   version: z.number().int().positive().optional(),
@@ -63,6 +72,8 @@ export async function POST(request: Request) {
       throw new HttpError(413, "Content is too large.");
     const u = await user();
     const a = actionSchema.parse(await request.json());
+    if (a.op === "updateText")
+      return Response.json(await publishText(u, a.data));
     if (BRAND_PREVIEW_MODE && u.role !== "administrator") {
       if (!a.id || !activeDocument(a.id) || !["save", "publish"].includes(a.op))
         throw new HttpError(

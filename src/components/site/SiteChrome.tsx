@@ -1,6 +1,8 @@
 "use client";
+import { menuLabel } from "@/lib/cms/visual-fields";
 import { useEffect, useRef, useState } from "react";
 import {
+  typographyStyle,
   LanguageLinks,
   Media,
   SharedCopy,
@@ -112,13 +114,12 @@ export function SiteHeader({
                   onClick={() => setOpen(false)}
                 >
                   {presentation && d.locale === "en" ? (
-                    s.id === "sippy" ? (
-                      "Sippy Juices"
-                    ) : s.id === "milano" ? (
-                      "Milano Energy Drink"
-                    ) : (
-                      "Chillup Soft Drink"
-                    )
+                    <SharedCopy
+                      source="navigation"
+                      section={s.id}
+                      field="presentation"
+                      fallback={menuLabel[s.id]}
+                    />
                   ) : (
                     <SharedCopy
                       source="navigation"
@@ -216,11 +217,28 @@ export function SiteFooter() {
             className="footer-products"
             dir={direction}
           >
-            <h2>{labels.products}</h2>
+            <h2>
+              <SharedCopy
+                source="navigation"
+                section="labels"
+                field="products"
+              />
+            </h2>
             <ul className="footer-products-list" dir="ltr">
               {products.map((p) => (
                 <li key={p.document.id} dir={direction}>
-                  <a href={link(`/${p.document.slug}`)}>{p.content.title}</a>
+                  <a
+                    href={link(`/${p.document.slug}`)}
+                    data-source={p.document.id}
+                    data-content="hero.footerTitle"
+                    style={typographyStyle(
+                      p.content.sections.find((s) => s.id === "hero")
+                        ?.elementTypography.footerTitle ?? {},
+                      d.fonts,
+                    )}
+                  >
+                    {p.content.title}
+                  </a>
                 </li>
               ))}
             </ul>
@@ -229,9 +247,15 @@ export function SiteFooter() {
       </div>
       {(f.email || f.phone) && (
         <div className="footer-contact-details">
-          {f.email && <a href={`mailto:${f.email}`}>{f.email}</a>}
+          {f.email && (
+            <a href={`mailto:${f.email}`}>
+              <SharedCopy source="settings" section="identity" field="email" />
+            </a>
+          )}
           {f.phone && (
-            <a href={`tel:${f.phone.replace(/[^+0-9]/g, "")}`}>{f.phone}</a>
+            <a href={`tel:${f.phone.replace(/[^+0-9]/g, "")}`}>
+              <SharedCopy source="settings" section="identity" field="phone" />
+            </a>
           )}
         </div>
       )}

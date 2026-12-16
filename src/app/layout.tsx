@@ -15,6 +15,8 @@ import "./admin.css";
 import "./milano.css";
 import "./milano-studio.css";
 import "./chillup.css";
+import "./can-hover.css";
+import "./visual-editor.css";
 export const metadata: Metadata = {
   title: "G-Bevs",
   description: "The G-Bevs drinks collection.",

@@ -1,0 +1,257 @@
+"use client";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
+import { type TextTarget, editable } from "@/lib/cms/visual-fields";
+import { PublicRenderer } from "../site/PublicRenderer";
+import type { SiteData } from "../site/ContentContext";
+import { editorStrings } from "./editor-strings";
+
+export type Point = TextTarget & {
+  node: HTMLElement;
+  x: number;
+  y: number;
+  size: number;
+};
+type Props = {
+  data: SiteData;
+  mobile: boolean;
+  shared: boolean;
+  onEdit: (p: Point) => void;
+  editing: boolean;
+};
+function markers(
+  root: HTMLElement,
+  id: string,
+  shared: boolean,
+  scale: number,
+) {
+  const doc = root.ownerDocument,
+    win = doc.defaultView!,
+    size = Math.min(34, Math.round(23 / scale)),
+    result: Point[] = [];
+  const width = doc.documentElement.clientWidth;
+  const seen = new Set<string>();
+  const boxes = Array.from(
+    root.querySelectorAll<HTMLElement>("[data-content]"),
+  ).flatMap((node) => {
+    if (
+      !node.textContent ||
+      !node.checkVisibility({ visibilityProperty: true, opacityProperty: true })
+    )
+      return [];
+    const range = doc.createRange();
+    range.selectNodeContents(node);
+    const box = range.getBoundingClientRect();
+    if (!box.width || !box.height || box.right < 0 || box.left >= width)
+      return [];
+    return [{ node, box, lines: Array.from(range.getClientRects()) }];
+  });
+  const obstacles = boxes.flatMap(({ node, lines }) =>
+    node.closest(".reference-marquee") ? [] : lines,
+  );
+  for (const { node, box } of boxes) {
+    const [section, field] = node.dataset.content!.split(".");
+    const source = node.dataset.source || id;
+    if (
+      !editable({ id: source, section, field }) ||
+      (!shared && ["navigation", "settings"].includes(source))
+    )
+      continue;
+    const key = source + "." + section + "." + field;
+    if (seen.has(key)) continue;
+    const rtl = win.getComputedStyle(node).direction === "rtl";
+    // Anchor to the actual line of type, even when its font has tall
+    // ascenders. Try the other edge if this one covers adjacent words.
+    const sides = [box.right + 5, box.left - size - 5];
+    if (rtl) sides.reverse();
+    if (field === "flavour") sides.unshift(width * 0.12);
+    const middle =
+      box.top +
+      Math.min(box.height, node.getBoundingClientRect().height) / 2 -
+      size / 2;
+    const candidates = [
+      middle,
+      box.top,
+      box.bottom - size,
+      box.top - size - 3,
+      box.bottom + 3,
+    ].flatMap((top) =>
+      sides.map((left) => ({
+        x: Math.min(width - size - 2, Math.max(2, left)),
+        y: Math.max(1, win.scrollY + top),
+      })),
+    );
+    const free = ({ x, y }: { x: number; y: number }) =>
+      !result.some(
+        (p) => Math.abs(x - p.x) < size + 1 && Math.abs(y - p.y) < size + 1,
+      );
+    const clear = ({ x, y }: { x: number; y: number }) =>
+      !obstacles.some(
+        (r) =>
+          r.width > 1 &&
+          x + size > r.left + 1 &&
+          x < r.right - 1 &&
+          y + size > win.scrollY + r.top + 2 &&
+          y < win.scrollY + r.bottom - 2,
+      );
+    const { x, y } =
+      candidates.find((p) => free(p) && clear(p)) ??
+      candidates.find(free) ??
+      candidates[0];
+    result.push({ id: source, section, field, node, x, y, size });
+    seen.add(key);
+  }
+  return result;
+}
+function Overlay({
+  root,
+  data,
+  shared,
+  scale,
+  onEdit,
+  editing,
+}: Props & { root: HTMLElement; scale: number }) {
+  const [dots, setDots] = useState<Point[]>([]);
+  const t = editorStrings[data.locale];
+  useLayoutEffect(() => {
+    const doc = root.ownerDocument,
+      win = doc.defaultView!;
+    let frame = 0;
+    function schedule() {
+      if (!frame)
+        frame = win.requestAnimationFrame(() => {
+          frame = 0;
+          setDots(markers(root, data.document.id, shared, scale));
+        });
+    }
+    const changes = new MutationObserver(schedule),
+      resize = new ResizeObserver(schedule);
+    changes.observe(root, {
+      subtree: true,
+      childList: true,
+      characterData: true,
+      attributes: true,
+      attributeFilter: ["class", "aria-expanded"],
+    });
+    resize.observe(root);
+    doc.fonts.addEventListener("loadingdone", schedule);
+    root.addEventListener("load", schedule, true);
+    root.addEventListener("transitionend", schedule);
+    root.addEventListener("animationend", schedule);
+    win.addEventListener("resize", schedule);
+    schedule();
+    return () => {
+      win.cancelAnimationFrame(frame);
+      changes.disconnect();
+      resize.disconnect();
+      doc.fonts.removeEventListener("loadingdone", schedule);
+      root.removeEventListener("load", schedule, true);
+      root.removeEventListener("transitionend", schedule);
+      root.removeEventListener("animationend", schedule);
+      win.removeEventListener("resize", schedule);
+    };
+  }, [root, data, shared, scale]);
+  return (
+    <div className="ve-overlay" hidden={editing}>
+      {dots.map((p) => (
+        <button
+          type="button"
+          key={p.id + p.section + p.field}
+          data-pencil={p.section + "." + p.field}
+          data-document={p.id}
+          aria-label={t.edit + " — " + p.node.textContent}
+          title={t.edit}
+          style={{ top: p.y, left: p.x, width: p.size, height: p.size }}
+          onClick={() => onEdit(p)}
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            <path d="m4 16 12-12a2.8 2.8 0 0 1 4 4L8 20l-5 1zM14 6l4 4" />
+          </svg>
+        </button>
+      ))}
+    </div>
+  );
+}
+export function VisualPreview(
+  props: Props & { navigate: (path: string) => void },
+) {
+  const container = useRef<HTMLDivElement>(null),
+    frame = useRef<HTMLIFrameElement>(null);
+  const [root, setRoot] = useState<HTMLElement | null>(null);
+  const [area, setArea] = useState({ width: 1200, height: 800 });
+  const { data, mobile, navigate } = props;
+  useEffect(() => {
+    const el = frame.current!,
+      box = container.current!;
+    const connect = () => {
+      const mount = el.contentDocument?.getElementById("preview-root");
+      if (mount?.dataset.ready) setRoot(mount);
+    };
+    const observer = new ResizeObserver(() =>
+      setArea({ width: box.clientWidth, height: box.clientHeight }),
+    );
+    observer.observe(box);
+    el.addEventListener("load", connect);
+    el.addEventListener("gbevs-preview-ready", connect);
+    connect();
+    return () => {
+      observer.disconnect();
+      el.removeEventListener("load", connect);
+      el.removeEventListener("gbevs-preview-ready", connect);
+    };
+  }, []);
+  const width = mobile ? 390 : Math.max(1200, area.width),
+    scale = Math.min(1, area.width / width);
+  const page = data.document.id + "-" + data.locale;
+  useLayoutEffect(() => {
+    if (!root) return;
+    const doc = root.ownerDocument;
+    doc.documentElement.lang = data.locale;
+    doc.documentElement.dir = data.locale === "en" ? "ltr" : "rtl";
+    doc.defaultView?.scrollTo({ top: 0, behavior: "instant" });
+  }, [root, page]);
+  useEffect(() => {
+    if (!root) return;
+    const click = (e: MouseEvent) => {
+      const a = (e.target as Element).closest("a");
+      if (!a) return;
+      e.preventDefault();
+      e.stopPropagation();
+      if (props.editing) return;
+      const href = a.getAttribute("href") || "";
+      if (href.startsWith("#"))
+        root.ownerDocument.getElementById(href.slice(1))?.scrollIntoView();
+      else if (href.startsWith("/")) navigate(href);
+    };
+    root.addEventListener("click", click, true);
+    return () => root.removeEventListener("click", click, true);
+  }, [root, navigate, props.editing]);
+  return (
+    <div className="ve-stage" ref={container} dir="ltr">
+      <iframe
+        title={editorStrings[data.locale].preview}
+        src="/admin/preview-shell"
+        ref={frame}
+        style={{
+          width,
+          height: Math.ceil(area.height / scale),
+          transform: "scale(" + scale + ")",
+          left: (area.width - width * scale) / 2,
+        }}
+      />
+      {root && createPortal(<PublicRenderer key={page} data={data} />, root)}
+      {root &&
+        createPortal(
+          <Overlay {...props} root={root} scale={scale} />,
+          root.ownerDocument.body,
+        )}
+    </div>
+  );
+}

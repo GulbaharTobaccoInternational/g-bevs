@@ -1,6 +1,6 @@
 # G-Bevs website and Content Studio
 
-The internal staging website presents [Milano](https://g-bevs.vercel.app/en/milano) and [Chillup](https://g-bevs.vercel.app/en/chillup) in English, Dari and Pashto. The site PIN also opens the [editor](https://g-bevs.vercel.app/admin). Sippy remains restricted.
+The internal staging website presents [Sippy](https://g-bevs.vercel.app/en/sippy-home-english), [Milano](https://g-bevs.vercel.app/en/milano) and [Chillup](https://g-bevs.vercel.app/en/chillup) in English, Dari and Pashto. The site PIN also opens the [editor](https://g-bevs.vercel.app/admin). Choose a page and language, select the pencil beside the text, then use **Update** to publish that field. **Cancel** discards the preview. Optional typography controls are inside the dialog.
 
 Use Node 24 and the existing GitHub `main` → Vercel `g-bevs` workflow. See [deployment instructions](docs/DEPLOYMENT.md), [Chillup reconstruction and review notes](docs/CHILLUP.md) and [Milano QA](docs/milano-2026/validation.md).
 
