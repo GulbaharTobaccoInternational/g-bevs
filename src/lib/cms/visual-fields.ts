@@ -33,8 +33,6 @@ export const topLabel = {
   "fa-AF": "بازگشت به بالا",
   "ps-AF": "بېرته پورته",
 };
-// Brand headers use the same three captions in every locale until an
-// editor changes a particular translation. Keep group navigation separate.
 export const languageCaptions: Record<string, string> = {
   switchEnglish: "English",
   switchDari: "Dari",
@@ -46,74 +44,122 @@ export const menuLabel: Record<string, string> = {
   chillup: "Chillup Soft Drink",
 };
 
-// Only rendered text slots can be edited, including the few formerly fixed labels.
-// Never allow a user-supplied property path, URL or source asset in an update.
-export function editable({ id, section: s, field: k }: TextTarget) {
-  if (id === "settings")
-    return s === "identity" && ["email", "phone", "copyright"].includes(k);
-  if (id === "navigation")
-    return s === "labels"
-      ? ["products", "english", "dari", "pashto"].includes(k) ||
-          Object.hasOwn(languageCaptions, k)
-      : ["sippy", "chillup", "milano", "main"].includes(s) &&
-          (k === "label" || (s !== "main" && k === "presentation"));
-  if (id === "home")
-    return (
-      s === "hero" &&
-      /^(heading|sceneSlogan|(chillup|sippy|milano)(Name)?)$/.test(k)
-    );
-  if (sippyProductOrder.includes(id)) {
-    if (s === "hero") return k === "flavour" || k === "footerTitle";
-    if (s === "details") return k === "heading" || k === "body";
-    if (s === "flavour-notes") return /^item[1-4](Title|Body)$/.test(k);
-    if (s === "refreshment" || s === "every-day")
-      return (
-        k === "heading" ||
-        /^item[1-4]Title$/.test(k) ||
-        (s === "every-day" && k === "item5Title")
-      );
-    return false;
-  }
-  if (id === "sippy-home")
-    return s === "benefits"
-      ? /^(leaf|flask|fruit|snow|carton)$/.test(k)
-      : ["intro", "real-fruit", "natural-flavour", "every-moment"].includes(
-          s,
-        ) &&
-          (/^(body|heading|subtitle)$/.test(k) ||
-            (s === "intro" && ["eyebrow", "button"].includes(k)));
-  if (id === "milano-home")
-    return (
-      ["hero", "classic", "two-sides", "motion"].includes(s) &&
-      (/^(eyebrow|heading|subtitle|body|benefit[1-4](Body)?|cta|(classic|green)(Body)?)$/.test(
-        k,
-      ) ||
-        (s === "motion" && k === "backToTop"))
-    );
+// Shared by pencil placement and server-side publishing. Only copy rendered in
+// these exact page sections is writable. Site chrome and artwork stay read-only.
+const story = ["heading", "subtitle", "body"];
+const threeBenefits = ["benefit1", "benefit2", "benefit3"];
+const fourItems = ["item1Title", "item2Title", "item3Title", "item4Title"];
+const products = {
+  details: ["heading", "body"],
+  "flavour-notes": [
+    ...fourItems,
+    "item1Body",
+    "item2Body",
+    "item3Body",
+    "item4Body",
+  ],
+  refreshment: ["heading", ...fourItems],
+  "every-day": ["heading", ...fourItems, "item5Title"],
+};
+const fields: Record<string, Record<string, string[]>> = {
+  home: {
+    hero: [
+      "heading",
+      "sceneSlogan",
+      "sippyName",
+      "chillupName",
+      "milanoName",
+      "sippy",
+      "milano",
+      "chillup",
+    ],
+  },
+  "sippy-home": {
+    intro: ["eyebrow", ...story, "button"],
+    benefits: ["leaf", "flask", "fruit", "snow", "carton"],
+    "real-fruit": story,
+    "natural-flavour": story,
+    "every-moment": story,
+  },
+  "milano-home": {
+    hero: ["eyebrow", ...story, ...threeBenefits, "benefit4"],
+    classic: [
+      "heading",
+      "body",
+      ...threeBenefits,
+      "benefit1Body",
+      "benefit2Body",
+      "benefit3Body",
+    ],
+    "two-sides": [
+      "eyebrow",
+      "heading",
+      "body",
+      "cta",
+      "classic",
+      "classicBody",
+      "green",
+      "greenBody",
+    ],
+    motion: ["eyebrow", "heading", "body"],
+  },
+  "chillup-home": {
+    hero: ["eyebrow", ...story, ...threeBenefits],
+    pure: [
+      "eyebrow",
+      "heading",
+      "body",
+      ...threeBenefits,
+      "side1Title",
+      "side1Body",
+      "side2Title",
+      "side2Body",
+      "side3Title",
+      "side3Body",
+    ],
+    moments: [
+      ...story,
+      "gatheringTitle",
+      "gatheringBody",
+      "freshTitle",
+      "freshBody",
+      "coolTitle",
+      "coolBody",
+      "togetherTitle",
+      "togetherBody",
+    ],
+    citrus: [
+      "eyebrow",
+      "heading",
+      "body",
+      ...threeBenefits,
+      "benefit4",
+      "benefit5",
+      "benefit1Body",
+      "benefit2Body",
+      "benefit3Body",
+      "benefit4Body",
+      "benefit5Body",
+    ],
+  },
+};
+export function editable({ id, section, field }: TextTarget) {
+  const page: Record<string, string[]> | undefined = sippyProductOrder.includes(
+    id,
+  )
+    ? products
+    : Object.hasOwn(fields, id)
+      ? fields[id]
+      : undefined;
   return (
-    id === "chillup-home" &&
-    ["hero", "pure", "moments", "citrus"].includes(s) &&
-    /^(eyebrow|heading|subtitle|body|benefit[1-5](Body)?|(side[1-3]|gathering|fresh|cool|together)(Title|Body))$/.test(
-      k,
-    )
+    !!page && Object.hasOwn(page, section) && page[section].includes(field)
   );
 }
 export function readVisual(edition: Edition, target: TextTarget) {
   const s = edition.content.sections.find((x) => x.id === target.section);
   if (!s?.visible || !editable(target) || target.id !== edition.id) return null;
   const key = target.field;
-  const value =
-    target.id === "navigation" &&
-    target.section === "labels" &&
-    Object.hasOwn(languageCaptions, key)
-      ? s.fields[key] || languageCaptions[key]
-      : key === "footerTitle"
-        ? edition.content.title
-        : key === "backToTop"
-          ? (s.fields[key] ?? topLabel[edition.locale])
-          : key === "presentation" && edition.locale === "en"
-            ? (s.fields[key] ?? menuLabel[s.id])
-            : s.fields[key];
+  const value = s.fields[key];
   if (!value || typeof value !== "string") return null;
   return {
     ...target,
@@ -126,8 +172,7 @@ export function readVisual(edition: Edition, target: TextTarget) {
 export function applyVisual(content: Content, edit: VisualEdit) {
   const next = structuredClone(content);
   const s = next.sections.find((x) => x.id === edit.section)!;
-  if (edit.field === "footerTitle") next.title = edit.value;
-  else s.fields[edit.field] = edit.value;
+  s.fields[edit.field] = edit.value;
   if (Object.keys(edit.typography).length)
     s.elementTypography[edit.field] = edit.typography;
   else delete s.elementTypography[edit.field];

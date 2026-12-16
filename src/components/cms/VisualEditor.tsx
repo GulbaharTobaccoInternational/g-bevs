@@ -48,7 +48,6 @@ function tooLarge({
   if (!node.isConnected || !node.textContent) return true;
   const box = bounds(node),
     view = node.ownerDocument.documentElement;
-  if (field === "flavour") return false;
   if (
     box.left < -1 ||
     box.right > view.clientWidth + 1 ||
@@ -99,7 +98,7 @@ export function VisualEditor({
   initial: VisualSnapshot;
   initialPath?: string;
 }) {
-  const { documents, fonts, shared } = initial;
+  const { documents, fonts } = initial;
   const [editions, setEditions] = useState(initial.editions);
   const [{ id, locale }, setLocation] = useState(() =>
     locate(documents, initialPath),
@@ -376,7 +375,6 @@ export function VisualEditor({
       <VisualPreview
         data={data}
         mobile={mobile}
-        shared={shared}
         onEdit={open}
         editing={!!edit}
         navigate={navigate}

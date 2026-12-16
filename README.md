@@ -1,6 +1,6 @@
 # G-Bevs website and visual editor
 
-The internal staging website presents [Sippy](https://g-bevs.vercel.app/en/sippy-home-english), [Milano](https://g-bevs.vercel.app/en/milano) and [Chillup](https://g-bevs.vercel.app/en/chillup) in English, Dari and Pashto. The site PIN also opens the [editor](https://g-bevs.vercel.app/admin). Choose a brand and language. Follow website links to the page, click the pencil beside the text and use **Update** to publish that field. **Cancel** discards the preview. Optional typography controls are inside the dialog.
+The public website presents [Sippy](https://www.g-bevs.com/en/sippy-home-english), [Milano](https://www.g-bevs.com/en/milano) and [Chillup](https://www.g-bevs.com/en/chillup) in English, Dari and Pashto. Only editors need the PIN. Open the [editor](https://www.g-bevs.com/admin). Choose a brand and language. Follow website links to the page, click the pencil beside the text and use **Update** to publish that field. **Cancel** discards the preview. Optional typography controls are inside the dialog.
 
 Use Node 24 and the existing GitHub `main` → Vercel `g-bevs` workflow. See [deployment instructions](docs/DEPLOYMENT.md), [Chillup reconstruction and review notes](docs/CHILLUP.md) and [Milano QA](docs/milano-2026/validation.md).
 
@@ -15,7 +15,7 @@ The continued Next.js Sippy reconstruction now includes a group landing page, Si
 
 - Website: <http://127.0.0.1:3000>
 - CMS: <http://127.0.0.1:3000/admin>
-- Current internal access: the shared PIN configured privately in `.env.local`. No second CMS login is required while `STAGING_SHARED_ACCESS=true`.
+- Editor access: the shared PIN configured privately in `.env.local`. No second CMS login is required while `STAGING_SHARED_ACCESS=true`.
 - Preserved legacy account credentials: `.data/LOCAL-ACCESS.txt` (private, ignored by Git).
 
 The local production server runs as the macOS user service `com.gbevs.website.local`. It starts when you log in and restarts if the server process exits. Terminal can be closed. The localhost address is available on this Mac while it is awake and you are logged in.
@@ -56,12 +56,10 @@ npm run build
 npm start
 ```
 
-Stop `npm run dev` before `npm start`; both use port 3000 and the same local database. `npm test` uses a separate temporary database, never the review database. The local HTTP smoke check requires a running application and the generated local review account:
+Stop `npm run dev` before `npm start`; both use port 3000 and the same local database. `npm test` uses a separate temporary database, never the review database. Use the configured editor PIN to check the public pages, admin session and editing restrictions on a running build.
 
 ```sh
-node scripts/http-smoke.mjs --record
-# Stop, rebuild, and restart the application.
-node scripts/http-smoke.mjs --compare
+node --env-file=.env.local scripts/staging-http-smoke.mjs
 ```
 
 ## Content and language status
@@ -78,5 +76,3 @@ Contact, FAQ, terms, careers, offices, regulations, certifications and permissio
 - [Reconstruction map](docs/RECONSTRUCTION.md): editable artwork, exact residual limitations and asset provenance.
 - [Progress and original audit](docs/IMPLEMENTATION-PROGRESS.md).
 - [Original homepage README](docs/ORIGINAL-README.md) and existing `docs/EDGE-DROPLET-QA.md`: historical baseline, not current CMS behavior.
-
-No public deployment has been performed.

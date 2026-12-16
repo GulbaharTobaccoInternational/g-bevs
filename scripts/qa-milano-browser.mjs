@@ -90,11 +90,6 @@ const browser = await chromium.launch({
 });
 try {
   const ctx = await browser.newContext();
-  const login = await ctx.request.post(origin + "/api/site-access", {
-    headers: { Origin: origin },
-    data: { pin: process.env.SITE_ACCESS_PIN },
-  });
-  assert.equal(login.status(), 200);
   const p = await ctx.newPage(),
     initial = new Map(),
     errors = [];
@@ -124,8 +119,12 @@ try {
         );
     }
   }
-  // Use the same PIN session for on-page editing. Never publish test copy
-  // when checking a shared deployment.
+  // Authenticate only after checking the public layouts.
+  const login = await ctx.request.post(origin + "/api/site-access", {
+    headers: { Origin: origin },
+    data: { pin: process.env.SITE_ACCESS_PIN },
+  });
+  assert.equal(login.status(), 200);
   const site = p.frameLocator(".ve-stage iframe"),
     edits = [];
   await ctx.route("**/api/cms", (route) => {
@@ -153,7 +152,17 @@ try {
         await root.waitFor();
         const field = root.locator('[data-content="' + key + '"]');
         const original = await field.textContent();
-        await site.locator('[data-pencil="' + key + '"]').click();
+        const pencil = site.locator('[data-pencil="' + key + '"]');
+        await pencil.waitFor();
+        assert.equal(
+          await site
+            .locator(
+              '[data-document="navigation"],[data-document="settings"],[data-pencil$=".backToTop"],[data-pencil="hero.footerTitle"],[data-pencil="classic.eyebrow"]',
+            )
+            .count(),
+          0,
+        );
+        await pencil.click();
         const popup = p.getByRole("dialog");
         await popup.waitFor();
         assert.equal(await popup.locator("details[open]").count(), 0);

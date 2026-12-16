@@ -1233,8 +1233,34 @@ img {
   height: auto;
 }
 @media (max-width: 1023px) {
+  /* Anchor the angled cartons to the outside of their grid column.
+     Clip the section, not the individual fruit/splash layers. */
+  .sippy-page .responsive-section {
+    overflow-x: clip;
+  }
   .product-art {
-    padding-block: 64px;
+    padding-block: 32px;
+    --pack-offset: calc(36% + 32px);
+  }
+  .product-art .edge-left .large-pack {
+    left: calc(-1 * var(--pack-offset));
+  }
+  .product-art .edge-right .large-pack {
+    left: var(--pack-offset);
+  }
+  @media (min-width: 768px) {
+    .intro-tropical {
+      margin-top: 72px;
+    }
+  }
+  @media (max-width: 767px) {
+    .fruit-drink-art {
+      margin-top: -24vw;
+    }
+    .product-art {
+      --pack-offset: calc(50vw - 13%);
+      padding-block: 24px;
+    }
   }
   .product-art .large-pack {
     width: 48%;

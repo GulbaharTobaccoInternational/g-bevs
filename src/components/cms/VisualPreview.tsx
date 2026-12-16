@@ -15,19 +15,13 @@ export type Point = TextTarget & {
 type Props = {
   data: SiteData;
   mobile: boolean;
-  shared: boolean;
   onEdit: (p: Point) => void;
   editing: boolean;
 };
-function markers(
-  root: HTMLElement,
-  id: string,
-  shared: boolean,
-  scale: number,
-) {
+function markers(root: HTMLElement, id: string, scale: number) {
   const doc = root.ownerDocument,
     win = doc.defaultView!,
-    size = Math.min(34, Math.round(23 / scale)),
+    size = Math.min(34, Math.round((win.innerWidth <= 900 ? 26 : 23) / scale)),
     result: Point[] = [];
   const width = doc.documentElement.clientWidth;
 
@@ -83,19 +77,16 @@ function markers(
     const [section, field] = node.dataset.content!.split(".");
     const source = node.dataset.source || id;
     if (
-      !editable({ id: source, section, field }) ||
-      (!shared && ["navigation", "settings"].includes(source))
+      source !== id ||
+      node.closest("nav, footer, .site-header, .site-languages, .menu") ||
+      !editable({ id, section, field })
     )
       continue;
-    // Marquee copies are a single moving label. Menus and footers, on
-    // the other hand, must each have a pencil even when they share text.
-    if (field === "flavour" && result.some((p) => p.field === field)) continue;
     const rtl = win.getComputedStyle(node).direction === "rtl";
     // Anchor to the actual line of type, even when its font has tall
     // ascenders. Try the other edge if this one covers adjacent words.
     const sides = [box.right + 5, box.left - size - 5];
     if (rtl) sides.reverse();
-    if (field === "flavour") sides.unshift(width * 0.12);
     const middle =
       box.top +
       Math.min(box.height, node.getBoundingClientRect().height) / 2 -
@@ -133,11 +124,6 @@ function markers(
         });
       }
     }
-    if (node.closest(".site-languages")) {
-      const link = node.closest("a")!.getBoundingClientRect();
-      const x = (link.left + link.right - size) / 2;
-      candidates.unshift({ x, y: win.scrollY + link.bottom + 3 });
-    }
     const free = ({ x, y }: { x: number; y: number }) =>
       !result.some(
         (p) => Math.abs(x - p.x) < size + 1 && Math.abs(y - p.y) < size + 1,
@@ -162,7 +148,6 @@ function markers(
 function Overlay({
   root,
   data,
-  shared,
   scale,
   onEdit,
   editing,
@@ -178,7 +163,7 @@ function Overlay({
       if (!frame)
         frame = win.requestAnimationFrame(() => {
           frame = 0;
-          setDots(markers(root, data.document.id, shared, scale));
+          setDots(markers(root, data.document.id, scale));
         });
     }
     const changes = new MutationObserver(schedule),
@@ -207,7 +192,7 @@ function Overlay({
       root.removeEventListener("animationend", schedule);
       win.removeEventListener("resize", schedule);
     };
-  }, [root, data, shared, scale, editing]);
+  }, [root, data, scale, editing]);
   return (
     <div className="ve-overlay" hidden={editing}>
       {dots.map((p, i) => (

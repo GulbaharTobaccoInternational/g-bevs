@@ -330,6 +330,15 @@
   .minimalist-slider .slider-pack-host {
     inset: 18% 0 5%;
   }
+  /* Allow for the language selector and the full bobbing range. */
+  .minimalist-slider .slider-fruit-2 {
+    left: 61%;
+    top: 25%;
+  }
+  .minimalist-slider .slider-fruit-3 {
+    left: 66%;
+    top: 55%;
+  }
 }
 
 /* The measured English Framer carton is 221 × 538 at (484,181) on its 1200px canvas. */

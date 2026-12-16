@@ -1290,10 +1290,6 @@
   }
 }
 @media (max-width: 700px) {
-  .brand-reference-group {
-    min-height: 100svh;
-    background: url("/assets/reference/group-wide-bg.webp") center/cover;
-  }
   .brand-reference .br-header-frame .site-header {
     padding: 18px 16px;
     gap: 8px;
@@ -1794,6 +1790,12 @@
   .br-card-copy p {
     font-size: 16px;
   }
+}
+@media (max-width: 700px), (max-width: 900px) and (orientation: portrait) {
+  .brand-reference-group {
+    min-height: 100svh;
+    background: #050605;
+  }
   .br-group-frame {
     aspect-ratio: auto;
     padding: 144px 18px 22px;
@@ -1806,8 +1808,9 @@
   }
   .br-group-badge {
     top: 18px;
-    left: 12%;
-    width: 76%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(76%, 350px);
     height: 68px;
     padding: 10px 16px;
     border-width: 2px;
@@ -1832,20 +1835,28 @@
     position: relative;
     inset: auto;
     clip-path: none;
-    min-height: 200px;
+    min-height: clamp(200px, calc((100svh - 194px) / 3), 320px);
     overflow: hidden;
     border: 1px solid #75ef15;
     border-radius: 16px;
-    background: #05140be0;
+    /* The desktop panorama contains three diagonal scenes. Frame the
+       inside of each panel, leaving its neighbours outside the card. */
+    background:
+      linear-gradient(90deg, #000a, #0004 48%, transparent 72%),
+      url("/assets/reference/group-wide-bg.webp") var(--scene-x) 58% / 510% auto
+        no-repeat,
+      #050605;
   }
   .br-link-sippy {
-    background: linear-gradient(110deg, #102519e8, #426734b0);
+    --scene-x: 1%;
+    border-color: #d6b76b;
   }
   .br-link-chillup {
-    background: linear-gradient(110deg, #021a09f5, #194923c0);
+    --scene-x: 49%;
   }
   .br-link-milano {
-    background: linear-gradient(110deg, #0b0d10f5, #452900c0);
+    --scene-x: 98%;
+    border-color: #b58a4d;
   }
   .br-group-product {
     display: block;
@@ -1856,11 +1867,13 @@
     height: 91%;
     object-fit: contain !important;
   }
-  .br-group-name {
+  .brand-reference-group .br-group-name {
+    text-align: left;
     display: block;
     position: absolute;
     left: 6%;
     top: 20%;
+    text-shadow: 0 2px 8px #000b;
     width: 47%;
     font-size: 27px;
     font-weight: 700;
@@ -1890,7 +1903,7 @@
   flex: 1;
   text-align: center;
 }
-@media (max-width: 700px) {
+@media (max-width: 700px), (max-width: 900px) and (orientation: portrait) {
   .br-group-languages .site-languages {
     width: 242px;
   }

@@ -8,25 +8,17 @@ import {
 export function proxy(request: NextRequest) {
   if (!sharedAccessEnabled()) return NextResponse.next();
   const path = request.nextUrl.pathname;
-  // Only the gate and its bootstrap code are public. Artwork, fonts and APIs stay protected.
-  if (
-    path === "/access" ||
-    path === "/api/site-access" ||
-    path.startsWith("/_next/static/")
-  )
-    return NextResponse.next();
+  const api = path.startsWith("/api/") && path !== "/api/site-access";
+  const admin = path === "/admin" || path.startsWith("/admin/");
+  const preview =
+    path !== "/access" && request.nextUrl.searchParams.get("preview") === "1";
+  if (!api && !admin && !preview) return NextResponse.next();
   let response: NextResponse;
   if (validAccessSession(request.cookies.get(ACCESS_COOKIE)?.value)) {
     response = NextResponse.next();
-  } else if (
-    path.startsWith("/api/") ||
-    path.startsWith("/media/") ||
-    path.startsWith("/assets/") ||
-    path.startsWith("/fonts/") ||
-    path.startsWith("/_next/image")
-  ) {
+  } else if (api) {
     response = NextResponse.json(
-      { error: "Enter the website access code to continue." },
+      { error: "Please sign in to the editor." },
       { status: 401 },
     );
   } else {

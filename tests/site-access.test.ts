@@ -1,3 +1,4 @@
+import { createHmac } from "node:crypto";
 import { before, test } from "node:test";
 import assert from "node:assert/strict";
 import { mkdtemp } from "node:fs/promises";
@@ -28,10 +29,18 @@ before(async () => {
   await ensureSeed();
 });
 
-test("preview sessions reject tampering, expiry, PIN rotation and disabled staging", () => {
+test("admin sessions reject tampering, expiry, PIN rotation and disabled staging", () => {
   const now = Date.now();
   const token = createAccessSession(now);
   assert.equal(validAccessSession(token, now), true);
+  const oldKey = createHmac("sha256", process.env.SITE_ACCESS_SECRET!)
+    .update(process.env.SITE_ACCESS_PIN!)
+    .digest();
+  const payload = token.split(".").slice(0, 3).join(".");
+  const oldSignature = createHmac("sha256", oldKey)
+    .update(payload)
+    .digest("hex");
+  assert.equal(validAccessSession(payload + "." + oldSignature, now), false);
   assert.equal(validAccessSession(token + "x", now), false);
   assert.equal(validAccessSession(token.replace(/^1\./, "2."), now), false);
   assert.equal(validAccessSession(token, now + ACCESS_SECONDS * 1000), false);

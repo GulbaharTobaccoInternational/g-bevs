@@ -15,6 +15,7 @@ import { fonts, listDocuments, getDocument } from "./service";
 import { recordManualTextChanges } from "./translation-metadata";
 import {
   applyVisual,
+  editable,
   readVisual,
   visualEditSchema,
   type Edition,
@@ -24,7 +25,7 @@ function mayPublish(user: User, doc: Document) {
   if (!user.active) return false;
   if (activeDocument(doc.id)) return permitted(user, doc, "publish");
   return (
-    ["settings", "navigation", "home"].includes(doc.id) &&
+    doc.id === "home" &&
     (user.role === "administrator" ||
       (user.id === "internal-brand-preview" && user.role === "publisher"))
   );
@@ -34,9 +35,7 @@ function mayPublish(user: User, doc: Document) {
 // private draft text, account details, or activity logs to this interface.
 export async function visualSnapshot(user: User) {
   const all = await listDocuments();
-  const documents = all.filter(
-    (d) => mayPublish(user, d) && !["navigation", "settings"].includes(d.id),
-  );
+  const documents = all.filter((d) => mayPublish(user, d));
   const ids = [
     ...new Set([
       "settings",
@@ -58,7 +57,6 @@ export async function visualSnapshot(user: User) {
     documents,
     editions,
     fonts: await fonts(),
-    shared: all.some((d) => d.id === "navigation" && mayPublish(user, d)),
   };
 }
 export type VisualSnapshot = Awaited<ReturnType<typeof visualSnapshot>>;
@@ -68,12 +66,8 @@ export async function publishText(user: User, raw: unknown) {
   const { id, locale, version, section, field, value, typography } = edit;
   const denied = () =>
     new HttpError(403, "Only displayed website text can be edited.");
-  if (!mayPublish(user, await getDocument(id))) throw denied();
-  if (
-    (field === "email" && !/^[^\s@?]+@[^\s@?]+\.[^\s@?]+$/.test(value)) ||
-    (field === "phone" && !/^[+0-9 ()-]{5,36}$/.test(value))
-  )
-    throw new HttpError(400, "Invalid contact.");
+  if (!editable(edit) || !mayPublish(user, await getDocument(id)))
+    throw denied();
   if (
     typography.font &&
     !(await fonts()).some(

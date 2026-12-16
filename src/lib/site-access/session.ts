@@ -5,7 +5,7 @@ import {
   timingSafeEqual,
 } from "node:crypto";
 
-export const ACCESS_COOKIE = "g-bevs-preview";
+export const ACCESS_COOKIE = "g-bevs-admin";
 export const ACCESS_SECONDS = 7 * 24 * 60 * 60;
 export const sharedAccessEnabled = () =>
   process.env.STAGING_SHARED_ACCESS === "true";
@@ -15,7 +15,8 @@ function signingKey() {
   const secret = process.env.SITE_ACCESS_SECRET;
   if (!pin || !secret || secret.length < 32)
     throw new Error("Shared preview access is not configured.");
-  return createHmac("sha256", secret).update(pin).digest();
+  // A former public visitor's signed preview cookie must never grant editor access.
+  return createHmac("sha256", secret).update("admin:v1:").update(pin).digest();
 }
 
 export function matchesAccessPin(value: string) {

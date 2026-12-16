@@ -44,7 +44,7 @@ export function AccessForm({ next }: { next: string }) {
         autoFocus
       />
       <button type="submit" disabled={busy || !pin}>
-        {busy ? "Opening preview…" : "Continue"}
+        {busy ? "Opening editor…" : "Continue"}
       </button>
       <p id="preview-access-error" role="alert">
         {error}

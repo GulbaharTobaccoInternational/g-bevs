@@ -462,6 +462,22 @@
     padding-block: 12px;
   }
 }
+/* In landscape a soft keyboard can leave only a few lines of space.
+   Keep the text field and both actions reachable without moving the page. */
+@media (max-height: 480px) {
+  .ve-card {
+    --inset: 6px;
+    --pad: 14px;
+  }
+  .ve-body,
+  .ve-bottom {
+    padding-block: 8px;
+  }
+  .ve-card textarea {
+    margin-block: 8px;
+    height: 70px;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   .visual-editor *,
   .ve-overlay button {

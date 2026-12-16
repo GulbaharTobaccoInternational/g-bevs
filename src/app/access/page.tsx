@@ -11,7 +11,7 @@ import "./access.css";
 
 export const dynamic = "force-dynamic";
 export const metadata = {
-  title: "G-Bevs — Internal Preview",
+  title: "G-Bevs — Website Editor",
   robots: { index: false, follow: false },
 };
 export default async function Access({
@@ -19,7 +19,14 @@ export default async function Access({
 }: {
   searchParams: Promise<{ next?: string }>;
 }) {
-  const next = safeReturnPath((await searchParams).next);
+  const next = safeReturnPath((await searchParams).next ?? "/admin");
+  const url = new URL(next, "https://local.invalid");
+  if (
+    url.pathname !== "/admin" &&
+    !url.pathname.startsWith("/admin/") &&
+    url.searchParams.get("preview") !== "1"
+  )
+    redirect(next);
   if (
     !sharedAccessEnabled() ||
     validAccessSession((await cookies()).get(ACCESS_COOKIE)?.value)
@@ -31,8 +38,8 @@ export default async function Access({
         <div className="preview-access-mark" aria-hidden="true">
           G
         </div>
-        <p className="preview-access-eyebrow">PRIVATE PRESENTATION</p>
-        <h1>G-Bevs — Internal Preview</h1>
+        <p className="preview-access-eyebrow">ADMIN ACCESS</p>
+        <h1>G-Bevs — Website Editor</h1>
         <p>Enter your access code to continue.</p>
         <AccessForm next={next} />
       </section>

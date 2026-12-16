@@ -80,6 +80,19 @@ test("visual editing grants no media, layout, link, settings or account access",
     { editions } = await visualSnapshot(actor);
   for (const [id, section, field] of [
     ["navigation", "main", "href"],
+    ["navigation", "sippy", "presentation"],
+    ["navigation", "main", "label"],
+    ["navigation", "labels", "products"],
+    ["settings", "identity", "email"],
+    ["settings", "identity", "phone"],
+    ["settings", "identity", "copyright"],
+    ["milano-home", "motion", "backToTop"],
+    ["milano-home", "classic", "eyebrow"],
+    ["milano-home", "classic", "cta"],
+    ["chillup-home", "pure", "subtitle"],
+    ["orange-nectar", "hero", "footerTitle"],
+    ["orange-nectar", "hero", "flavour"],
+    ["orange-nectar", "hero", "product"],
     ["settings", "fonts", "english"],
     ["orange-nectar", "refreshment", "editorNote"],
     ["sippy-home", "intro", "href"],
@@ -122,42 +135,38 @@ test("visual editing grants no media, layout, link, settings or account access",
   await assert.rejects(
     publishText(actor, { ...edit, typography: { font: "unknown" } }),
   );
-  await publishText(actor, edit);
-  assert.equal(
-    (await getPublished("navigation", "en"))!.content.sections.find(
-      (s) => s.id === "labels",
-    )!.fields.products,
-    "Explore",
-  );
+  await assert.rejects(publishText({ ...actor, role: "administrator" }, edit), {
+    status: 403,
+  });
 });
 
-test("brand language captions publish by locale without changing group navigation or other revisions", async () => {
+test("language captions and their typography are read-only in every locale", async () => {
   const actor = await stagingPublisher();
-  const get = async (locale: "en" | "fa-AF" | "ps-AF") =>
-    (await getPublished("navigation", locale))!;
-  const en = await get("en"),
-    ps = await get("ps-AF"),
-    dari = await get("fa-AF");
-  const labels = dari.content.sections.find((s) => s.id === "labels")!;
-  const draft = await getDraft("navigation", "fa-AF");
-  const edit = {
-    id: "navigation",
-    section: "labels",
-    field: "switchDari",
-    locale: "fa-AF",
-    version: draft.version,
-    value: "دری",
-    typography: { weight: 700, align: "center", size: 14, lineHeight: 1.3 },
-  };
-  await publishText(actor, edit);
-  labels.fields.switchDari = edit.value;
-  labels.elementTypography.switchDari = { ...edit.typography, align: "center" };
-  assert.deepEqual((await get("fa-AF")).content, dari.content);
-  assert.deepEqual(await get("ps-AF"), ps);
-  assert.deepEqual(await get("en"), en);
-  const next = await getDraft("navigation", "fa-AF");
-  await assert.rejects(
-    publishText(actor, { ...edit, version: next.version, field: "switchUrl" }),
-    { status: 403 },
-  );
+  for (const locale of ["en", "fa-AF", "ps-AF"] as const) {
+    const before = await getPublished("navigation", locale);
+    const draft = await getDraft("navigation", locale);
+    for (const field of [
+      "english",
+      "dari",
+      "pashto",
+      "switchEnglish",
+      "switchDari",
+      "switchPashto",
+    ]) {
+      await assert.rejects(
+        publishText(actor, {
+          id: "navigation",
+          section: "labels",
+          field,
+          locale,
+          version: draft.version,
+          value: "Blocked",
+          typography: { weight: 700, size: 14 },
+        }),
+        { status: 403 },
+      );
+    }
+    assert.deepEqual(await getPublished("navigation", locale), before);
+    assert.deepEqual(await getDraft("navigation", locale), draft);
+  }
 });
