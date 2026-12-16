@@ -30,12 +30,17 @@ function markers(
     size = Math.min(34, Math.round(23 / scale)),
     result: Point[] = [];
   const width = doc.documentElement.clientWidth;
-  const seen = new Set<string>();
+
+  const menu = root.querySelector<HTMLElement>(
+    ".menu.is-open .menu-items, #brand-menu",
+  );
+  const menuBox = menu?.getBoundingClientRect();
   const boxes = Array.from(
     root.querySelectorAll<HTMLElement>("[data-content]"),
   ).flatMap((node) => {
     if (
       !node.textContent ||
+      node.closest("[inert]") ||
       !node.checkVisibility({ visibilityProperty: true, opacityProperty: true })
     )
       return [];
@@ -44,11 +49,36 @@ function markers(
     const box = range.getBoundingClientRect();
     if (!box.width || !box.height || box.right < 0 || box.left >= width)
       return [];
+    if (
+      menuBox &&
+      !menu?.contains(node) &&
+      (node.closest(".site-languages") ||
+        (box.top < menuBox.bottom &&
+          box.bottom > menuBox.top &&
+          box.right > menuBox.left &&
+          box.left < menuBox.right))
+    )
+      return [];
     return [{ node, box, lines: Array.from(range.getClientRects()) }];
   });
   const obstacles = boxes.flatMap(({ node, lines }) =>
     node.closest(".reference-marquee") ? [] : lines,
   );
+  // Preserve the main tap target of each link, including block links whose
+  // clickable area is much wider than the label in the RTL footer.
+  for (const link of root.querySelectorAll("a,button")) {
+    if (link.closest("[inert]")) continue;
+    const rect = link.getBoundingClientRect();
+    if (rect.width && rect.height)
+      obstacles.push(
+        new DOMRect(
+          rect.x + rect.width / 2 - 7,
+          rect.y + rect.height / 2 - 7,
+          14,
+          14,
+        ),
+      );
+  }
   for (const { node, box } of boxes) {
     const [section, field] = node.dataset.content!.split(".");
     const source = node.dataset.source || id;
@@ -57,8 +87,9 @@ function markers(
       (!shared && ["navigation", "settings"].includes(source))
     )
       continue;
-    const key = source + "." + section + "." + field;
-    if (seen.has(key)) continue;
+    // Marquee copies are a single moving label. Menus and footers, on
+    // the other hand, must each have a pencil even when they share text.
+    if (field === "flavour" && result.some((p) => p.field === field)) continue;
     const rtl = win.getComputedStyle(node).direction === "rtl";
     // Anchor to the actual line of type, even when its font has tall
     // ascenders. Try the other edge if this one covers adjacent words.
@@ -73,6 +104,8 @@ function markers(
       middle,
       box.top,
       box.bottom - size,
+      middle + size * 0.6,
+      middle - size * 0.6,
       box.top - size - 3,
       box.bottom + 3,
     ].flatMap((top) =>
@@ -81,6 +114,30 @@ function markers(
         y: Math.max(1, win.scrollY + top),
       })),
     );
+    for (const side of sides) {
+      const x = side + (side > box.left ? size : -size);
+      if (x > 0 && x + size < width)
+        candidates.push({ x, y: Math.max(1, win.scrollY + middle) });
+    }
+    // Tight multi-column lists may not have an empty gutter on either
+    // side. The space above or below the line is a better fallback.
+    for (const y of [box.bottom + 3, box.top - size - 3]) {
+      for (const x of [
+        rtl ? box.left : box.right - size,
+        (box.left + box.right - size) / 2,
+        rtl ? box.right - size : box.left,
+      ]) {
+        candidates.push({
+          x: Math.min(width - size - 2, Math.max(2, x)),
+          y: Math.max(1, win.scrollY + y),
+        });
+      }
+    }
+    if (node.closest(".site-languages")) {
+      const link = node.closest("a")!.getBoundingClientRect();
+      const x = (link.left + link.right - size) / 2;
+      candidates.unshift({ x, y: win.scrollY + link.bottom + 3 });
+    }
     const free = ({ x, y }: { x: number; y: number }) =>
       !result.some(
         (p) => Math.abs(x - p.x) < size + 1 && Math.abs(y - p.y) < size + 1,
@@ -99,7 +156,6 @@ function markers(
       candidates.find(free) ??
       candidates[0];
     result.push({ id: source, section, field, node, x, y, size });
-    seen.add(key);
   }
   return result;
 }
@@ -114,6 +170,7 @@ function Overlay({
   const [dots, setDots] = useState<Point[]>([]);
   const t = editorStrings[data.locale];
   useLayoutEffect(() => {
+    if (editing) return;
     const doc = root.ownerDocument,
       win = doc.defaultView!;
     let frame = 0;
@@ -131,7 +188,7 @@ function Overlay({
       childList: true,
       characterData: true,
       attributes: true,
-      attributeFilter: ["class", "aria-expanded"],
+      attributeFilter: ["class", "aria-expanded", "inert"],
     });
     resize.observe(root);
     doc.fonts.addEventListener("loadingdone", schedule);
@@ -150,13 +207,13 @@ function Overlay({
       root.removeEventListener("animationend", schedule);
       win.removeEventListener("resize", schedule);
     };
-  }, [root, data, shared, scale]);
+  }, [root, data, shared, scale, editing]);
   return (
     <div className="ve-overlay" hidden={editing}>
-      {dots.map((p) => (
+      {dots.map((p, i) => (
         <button
           type="button"
-          key={p.id + p.section + p.field}
+          key={p.id + p.section + p.field + i}
           data-pencil={p.section + "." + p.field}
           data-document={p.id}
           aria-label={t.edit + " — " + p.node.textContent}
@@ -180,13 +237,16 @@ function Overlay({
   );
 }
 export function VisualPreview(
-  props: Props & { navigate: (path: string) => void },
+  props: Props & {
+    navigate: (path: string) => void;
+    hideTools: (hidden: boolean) => void;
+  },
 ) {
   const container = useRef<HTMLDivElement>(null),
     frame = useRef<HTMLIFrameElement>(null);
   const [root, setRoot] = useState<HTMLElement | null>(null);
   const [area, setArea] = useState({ width: 1200, height: 800 });
-  const { data, mobile, navigate } = props;
+  const { data, mobile, navigate, hideTools } = props;
   useEffect(() => {
     const el = frame.current!,
       box = container.current!;
@@ -207,7 +267,10 @@ export function VisualPreview(
       el.removeEventListener("gbevs-preview-ready", connect);
     };
   }, []);
-  const width = mobile ? 390 : Math.max(1200, area.width),
+  // Use the actual viewport on every device. Only simulate a different
+  // width when the editor explicitly requests the other device class.
+  const narrow = area.width <= 700;
+  const width = mobile === narrow ? area.width : mobile ? 390 : 1200,
     scale = Math.min(1, area.width / width);
   const page = data.document.id + "-" + data.locale;
   useLayoutEffect(() => {
@@ -218,12 +281,25 @@ export function VisualPreview(
     doc.defaultView?.scrollTo({ top: 0, behavior: "instant" });
   }, [root, page]);
   useEffect(() => {
+    if (!root?.ownerDocument.defaultView || props.editing) return;
+    const win = root.ownerDocument.defaultView;
+    let last = win.scrollY;
+    function scroll() {
+      const y = win.scrollY;
+      if (y < 8 || y < last - 8) hideTools(false);
+      else if (y > 85 && y > last + 8) hideTools(true);
+      else return;
+      last = y;
+    }
+    win.addEventListener("scroll", scroll, { passive: true });
+    return () => win.removeEventListener("scroll", scroll);
+  }, [root, hideTools, props.editing, page]);
+  useEffect(() => {
     if (!root) return;
     const click = (e: MouseEvent) => {
       const a = (e.target as Element).closest("a");
       if (!a) return;
       e.preventDefault();
-      e.stopPropagation();
       if (props.editing) return;
       const href = a.getAttribute("href") || "";
       if (href.startsWith("#"))
@@ -249,7 +325,7 @@ export function VisualPreview(
       {root && createPortal(<PublicRenderer key={page} data={data} />, root)}
       {root &&
         createPortal(
-          <Overlay {...props} root={root} scale={scale} />,
+          <Overlay key={page} {...props} root={root} scale={scale} />,
           root.ownerDocument.body,
         )}
     </div>

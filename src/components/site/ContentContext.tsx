@@ -1,4 +1,5 @@
 "use client";
+import { languageCaptions } from "@/lib/cms/visual-fields";
 import {
   createContext,
   useContext,
@@ -27,6 +28,19 @@ export type SiteData = {
   preview?: boolean;
 };
 const Context = createContext<SiteData | null>(null);
+export function UploadedFonts({ fonts }: { fonts: Font[] }) {
+  return (
+    <style>
+      {fonts
+        .filter((f) => f.src.startsWith("/media/"))
+        .map(
+          (f) =>
+            `@font-face{font-family:"${f.family}";src:url("${f.src}") format("woff2");font-display:swap;}`,
+        )
+        .join("\n")}
+    </style>
+  );
+}
 export function ContentProvider({
   data,
   children,
@@ -36,15 +50,7 @@ export function ContentProvider({
 }) {
   return (
     <Context.Provider value={data}>
-      <style>
-        {data.fonts
-          .filter((f) => f.src.startsWith("/media/"))
-          .map(
-            (f) =>
-              `@font-face{font-family:"${f.family}";src:url("${f.src}") format("woff2");font-display:swap;}`,
-          )
-          .join("\n")}
-      </style>
+      <UploadedFonts fonts={data.fonts} />
       {children}
     </Context.Provider>
   );
@@ -224,29 +230,42 @@ export function LanguageLinks({
   fixedLabels = false,
 }: { fixedLabels?: boolean } = {}) {
   const d = useSite();
-  const labels =
-    d.navigation.sections.find((s) => s.id === "labels")?.fields || {};
+  const section = d.navigation.sections.find((s) => s.id === "labels");
+  const labels = section?.fields || {};
   return (
     <nav className="site-languages" aria-label={labels.language || "Language"}>
-      {(["en", "fa-AF", "ps-AF"] as Locale[]).map((l, i) => (
-        <a
-          key={l}
-          href={publicPath(d.document, l)}
-          aria-current={l === d.requestedLocale ? "page" : undefined}
-          lang={l}
-        >
-          {fixedLabels ? (
-            ["English", "Dari", "Pashto"][i]
-          ) : (
-            <SharedCopy
-              source="navigation"
-              section="labels"
-              field={["english", "dari", "pashto"][i]}
-              fallback={["English", "Dari", "Pashto"][i]}
-            />
-          )}
-        </a>
-      ))}
+      {(["en", "fa-AF", "ps-AF"] as Locale[]).map((l, i) => {
+        const caption = ["switchEnglish", "switchDari", "switchPashto"][i];
+        return (
+          <a
+            key={l}
+            href={publicPath(d.document, l)}
+            aria-current={l === d.requestedLocale ? "page" : undefined}
+            lang={l}
+            data-source={fixedLabels ? "navigation" : undefined}
+            data-content={fixedLabels ? "labels." + caption : undefined}
+            style={
+              fixedLabels
+                ? typographyStyle(
+                    section?.elementTypography[caption] ?? {},
+                    d.fonts,
+                  )
+                : undefined
+            }
+          >
+            {fixedLabels ? (
+              labels[caption] || languageCaptions[caption]
+            ) : (
+              <SharedCopy
+                source="navigation"
+                section="labels"
+                field={["english", "dari", "pashto"][i]}
+                fallback={["English", "Dari", "Pashto"][i]}
+              />
+            )}
+          </a>
+        );
+      })}
     </nav>
   );
 }

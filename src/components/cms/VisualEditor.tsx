@@ -1,6 +1,11 @@
 "use client";
 import { useEffect, useMemo, useState, useRef } from "react";
-import { publicPath, type Locale, type Typography } from "@/lib/cms/model";
+import {
+  locales,
+  publicPath,
+  type Locale,
+  type Typography,
+} from "@/lib/cms/model";
 import {
   applyVisual,
   readVisual,
@@ -9,12 +14,12 @@ import {
 import type { VisualSnapshot } from "@/lib/cms/visual-service";
 import { sippyProductOrder } from "@/lib/sippy-catalog";
 import { VisualPreview, type Point } from "./VisualPreview";
+import { TextPopup } from "./TextPopup";
 import { editorStrings } from "./editor-strings";
 
-type Selection = {
+export type Selection = {
   point: Point;
   edit: VisualEdit;
-  size: number;
   height: number;
   width: number;
   above: boolean;
@@ -26,10 +31,9 @@ const languages: Record<Locale, string> = {
   "ps-AF": "پښتو",
 };
 const brands: Record<string, string> = {
-  home: "G-Bevs",
   "sippy-home": "Sippy",
-  "milano-home": "Milano",
   "chillup-home": "Chillup",
+  "milano-home": "Milano",
 };
 function bounds(el: HTMLElement) {
   const range = el.ownerDocument.createRange();
@@ -78,14 +82,30 @@ function tooLarge({
   );
 }
 
-export function VisualEditor({ initial }: { initial: VisualSnapshot }) {
+function locate(documents: VisualSnapshot["documents"], path?: string | null) {
+  for (const locale of locales) {
+    const doc = documents.find((d) => publicPath(d, locale) === path);
+    if (doc) return { id: doc.id, locale };
+  }
+  return {
+    id: documents.find((d) => d.id === "sippy-home")?.id || documents[0]?.id,
+    locale: "en" as Locale,
+  };
+}
+export function VisualEditor({
+  initial,
+  initialPath,
+}: {
+  initial: VisualSnapshot;
+  initialPath?: string;
+}) {
   const { documents, fonts, shared } = initial;
   const [editions, setEditions] = useState(initial.editions);
-  const [id, setId] = useState(
-    documents.find((d) => d.id === "sippy-home")?.id || documents[0]?.id,
+  const [{ id, locale }, setLocation] = useState(() =>
+    locate(documents, initialPath),
   );
-  const [locale, setLocale] = useState<Locale>("en"),
-    [mobile, setMobile] = useState(false);
+  const [mobile, setMobile] = useState(false);
+  const [hidden, hideTools] = useState(false);
   const [selection, select] = useState<Selection | null>(null);
   const [saving, setSaving] = useState(false),
     [message, notify] = useState(""),
@@ -96,8 +116,22 @@ export function VisualEditor({ initial }: { initial: VisualSnapshot }) {
   const doc = documents.find((d) => d.id === id);
   const brand = doc?.brand ? doc.brand + "-home" : "home";
   useEffect(() => {
-    setMobile(window.matchMedia("(max-width: 700px)").matches);
+    const small = window.matchMedia("(max-width: 700px)");
+    const matchScreen = () => setMobile(small.matches);
+    matchScreen();
+    small.addEventListener("change", matchScreen);
+    return () => small.removeEventListener("change", matchScreen);
   }, []);
+  useEffect(() => {
+    const back = () => {
+      select(null);
+      setLocation(
+        locate(documents, new URL(location.href).searchParams.get("path")),
+      );
+    };
+    window.addEventListener("popstate", back);
+    return () => window.removeEventListener("popstate", back);
+  }, [documents]);
   useEffect(() => {
     if (!message) return;
     const timer = setTimeout(() => notify(""), 3200);
@@ -150,17 +184,14 @@ export function VisualEditor({ initial }: { initial: VisualSnapshot }) {
     if (!edit) return;
     const win = node.ownerDocument.defaultView!,
       rect = bounds(node);
-    // Derive the safe range from the design, not the last saved override.
-    const custom = node.style.fontSize;
-    node.style.fontSize = "";
-    const size = Math.round(parseFloat(win.getComputedStyle(node).fontSize));
-    node.style.fontSize = custom;
     notify("");
     setError("");
     // On a phone keep the selected line in the open area opposite
     // the dialog, even when the typography controls expand.
     const above = rect.top + rect.height / 2 > win.innerHeight / 2;
-    if (window.innerWidth <= 700 || mobile) {
+    const left = rect.left + rect.width / 2 > win.innerWidth / 2;
+    const sideRoom = left ? rect.left : win.innerWidth - rect.right;
+    if (window.innerWidth <= 700 || mobile || sideRoom < 440) {
       win.scrollBy({
         top:
           rect.top + rect.height / 2 - win.innerHeight * (above ? 0.85 : 0.15),
@@ -171,22 +202,25 @@ export function VisualEditor({ initial }: { initial: VisualSnapshot }) {
     select({
       point,
       edit,
-      size,
       width: rect.width,
       height: rect.height,
       above,
-      left: rect.left > win.innerWidth / 2,
+      left,
     });
   }
   function navigate(path: string) {
-    for (const l of Object.keys(languages) as Locale[]) {
-      const d = documents.find((d) => publicPath(d, l) === path);
-      if (d) {
-        setLocale(l);
-        setId(d.id);
-        return;
-      }
-    }
+    const next = locate(documents, path);
+    if (
+      !documents.some(
+        (d) => d.id === next.id && publicPath(d, next.locale) === path,
+      )
+    )
+      return;
+    if (next.id === id && next.locale === locale) return;
+    window.history.pushState(null, "", "/admin?path=" + path);
+    setLocation(next);
+    hideTools(false);
+    notify("");
   }
   function change(update: Partial<VisualEdit>) {
     setError("");
@@ -196,7 +230,7 @@ export function VisualEditor({ initial }: { initial: VisualSnapshot }) {
     change({ typography: { ...edit?.typography, ...patch } });
   }
   async function update() {
-    if (!selection || !edit || busy.current) return;
+    if (!selection || !edit || busy.current) return false;
     setError("");
     busy.current = true;
     setSaving(true);
@@ -205,7 +239,7 @@ export function VisualEditor({ initial }: { initial: VisualSnapshot }) {
       const change = { ...edit, value: edit.value.trim() };
       if (!change.value || tooLarge(selection)) {
         setError(t.fit);
-        return;
+        return false;
       }
       const response = await fetch("/api/cms", {
         method: "POST",
@@ -221,7 +255,7 @@ export function VisualEditor({ initial }: { initial: VisualSnapshot }) {
               ? t.access
               : t.error,
         );
-        return;
+        return false;
       }
       const result = await response.json();
       if (!Number.isInteger(result.version)) throw Error();
@@ -236,38 +270,38 @@ export function VisualEditor({ initial }: { initial: VisualSnapshot }) {
             : e,
         ),
       );
-      select(null);
       notify(t.saved);
+      return true;
     } catch {
       setError(t.error);
+      return false;
     } finally {
       busy.current = false;
       setSaving(false);
     }
   }
-  const ty = edit?.typography;
-  const baseSize = selection?.size ?? 16;
-  const sizes = Array.from({ length: 29 }, (_, i) => baseSize + i - 14).filter(
-    (n) =>
-      n >= 12 &&
-      n <= 140 &&
-      n >= baseSize * 0.8 &&
-      n <= Math.max(baseSize * 1.1, baseSize + 2),
-  );
   return (
     <main
       className="visual-editor"
       lang={locale}
       dir={locale === "en" ? "ltr" : "rtl"}
+      data-hidden={hidden}
     >
-      <header className="ve-tools">
+      <header className="ve-tools" onFocus={() => hideTools(false)}>
         <select
           className="ve-brand"
           aria-label={t.brand}
           value={brand}
-          disabled={!!edit}
-          onChange={(e) => setId(e.target.value)}
+          onChange={(e) => {
+            const d = documents.find((p) => p.id === e.target.value);
+            if (d) navigate(publicPath(d, locale));
+          }}
         >
+          {brand === "home" && (
+            <option disabled value="home">
+              G-Bevs
+            </option>
+          )}
           {Object.entries(brands)
             .filter(([key]) => documents.some((d) => d.id === key))
             .map(([key, label]) => (
@@ -277,25 +311,10 @@ export function VisualEditor({ initial }: { initial: VisualSnapshot }) {
             ))}
         </select>
         <select
-          className="ve-page"
-          aria-label={t.page}
-          disabled={!!edit || !data.products.length}
-          value={id}
-          onChange={(e) => setId(e.target.value)}
-        >
-          <option value={brand}>{t.home}</option>
-          {data.products.map((p) => (
-            <option key={p.document.id} value={p.document.id}>
-              {p.content.title}
-            </option>
-          ))}
-        </select>
-        <select
           className="ve-language"
           aria-label={t.language}
-          disabled={!!edit}
           value={locale}
-          onChange={(e) => setLocale(e.target.value as Locale)}
+          onChange={(e) => navigate(publicPath(doc, e.target.value as Locale))}
         >
           {Object.entries(languages).map(([code, name]) => (
             <option key={code} value={code}>
@@ -308,7 +327,6 @@ export function VisualEditor({ initial }: { initial: VisualSnapshot }) {
             <button
               key={String(m)}
               aria-pressed={mobile === m}
-              disabled={!!edit}
               title={m ? t.mobile : t.desktop}
               aria-label={m ? t.mobile : t.desktop}
               onClick={() => setMobile(m)}
@@ -338,10 +356,21 @@ export function VisualEditor({ initial }: { initial: VisualSnapshot }) {
         <a
           className="ve-view"
           href={publicPath(doc, locale)}
-          target="_blank"
-          rel="noopener"
+          aria-label={t.exit}
+          title={t.exit}
         >
-          {t.view} <span aria-hidden="true">↗</span>
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="1.8"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M10 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h5M15 7l5 5-5 5M20 12H8" />
+          </svg>
+          <span>{t.exit}</span>
         </a>
       </header>
       <VisualPreview
@@ -351,148 +380,24 @@ export function VisualEditor({ initial }: { initial: VisualSnapshot }) {
         onEdit={open}
         editing={!!edit}
         navigate={navigate}
+        hideTools={hideTools}
       />
       {message && (
         <div role="status" className="ve-message">
           ✓ {message}
         </div>
       )}
-      {selection && edit && ty && (
-        <form
-          role="dialog"
-          aria-label={t.edit}
-          className="ve-card"
-          data-above={selection.above}
-          data-left={selection.left}
-          onKeyDown={(e) => {
-            if (e.key === "Escape" && !saving) select(null);
-          }}
-          onSubmit={(e) => {
-            e.preventDefault();
-            void update();
-          }}
-        >
-          <label className="ve-title" htmlFor="ve-value">
-            {t.edit}
-          </label>
-          <textarea
-            autoFocus
-            id="ve-value"
-            value={edit.value}
-            maxLength={edit.field === "footerTitle" ? 180 : 2000}
-            disabled={saving}
-            onChange={(e) => change({ value: e.target.value })}
-            rows={3}
-          />
-          <details>
-            <summary>{t.typography}</summary>
-            <fieldset disabled={saving}>
-              <label>
-                {t.font}
-                <select
-                  value={ty.font || ""}
-                  onChange={(e) => style({ font: e.target.value || undefined })}
-                >
-                  <option value="">{t.original}</option>
-                  {fonts
-                    .filter((f) => f.locales.includes(locale))
-                    .map((f) => (
-                      <option key={f.id} value={f.id}>
-                        {f.name}
-                      </option>
-                    ))}
-                </select>
-              </label>
-              <label>
-                {t.size}
-                <select
-                  value={ty.size || ""}
-                  onChange={(e) =>
-                    style({ size: Number(e.target.value) || undefined })
-                  }
-                >
-                  <option value="">{t.original}</option>
-                  {[...new Set([...sizes, ...(ty.size ? [ty.size] : [])])].map(
-                    (n) => (
-                      <option key={n} value={n}>
-                        {n} px
-                      </option>
-                    ),
-                  )}
-                </select>
-              </label>
-              <label>
-                {t.weight}
-                <select
-                  value={ty.weight || ""}
-                  onChange={(e) =>
-                    style({ weight: Number(e.target.value) || undefined })
-                  }
-                >
-                  <option value="">{t.original}</option>
-                  {[300, 400, 500, 600, 700, 800, 900].map((n) => (
-                    <option key={n}>{n}</option>
-                  ))}
-                </select>
-              </label>
-              <label>
-                {t.align}
-                <select
-                  value={ty.align || ""}
-                  onChange={(e) =>
-                    style({
-                      align: (e.target.value ||
-                        undefined) as Typography["align"],
-                    })
-                  }
-                >
-                  <option value="">{t.original}</option>
-                  {(["start", "center", "end"] as const).map((key) => (
-                    <option key={key} value={key}>
-                      {t[key]}
-                    </option>
-                  ))}
-                </select>
-              </label>
-              <label>
-                {t.height}
-                <select
-                  value={ty.lineHeight || ""}
-                  onChange={(e) =>
-                    style({ lineHeight: Number(e.target.value) || undefined })
-                  }
-                >
-                  <option value="">{t.original}</option>
-                  {[1.05, 1.1, 1.15, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8].map(
-                    (n) => (
-                      <option key={n}>{n}</option>
-                    ),
-                  )}
-                </select>
-              </label>
-              <button type="button" onClick={() => change({ typography: {} })}>
-                {t.reset}
-              </button>
-            </fieldset>
-          </details>
-          {error && <p role="alert">{error}</p>}
-          <div className="ve-actions">
-            <button
-              type="button"
-              disabled={saving}
-              onClick={() => select(null)}
-            >
-              {t.cancel}
-            </button>
-            <button
-              className="ve-save"
-              type="submit"
-              disabled={saving || !edit.value.trim()}
-            >
-              {saving ? t.saving : t.update}
-            </button>
-          </div>
-        </form>
+      {selection && edit && (
+        <TextPopup
+          selection={selection}
+          fonts={fonts}
+          saving={saving}
+          error={error}
+          change={change}
+          style={style}
+          update={update}
+          close={() => select(null)}
+        />
       )}
     </main>
   );

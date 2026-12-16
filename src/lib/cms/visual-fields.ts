@@ -33,6 +33,13 @@ export const topLabel = {
   "fa-AF": "بازگشت به بالا",
   "ps-AF": "بېرته پورته",
 };
+// Brand headers use the same three captions in every locale until an
+// editor changes a particular translation. Keep group navigation separate.
+export const languageCaptions: Record<string, string> = {
+  switchEnglish: "English",
+  switchDari: "Dari",
+  switchPashto: "Pashto",
+};
 export const menuLabel: Record<string, string> = {
   sippy: "Sippy Juices",
   milano: "Milano Energy Drink",
@@ -46,7 +53,8 @@ export function editable({ id, section: s, field: k }: TextTarget) {
     return s === "identity" && ["email", "phone", "copyright"].includes(k);
   if (id === "navigation")
     return s === "labels"
-      ? ["products", "english", "dari", "pashto"].includes(k)
+      ? ["products", "english", "dari", "pashto"].includes(k) ||
+          Object.hasOwn(languageCaptions, k)
       : ["sippy", "chillup", "milano", "main"].includes(s) &&
           (k === "label" || (s !== "main" && k === "presentation"));
   if (id === "home")
@@ -95,13 +103,17 @@ export function readVisual(edition: Edition, target: TextTarget) {
   if (!s?.visible || !editable(target) || target.id !== edition.id) return null;
   const key = target.field;
   const value =
-    key === "footerTitle"
-      ? edition.content.title
-      : key === "backToTop"
-        ? (s.fields[key] ?? topLabel[edition.locale])
-        : key === "presentation" && edition.locale === "en"
-          ? (s.fields[key] ?? menuLabel[s.id])
-          : s.fields[key];
+    target.id === "navigation" &&
+    target.section === "labels" &&
+    Object.hasOwn(languageCaptions, key)
+      ? s.fields[key] || languageCaptions[key]
+      : key === "footerTitle"
+        ? edition.content.title
+        : key === "backToTop"
+          ? (s.fields[key] ?? topLabel[edition.locale])
+          : key === "presentation" && edition.locale === "en"
+            ? (s.fields[key] ?? menuLabel[s.id])
+            : s.fields[key];
   if (!value || typeof value !== "string") return null;
   return {
     ...target,

@@ -31,7 +31,9 @@ export function SiteHeader({
         buttonRef.current?.focus();
       }
     };
+    const window = headerRef.current!.ownerDocument.defaultView!;
     const outside = (e: PointerEvent) => {
+      if ((e.target as Element).closest?.("[data-pencil]")) return;
       if (!headerRef.current?.contains(e.target as Node)) setOpen(false);
     };
     window.addEventListener("keydown", close);

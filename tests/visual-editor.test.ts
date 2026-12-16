@@ -130,3 +130,34 @@ test("visual editing grants no media, layout, link, settings or account access",
     "Explore",
   );
 });
+
+test("brand language captions publish by locale without changing group navigation or other revisions", async () => {
+  const actor = await stagingPublisher();
+  const get = async (locale: "en" | "fa-AF" | "ps-AF") =>
+    (await getPublished("navigation", locale))!;
+  const en = await get("en"),
+    ps = await get("ps-AF"),
+    dari = await get("fa-AF");
+  const labels = dari.content.sections.find((s) => s.id === "labels")!;
+  const draft = await getDraft("navigation", "fa-AF");
+  const edit = {
+    id: "navigation",
+    section: "labels",
+    field: "switchDari",
+    locale: "fa-AF",
+    version: draft.version,
+    value: "دری",
+    typography: { weight: 700, align: "center", size: 14, lineHeight: 1.3 },
+  };
+  await publishText(actor, edit);
+  labels.fields.switchDari = edit.value;
+  labels.elementTypography.switchDari = { ...edit.typography, align: "center" };
+  assert.deepEqual((await get("fa-AF")).content, dari.content);
+  assert.deepEqual(await get("ps-AF"), ps);
+  assert.deepEqual(await get("en"), en);
+  const next = await getDraft("navigation", "fa-AF");
+  await assert.rejects(
+    publishText(actor, { ...edit, version: next.version, field: "switchUrl" }),
+    { status: 403 },
+  );
+});

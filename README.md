@@ -1,6 +1,6 @@
-# G-Bevs website and Content Studio
+# G-Bevs website and visual editor
 
-The internal staging website presents [Sippy](https://g-bevs.vercel.app/en/sippy-home-english), [Milano](https://g-bevs.vercel.app/en/milano) and [Chillup](https://g-bevs.vercel.app/en/chillup) in English, Dari and Pashto. The site PIN also opens the [editor](https://g-bevs.vercel.app/admin). Choose a page and language, select the pencil beside the text, then use **Update** to publish that field. **Cancel** discards the preview. Optional typography controls are inside the dialog.
+The internal staging website presents [Sippy](https://g-bevs.vercel.app/en/sippy-home-english), [Milano](https://g-bevs.vercel.app/en/milano) and [Chillup](https://g-bevs.vercel.app/en/chillup) in English, Dari and Pashto. The site PIN also opens the [editor](https://g-bevs.vercel.app/admin). Choose a brand and language. Follow website links to the page, click the pencil beside the text and use **Update** to publish that field. **Cancel** discards the preview. Optional typography controls are inside the dialog.
 
 Use Node 24 and the existing GitHub `main` → Vercel `g-bevs` workflow. See [deployment instructions](docs/DEPLOYMENT.md), [Chillup reconstruction and review notes](docs/CHILLUP.md) and [Milano QA](docs/milano-2026/validation.md).
 
@@ -45,7 +45,7 @@ npm run cms:local  # generates private local-review credentials
 npm run cms:admin  # asks for your administrator email and password
 ```
 
-The second command also accepts `ADMIN_EMAIL` and `ADMIN_PASSWORD` from a secure environment. Interactive password input is visible in the terminal. Both commands refuse to create a second first administrator; additional accounts are managed in the CMS. `.env.local` is loaded by the setup scripts. Never commit `.data` or credentials.
+The second command also accepts `ADMIN_EMAIL` and `ADMIN_PASSWORD` from a secure environment. Interactive password input is visible in the terminal. Both commands refuse to create a second first administrator; account management is separate from the on-page editor. `.env.local` is loaded by the setup scripts. Never commit `.data` or credentials.
 
 ## Verify and run the production build locally
 
@@ -72,7 +72,7 @@ Contact, FAQ, terms, careers, offices, regulations, certifications and permissio
 
 ## Documentation
 
-- [Editor guide](docs/CONTENT-STUDIO.md): edit, translate, preview, upload, publish and restore.
+- [Editor guide](docs/CONTENT-STUDIO.md): edit website text, preview typography and publish individual changes.
 - [Architecture and deployment](docs/ARCHITECTURE.md): schema, security, storage, backup and production configuration.
 - [Current QA](docs/CMS-QA.md): executed checks and practical limits.
 - [Reconstruction map](docs/RECONSTRUCTION.md): editable artwork, exact residual limitations and asset provenance.

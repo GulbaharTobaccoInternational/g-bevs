@@ -124,18 +124,70 @@ try {
         );
     }
   }
-  // Re-enter the editor with warm resources to exercise an already-hydrated iframe.
+  // Use the same PIN session for on-page editing. Never publish test copy
+  // when checking a shared deployment.
+  const site = p.frameLocator(".ve-stage iframe"),
+    edits = [];
+  await ctx.route("**/api/cms", (route) => {
+    if (route.request().method() === "GET") return route.continue();
+    edits.push(route.request().method());
+    return route.abort();
+  });
   await p.goto(origin + "/admin");
-  await p.frameLocator("iframe").locator(".milano-new .m-hero").waitFor();
+  await site.locator(".sippy-page").waitFor();
+  assert.equal(await p.locator(".ve-tools select").count(), 2);
+  assert.equal(await p.locator(".cms-sidebar,.m-studio,.ve-page").count(), 0);
+  let checks = 0;
+  for (const width of [1440, 390]) {
+    await p.setViewportSize({ width, height: width === 390 ? 844 : 900 });
+    for (const [brand, selector, key] of [
+      ["sippy-home", ".sippy-page", "intro.button"],
+      ["chillup-home", ".chillup-stage", "moments.coolBody"],
+      ["milano-home", ".milano-new", "hero.heading"],
+    ]) {
+      await p.selectOption(".ve-brand", brand);
+      await site.locator(selector).waitFor();
+      for (const locale of languages) {
+        await p.selectOption(".ve-language", locale);
+        const root = site.locator('.website-backdrop[lang="' + locale + '"]');
+        await root.waitFor();
+        const field = root.locator('[data-content="' + key + '"]');
+        const original = await field.textContent();
+        await site.locator('[data-pencil="' + key + '"]').click();
+        const popup = p.getByRole("dialog");
+        await popup.waitFor();
+        assert.equal(await popup.locator("details[open]").count(), 0);
+        const input = popup.getByRole("textbox");
+        assert.equal(await input.inputValue(), original);
+        await input.fill(original + "!");
+        assert.equal(await field.textContent(), original + "!");
+        assert.equal(
+          await popup.locator(".ve-sample > div").textContent(),
+          original + "!",
+        );
+        await popup.locator("summary").click();
+        assert.equal(await popup.locator("fieldset select").count(), 5);
+        await popup.locator(".ve-actions button").first().click();
+        await popup.waitFor({ state: "detached" });
+        assert.equal(await field.textContent(), original);
+        await root.evaluate((n) =>
+          n.ownerDocument.defaultView.scrollTo({ top: 0, behavior: "instant" }),
+        );
+        checks++;
+      }
+    }
+  }
   await p.reload();
-  await p.frameLocator("iframe").locator(".milano-new .m-hero").waitFor();
-  await p
-    .getByRole("combobox", { name: "Brand", exact: true })
-    .selectOption("chillup");
-  await p.frameLocator("iframe").locator(".chillup-stage .c-hero").waitFor();
+  await site.locator('.website-backdrop[lang="ps-AF"] .milano-new').waitFor();
+  await p.locator(".ve-view").click();
+  await p.waitForURL(origin + "/ps-AF/milano");
+  assert.equal(await p.locator(".visual-editor,[data-pencil]").count(), 0);
+  assert.deepEqual(edits, []);
   assert.deepEqual(errors, []);
   console.log(
-    "30 multilingual Milano layouts, fixed artwork, image loads and both CMS previews passed.",
+    "30 Milano layouts and",
+    checks,
+    "on-page previews, cancellations, reload and exit passed.",
   );
 } finally {
   await browser.close();
