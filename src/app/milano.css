@@ -239,7 +239,13 @@
   object-fit: contain;
   max-width: 100%;
 }
+/* Keep the approved hero and Classic frames independent of render padding. */
+.milano-new :is(.m-hero-can, .m-classic-can) > img {
+  height: 100%;
+  object-fit: contain;
+}
 .milano-new .m-hero-can {
+  aspect-ratio: 388 / 770;
   width: 22.5cqw;
   margin-left: 6cqw;
   margin-top: 1.6cqw;
@@ -250,6 +256,7 @@
   padding-top: 6cqw;
 }
 .milano-new .m-classic-can {
+  aspect-ratio: 696 / 704;
   width: 42cqw;
   margin-left: 3cqw;
 }
@@ -784,17 +791,12 @@
         122.956 * var(--m-unit)
       );
   }
-  .milano-new .m-variant-classic .m-can {
-    width: calc(121.501 * var(--m-unit));
-  }
-  .milano-new .m-variant-green .m-can {
-    width: calc(122.956 * var(--m-unit));
+  .milano-new .m-variant .m-can {
+    width: calc(121.5 * var(--m-unit));
+    justify-self: center;
   }
   .milano-new .m-variant-copy {
     padding-top: calc(28.67 * var(--m-unit));
-  }
-  .milano-new .m-variant-green .m-variant-copy {
-    padding-top: calc(29.658 * var(--m-unit));
   }
   .milano-new .m-variant h3 {
     font-size: calc(35.4 * var(--m-unit));
@@ -942,33 +944,38 @@
   left: calc((var(--x) - var(--crop-x)) * var(--u));
   top: calc(var(--y) * var(--u));
   height: calc(var(--h) * var(--u));
-  transform: rotate(24.08357deg);
-  transform-origin: top left;
+}
+/* The render includes its tilt. Keep transparent corners from capturing
+   hover events intended for the neighbouring cans. */
+@media (hover: hover) and (pointer: fine) {
+  .milano-new .m-motion-can {
+    clip-path: polygon(53% -10%, 131% -10%, 49.4% 110%, -28.6% 110%);
+  }
 }
 .milano-new .m-motion-can:nth-child(1) {
-  --x: 534.126;
-  --y: 456.8922;
-  --h: 259.6;
+  --x: 439.5;
+  --y: 470;
+  --h: 253;
 }
 .milano-new .m-motion-can:nth-child(2) {
-  --x: 662.5173;
-  --y: 382.9177;
-  --h: 339.7621;
+  --x: 538.7;
+  --y: 400;
+  --h: 331;
 }
 .milano-new .m-motion-can:nth-child(3) {
-  --x: 834.2473;
-  --y: 291.8857;
-  --h: 439.6247;
+  --x: 674;
+  --y: 314;
+  --h: 428.5;
 }
 .milano-new .m-motion-can:nth-child(4) {
-  --x: 1035.5358;
-  --y: 192.7811;
-  --h: 543.3018;
+  --x: 837.5;
+  --y: 220;
+  --h: 530;
 }
 .milano-new .m-motion-can:nth-child(5) {
-  --x: 1251.3257;
-  --y: 84.8614;
-  --h: 655.8438;
+  --x: 1012;
+  --y: 118;
+  --h: 639.5;
 }
 @container (min-width:1101px) {
   .milano-new .m-section {
@@ -1011,9 +1018,6 @@
     top: auto;
     margin-top: calc(369.163 * var(--m-unit));
     padding-bottom: calc(36 * var(--m-unit));
-  }
-  .milano-new .m-variant-green {
-    margin-top: calc(368.175 * var(--m-unit));
   }
   .milano-new .m-variant-copy {
     min-width: 0;
@@ -1335,10 +1339,13 @@
   }
   .milano-new .m-variant-stage .m-can {
     position: absolute;
-    width: 26%;
+    /* Use one canvas for both uprights so fractional grid columns cannot
+       produce different heights or baselines. */
+    width: 8.55cqw;
     height: auto;
-    bottom: 21.14%;
-    left: 37%;
+    top: 15.33cqw;
+    left: 50%;
+    translate: -50% 0;
     margin: 0;
   }
   .milano-new .m-variant-copy {
@@ -1423,6 +1430,10 @@
   .milano-new .m-two-sides {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     padding-top: 24px;
+  }
+  .milano-new .m-variant-stage .m-can {
+    width: 12.95cqw;
+    top: 23.23cqw;
   }
   .milano-new .m-promo {
     grid-column: 1/-1;

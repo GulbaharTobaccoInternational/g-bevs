@@ -6,11 +6,24 @@ import { SharedCopy, typographyStyle, useSite } from "./ContentContext";
 import type { Section } from "@/lib/cms/model";
 
 const root = "/assets/milano-2026/";
-function Can({ name, className = "" }: { name: string; className?: string }) {
+const canArt = {
+  hero: "01_Classic_Gentle_Tilt.webp",
+  classic: "02_Classic_Dynamic_Diagonal.webp",
+  black: "03_Classic_Medium_Upright.webp",
+  green: "04_Green_Power_Upright.webp",
+} as const;
+
+function Can({
+  name,
+  className = "",
+}: {
+  name: keyof typeof canArt;
+  className?: string;
+}) {
   return (
     <span className={`m-can can-hover ${className}`}>
       <img
-        src={`${root}${name}-can.webp`}
+        src={root + canArt[name]}
         alt={
           name === "green"
             ? "Milano Green Power"
@@ -224,7 +237,7 @@ export function Milano() {
                   <span key={n} className="m-motion-can can-hover">
                     <img
                       draggable={false}
-                      src={`${root}motion-can.webp`}
+                      src={`${root}03_Classic_Medium_Tilt.webp`}
                       alt={n === 5 ? "Milano Classic Energy Drink" : ""}
                       aria-hidden={n !== 5}
                     />
