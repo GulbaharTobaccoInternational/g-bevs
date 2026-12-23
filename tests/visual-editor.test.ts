@@ -6,7 +6,7 @@ import path from "node:path";
 import { randomBytes } from "node:crypto";
 import { getPublished, saveDraft, getDraft } from "../src/lib/cms/service";
 import { ensureSeed } from "../src/lib/cms/seed";
-import { database } from "../src/lib/cms/db";
+import { database, connectionForEnvironment } from "../src/lib/cms/db";
 import {
   authenticator,
   signIn,
@@ -285,6 +285,18 @@ test("account controls end sessions, prevent role escalation and throttle failur
   await endSession(first.token);
   assert.equal(await sessionUser(first.token), null);
   const second = await signIn(cred, client);
+  const db = await database();
+  await db.query(
+    "UPDATE editorial_accounts SET valid_until=now()-interval '1 minute' WHERE user_id=$1",
+    [writer.id],
+  );
+  assert.equal(await sessionUser(second.token), null);
+  await assert.rejects(signIn(cred, client), { status: 401 });
+  await db.query(
+    "UPDATE editorial_accounts SET valid_until=NULL WHERE user_id=$1",
+    [writer.id],
+  );
+  assert.equal((await sessionUser(second.token))?.id, writer.id);
   await manage(gti, "suspend", writer.id);
   assert.equal(await sessionUser(second.token), null);
   await assert.rejects(signIn(cred, client), { status: 401 });
@@ -300,4 +312,29 @@ test("account controls end sessions, prevent role escalation and throttle failur
   for (let i = 0; i < 8; i++)
     await assert.rejects(signIn(cred, client), { status: 401 });
   await assert.rejects(signIn(cred, client), { status: 429 });
+});
+
+test("preview requires isolated credentials even when a production URL exists", () => {
+  const stage =
+    "postgresql://gbevs_preview@host/gbevs_stage?sslmode=verify-full";
+  const env = {
+    NODE_ENV: "test",
+    VERCEL_ENV: "preview",
+    DATABASE_URL: "postgresql://live/production",
+  } as const;
+  assert.throws(() => connectionForEnvironment(env));
+  assert.throws(() =>
+    connectionForEnvironment({
+      ...env,
+      GBEVS_STAGING_DATABASE_URL: env.DATABASE_URL,
+    }),
+  );
+  assert.equal(
+    connectionForEnvironment({ ...env, GBEVS_STAGING_DATABASE_URL: stage }),
+    stage,
+  );
+  assert.equal(
+    connectionForEnvironment({ ...env, VERCEL_ENV: "production" }),
+    env.DATABASE_URL,
+  );
 });

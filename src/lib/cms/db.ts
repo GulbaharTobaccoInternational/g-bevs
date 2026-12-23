@@ -12,12 +12,28 @@ export interface Database extends SQL {
   transaction<T>(fn: (tx: SQL) => Promise<T>): Promise<T>;
 }
 const globalDB = globalThis as unknown as { gBevsDatabase?: Promise<Database> };
+// Vercel previews must never inherit a production connection from an integration.
+export function connectionForEnvironment(env: NodeJS.ProcessEnv) {
+  if (env.VERCEL_ENV !== "preview") return env.DATABASE_URL;
+  const connection = env.GBEVS_STAGING_DATABASE_URL;
+  if (!connection) throw new Error("Missing isolated preview database.");
+  const url = new URL(connection);
+  if (
+    url.pathname !== "/gbevs_stage" ||
+    url.username !== "gbevs_preview" ||
+    url.searchParams.get("sslmode") !== "verify-full"
+  ) {
+    throw new Error("Invalid preview database configuration.");
+  }
+  return connection;
+}
 export function database(): Promise<Database> {
   return (globalDB.gBevsDatabase ??= (async () => {
     let db: Database;
-    if (process.env.DATABASE_URL) {
+    const connectionString = connectionForEnvironment(process.env);
+    if (connectionString) {
       const pool = new Pool({
-        connectionString: process.env.DATABASE_URL,
+        connectionString,
         max: 8,
       });
       db = {

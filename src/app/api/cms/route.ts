@@ -58,6 +58,7 @@ export async function GET(request: Request) {
   }
 }
 function notify() {
+  if (process.env.VERCEL_ENV === "preview") return;
   const key = process.env.RESEND_API_KEY,
     from = process.env.APPROVAL_FROM;
   const to = z

@@ -2,7 +2,13 @@
 
 Repository [GulbaharTobaccoInternational/g-bevs](https://github.com/GulbaharTobaccoInternational/g-bevs), Vercel project `g-bevs`, production branch `main`, Neon database `g-bevs-cms`. The previous deployment uses shared access. This branch retires that route and rejects legacy cookies.
 
-**Release gate** — Keep this checkpoint local until the deployment configuration is isolated and authorized GTI staff have verified their own access. Do not push into an automatic deployment while Preview and Production share credentials. Do not send accounts or links automatically.
+**Production gate** — Keep the public release in place until GTI has verified its access and explicitly approved the staging results. Do not promote the staging project to production. Do not send credentials or invitations automatically.
+
+## Protected staging
+
+The branch `feature/gti-approvals` disables automatic Vercel Git deployment via `vercel.json` because the original project's Preview environment inherits production variables. Push only the feature ref and deploy its reviewed commit explicitly to the separate protected `g-bevs-approvals-staging` project as Preview. Keep Vercel Authentication enabled. Never attach a live domain.
+
+Preview requires its own `GBEVS_STAGING_DATABASE_URL` using the dedicated `gbevs_preview` role, `gbevs_stage` database and verified TLS, plus a unique `CMS_MFA_KEY`. Both are Preview-only secrets. Email is disabled there. Apply migration 008 on the isolated target before using the editor. The temporary editor has an access deadline independent of invitation and session expiry. Use separate browser profiles for the two roles. Each browser must first pass Vercel Authentication.
 
 ## Prepare safely
 

@@ -7,6 +7,7 @@ CREATE TABLE IF NOT EXISTS editorial_accounts (
  version integer NOT NULL DEFAULT 1,
  parent text, changes jsonb NOT NULL DEFAULT '[]'
 );
+ALTER TABLE editorial_accounts ADD COLUMN IF NOT EXISTS valid_until timestamptz;
 CREATE TABLE IF NOT EXISTS review_requests (
  id text PRIMARY KEY, author text NOT NULL REFERENCES editorial_accounts(user_id),
  created timestamptz NOT NULL DEFAULT now(), changes jsonb NOT NULL CHECK(jsonb_array_length(changes)>0),

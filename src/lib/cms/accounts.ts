@@ -33,7 +33,7 @@ export const activation = z
   })
   .strict();
 const access =
-  "((u.role='administrator' AND a.mfa IS NOT NULL) OR (u.role='editor' AND a.mfa IS NULL)) AND u.active AND NOT a.revoked AND a.invitation IS NULL";
+  "((u.role='administrator' AND a.mfa IS NOT NULL) OR (u.role='editor' AND a.mfa IS NULL)) AND u.active AND NOT a.revoked AND a.invitation IS NULL AND (a.valid_until IS NULL OR a.valid_until > now())";
 const profile = "u.id,u.email,u.name,u.role,u.active,u.brands";
 const sessionKey = (token: string) => hashToken("editor:v2:" + token);
 export function requireGTI(u: User) {
@@ -232,7 +232,7 @@ export async function activate(raw: unknown, client: string) {
   if (
     !(
       await db.query(
-        "SELECT user_id FROM editorial_accounts WHERE invitation=$1 AND expires>now() AND NOT revoked",
+        "SELECT user_id FROM editorial_accounts WHERE invitation=$1 AND expires>now() AND NOT revoked AND (valid_until IS NULL OR valid_until>now())",
         [digest],
       )
     ).rows.length
@@ -242,7 +242,7 @@ export async function activate(raw: unknown, client: string) {
   await db.transaction(async (tx) => {
     const id = (
       await tx.query<{ user_id: string }>(
-        "UPDATE editorial_accounts SET invitation=NULL,expires=NULL WHERE invitation=$1 AND expires>now() AND NOT revoked RETURNING user_id",
+        "UPDATE editorial_accounts SET invitation=NULL,expires=NULL WHERE invitation=$1 AND expires>now() AND NOT revoked AND (valid_until IS NULL OR valid_until>now()) RETURNING user_id",
         [digest],
       )
     ).rows[0]?.user_id;
