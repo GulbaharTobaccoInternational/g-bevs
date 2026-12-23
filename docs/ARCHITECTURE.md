@@ -1,5 +1,7 @@
 # Architecture, operations and production preparation
 
+> Historical architecture notes. For the current approval release use [the deployment guide](DEPLOYMENT.md) and [the editor guide](CONTENT-STUDIO.md).
+
 ## Runtime and content
 
 Next.js 16.3.8 App Router / React / TypeScript. `src/components/sippy` retains the existing Sippy design, centered content system, full-width decorative system and per-droplet state. `src/components/site` renders typed content for the landing, brands, products and shared chrome. `src/components/cms` implements the authenticated editor and isolated iframe preview. The preview waits for iframe hydration before mounting its React portal.

@@ -468,9 +468,8 @@
   font-size: 3.7cqw;
   line-height: 1.35;
 }
-.milano-new .m-footer {
-  padding: 40px 4.2%;
-  border-top: 1px solid #322c1a;
+.milano-new .m-end {
+  padding: 0 4.2% 16px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -479,16 +478,13 @@
     16px/1.6 Arial,
     sans-serif;
 }
-.milano-new .m-footer > img {
-  width: 140px;
-  height: auto;
-}
-.milano-new .m-footer div {
+.milano-new .m-end div {
+  margin-inline-start: auto;
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
 }
-.milano-new .m-footer a {
+.milano-new .m-end a {
   color: #d9b15a;
   text-decoration: none;
 }
@@ -1384,12 +1380,9 @@
     background: url("/assets/milano-2026/motion-bg.webp") right center / auto
       100% no-repeat;
   }
-  .milano-new .m-footer {
-    padding: 28px 4.4%;
+  .milano-new .m-end {
+    padding: 0 4.4% 10px;
     gap: 14px;
-  }
-  .milano-new .m-footer > img {
-    width: clamp(94px, 17cqw, 145px);
   }
 }
 @container (max-width:620px) {
@@ -1455,7 +1448,7 @@
   line-height: 1.55;
 }
 
-.milano-new .m-footer .m-back-to-top {
+.milano-new .m-end .m-back-to-top {
   display: inline-flex;
   align-items: center;
   gap: 0.55em;

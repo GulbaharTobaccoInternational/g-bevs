@@ -1,12 +1,11 @@
 import { requestUser } from "@/lib/cms/request-user";
-import { redirect } from "next/navigation";
-import { sharedAccessEnabled } from "@/lib/site-access/session";
-import { database } from "@/lib/cms/db";
-import { ensureSeed } from "@/lib/cms/seed";
+import { notFound } from "next/navigation";
 import { Login } from "@/components/cms/Login";
 import { VisualEditor } from "@/components/cms/VisualEditor";
 import { visualSnapshot } from "@/lib/cms/visual-service";
+import { HttpError } from "@/lib/cms/auth";
 import "./login.css";
+import "./workflow.css";
 export const dynamic = "force-dynamic";
 export const metadata = {
   title: "G-Bevs — Edit website",
@@ -15,19 +14,16 @@ export const metadata = {
 export default async function Admin({
   searchParams,
 }: {
-  searchParams: Promise<{ path?: string }>;
+  searchParams: Promise<{ path?: string; review?: string; revision?: string }>;
 }) {
-  await ensureSeed();
   const user = await requestUser();
-  if (!user) {
-    if (sharedAccessEnabled()) redirect("/access?next=/admin");
-    const count = (
-      await (await database()).query("SELECT id FROM users LIMIT 1")
-    ).rows.length;
-    return <Login needsSetup={!count} />;
+  if (!user) return <Login />;
+  const { path, review, revision } = await searchParams;
+  try {
+    const initial = await visualSnapshot(user, review, revision);
+    return <VisualEditor initial={initial} initialPath={path} />;
+  } catch (e) {
+    if (e instanceof HttpError) notFound();
+    throw e;
   }
-  const { path } = await searchParams;
-  return (
-    <VisualEditor initial={await visualSnapshot(user)} initialPath={path} />
-  );
 }

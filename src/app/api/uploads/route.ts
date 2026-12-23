@@ -1,3 +1,4 @@
+import { requireGTI } from "@/lib/cms/accounts";
 import { requestUser } from "@/lib/cms/request-user";
 import { checkOrigin, HttpError } from "@/lib/cms/auth";
 import { mediaUsage } from "@/lib/cms/uploads";
@@ -28,7 +29,7 @@ export async function POST(request: Request) {
 export const DELETE = POST;
 export async function GET(request: Request) {
   try {
-    await user();
+    requireGTI(await user());
     return Response.json({
       usage: await mediaUsage(
         new URL(request.url).searchParams.get("src") || "",

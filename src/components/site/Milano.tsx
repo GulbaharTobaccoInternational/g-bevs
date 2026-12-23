@@ -235,8 +235,7 @@ export function Milano() {
           )}
         </section>
       ))}
-      <footer className="m-footer" id="contact" tabIndex={-1}>
-        <img src="/assets/reference/milano-logo.webp" alt="Milano" />
+      <div className="m-end" id="contact" tabIndex={-1}>
         <div>
           {(() => {
             const f = data.settings.sections.find(
@@ -274,7 +273,7 @@ export function Milano() {
             <span aria-hidden="true">↑</span>
           </a>
         </div>
-      </footer>
+      </div>
     </main>
   );
 }

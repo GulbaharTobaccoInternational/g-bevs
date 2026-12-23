@@ -1,6 +1,6 @@
 # G-Bevs website and visual editor
 
-The public website presents [Sippy](https://www.g-bevs.com/en/sippy-home-english), [Milano](https://www.g-bevs.com/en/milano) and [Chillup](https://www.g-bevs.com/en/chillup) in English, Dari and Pashto. Only editors need the PIN. Open the [editor](https://www.g-bevs.com/admin). Choose a brand and language. Follow website links to the page, click the pencil beside the text and use **Update** to publish that field. **Cancel** discards the preview. Optional typography controls are inside the dialog.
+The public website presents [Sippy](https://www.g-bevs.com/en/sippy-home-english), [Milano](https://www.g-bevs.com/en/milano) and [Chillup](https://www.g-bevs.com/en/chillup) in English, Dari and Pashto. Individual accounts use the [pencil editor and GTI review workflow](docs/CONTENT-STUDIO.md). Follow the [release gate](docs/DEPLOYMENT.md) before any push or promotion.
 
 Use Node 24 and the existing GitHub `main` → Vercel `g-bevs` workflow. See [deployment instructions](docs/DEPLOYMENT.md), [Chillup reconstruction and review notes](docs/CHILLUP.md) and [Milano QA](docs/milano-2026/validation.md).
 
@@ -15,8 +15,7 @@ The continued Next.js Sippy reconstruction now includes a group landing page, Si
 
 - Website: <http://127.0.0.1:3000>
 - CMS: <http://127.0.0.1:3000/admin>
-- Editor access: the shared PIN configured privately in `.env.local`. No second CMS login is required while `STAGING_SHARED_ACCESS=true`.
-- Preserved legacy account credentials: `.data/LOCAL-ACCESS.txt` (private, ignored by Git).
+- GTI review at <http://127.0.0.1:3000/superadmin> after setup and rebuilding this branch.
 
 The local production server runs as the macOS user service `com.gbevs.website.local`. It starts when you log in and restarts if the server process exits. Terminal can be closed. The localhost address is available on this Mac while it is awake and you are logged in.
 
@@ -38,14 +37,7 @@ npm run dev
 
 Open the URLs above. Content initializes once, then persists in `.data/postgres`; it is never reseeded over existing edits. The default local database is PGlite, an embedded PostgreSQL engine. Only one running application process may open that directory. Stop the server before bootstrap, backup, or maintenance commands.
 
-For a **new checkout with no administrator**, stop the server and run one of:
-
-```sh
-npm run cms:local  # generates private local-review credentials
-npm run cms:admin  # asks for your administrator email and password
-```
-
-The second command also accepts `ADMIN_EMAIL` and `ADMIN_PASSWORD` from a secure environment. Interactive password input is visible in the terminal. Both commands refuse to create a second first administrator; account management is separate from the on-page editor. `.env.local` is loaded by the setup scripts. Never commit `.data` or credentials.
+For a new local checkout, use a private local MFA key and follow [migration and GTI setup](docs/DEPLOYMENT.md). Keep the server stopped for embedded database commands.
 
 ## Verify and run the production build locally
 
@@ -56,11 +48,7 @@ npm run build
 npm start
 ```
 
-Stop `npm run dev` before `npm start`; both use port 3000 and the same local database. `npm test` uses a separate temporary database, never the review database. Use the configured editor PIN to check the public pages, admin session and editing restrictions on a running build.
-
-```sh
-node --env-file=.env.local scripts/staging-http-smoke.mjs
-```
+Stop `npm run dev` before `npm start`; both use port 3000 and the same local database. `npm test` uses a separate temporary database, never the review database. See the deployment guide for isolated browser checks.
 
 ## Content and language status
 
@@ -70,9 +58,9 @@ Contact, FAQ, terms, careers, offices, regulations, certifications and permissio
 
 ## Documentation
 
-- [Editor guide](docs/CONTENT-STUDIO.md): edit website text, preview typography and publish individual changes.
-- [Architecture and deployment](docs/ARCHITECTURE.md): schema, security, storage, backup and production configuration.
-- [Current QA](docs/CMS-QA.md): executed checks and practical limits.
+- [Editor guide](docs/CONTENT-STUDIO.md): edit website text, preview typography and submit batches for approval.
+- [Deployment and GTI setup](docs/DEPLOYMENT.md) covers release safeguards and account enrollment.
+- [Approval release QA](docs/APPROVAL-QA.md) records the current results and limitations. [Earlier CMS QA](docs/CMS-QA.md) is historical.
 - [Reconstruction map](docs/RECONSTRUCTION.md): editable artwork, exact residual limitations and asset provenance.
 - [Progress and original audit](docs/IMPLEMENTATION-PROGRESS.md).
 - [Original homepage README](docs/ORIGINAL-README.md) and existing `docs/EDGE-DROPLET-QA.md`: historical baseline, not current CMS behavior.

@@ -14,6 +14,7 @@ import {
 import type { VisualSnapshot } from "@/lib/cms/visual-service";
 import { sippyProductOrder } from "@/lib/sippy-catalog";
 import { VisualPreview, type Point } from "./VisualPreview";
+import { WorkflowBar } from "./WorkflowBar";
 import { TextPopup } from "./TextPopup";
 import { editorStrings } from "./editor-strings";
 
@@ -98,7 +99,8 @@ export function VisualEditor({
   initial: VisualSnapshot;
   initialPath?: string;
 }) {
-  const { documents, fonts } = initial;
+  const { documents, fonts, preview } = initial;
+  const [desk, setDesk] = useState(initial.desk);
   const [editions, setEditions] = useState(initial.editions);
   const [{ id, locale }, setLocation] = useState(() =>
     locate(documents, initialPath),
@@ -177,7 +179,7 @@ export function VisualEditor({
     const current = editions.find(
       (v) => v.id === point.id && v.locale === locale,
     );
-    if (!current) return;
+    if (!current || preview) return;
     const { node, id, section, field } = point;
     const edit = readVisual(current, { id, section, field });
     if (!edit) return;
@@ -216,7 +218,9 @@ export function VisualEditor({
     )
       return;
     if (next.id === id && next.locale === locale) return;
-    window.history.pushState(null, "", "/admin?path=" + path);
+    const url = new URL(location.href);
+    url.searchParams.set("path", path);
+    window.history.pushState(null, "", url);
     setLocation(next);
     hideTools(false);
     notify("");
@@ -244,7 +248,13 @@ export function VisualEditor({
         method: "POST",
         signal: AbortSignal.timeout(20000),
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ op: "updateText", data: change }),
+        body: JSON.stringify({
+          op: "saveChange",
+          cursor: desk.version,
+          base: editions.find((e) => e.id === change.id && e.locale === locale)
+            ?.revision,
+          data: change,
+        }),
       });
       if (!response.ok) {
         setError(
@@ -257,18 +267,20 @@ export function VisualEditor({
         return false;
       }
       const result = await response.json();
-      if (!Number.isInteger(result.version)) throw Error();
+      if (!Number.isInteger(result.desk?.version)) throw Error();
+      setDesk(result.desk);
       setEditions((list) =>
         list.map((e) =>
           e.id === change.id && e.locale === locale
             ? {
                 ...e,
-                version: result.version,
+
                 content: applyVisual(e.content, change),
               }
             : e,
         ),
       );
+      hideTools(false);
       notify(t.saved);
       return true;
     } catch {
@@ -284,7 +296,7 @@ export function VisualEditor({
       className="visual-editor"
       lang={locale}
       dir={locale === "en" ? "ltr" : "rtl"}
-      data-hidden={hidden}
+      data-hidden={hidden && !message}
     >
       <header className="ve-tools" onFocus={() => hideTools(false)}>
         <select
@@ -296,11 +308,7 @@ export function VisualEditor({
             if (d) navigate(publicPath(d, locale));
           }}
         >
-          {brand === "home" && (
-            <option disabled value="home">
-              G-Bevs
-            </option>
-          )}
+          <option value="home">G-Bevs</option>
           {Object.entries(brands)
             .filter(([key]) => documents.some((d) => d.id === key))
             .map(([key, label]) => (
@@ -371,12 +379,19 @@ export function VisualEditor({
           </svg>
           <span>{t.exit}</span>
         </a>
+        <WorkflowBar
+          desk={desk}
+          locale={locale}
+          preview={preview}
+          superAdmin={initial.superAdmin}
+          documents={documents}
+        />
       </header>
       <VisualPreview
         data={data}
         mobile={mobile}
         onEdit={open}
-        editing={!!edit}
+        editing={!!edit || !!preview}
         navigate={navigate}
         hideTools={hideTools}
       />

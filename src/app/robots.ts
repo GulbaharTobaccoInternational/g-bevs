@@ -4,7 +4,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/admin", "/api/", "/*?preview=1"],
+      disallow: ["/admin", "/superadmin", "/api/", "/*?preview=1"],
     },
     sitemap: `${process.env.SITE_URL || "http://127.0.0.1:3000"}/sitemap.xml`,
   };

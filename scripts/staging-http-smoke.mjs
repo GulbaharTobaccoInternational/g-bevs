@@ -3,8 +3,11 @@ import { readFile, readdir } from "node:fs/promises";
 import { createHash } from "node:crypto";
 
 const origin = process.env.SMOKE_ORIGIN || "http://127.0.0.1:3000";
-const pin = process.env.SITE_ACCESS_PIN;
-assert(pin, "Set SITE_ACCESS_PIN privately before running this check.");
+const { QA_EMAIL: email, QA_PASSWORD: password } = process.env;
+assert(
+  email && password,
+  "Use an isolated Mahal test account via QA_EMAIL and QA_PASSWORD.",
+);
 const request = (path, options = {}) =>
   fetch(origin + path, { redirect: "manual", ...options });
 const root = await request("/");
@@ -13,16 +16,13 @@ assert((await root.text()).includes("br-group-frame"));
 for (const path of ["/admin/preview-shell", "/en/milano?preview=1"]) {
   const res = await request(path);
   assert.equal(res.status, 307);
-  assert.equal(
-    new URL(res.headers.get("location"), origin).pathname,
-    "/access",
-  );
+  assert.equal(new URL(res.headers.get("location"), origin).pathname, "/admin");
 }
-const admin = await request("/admin");
-assert.equal(
-  new URL(admin.headers.get("location"), origin).searchParams.get("next"),
-  "/admin",
-);
+for (const path of ["/admin", "/superadmin"]) {
+  const page = await request(path);
+  assert.equal(page.status, 200);
+  assert((await page.text()).includes('class="cms-login"'));
+}
 assert.equal((await request("/api/cms")).status, 401);
 assert.equal(
   (
@@ -37,18 +37,19 @@ assert.equal(
 assert.equal((await request("/assets/milano-2026/hero-bg.webp")).status, 200);
 for (const path of ["/api/auth", "/api/uploads"])
   assert.equal((await request(path)).status, 401);
-const unlock = (code) =>
-  request("/api/site-access", {
-    method: "POST",
-    headers: { Origin: origin, "Content-Type": "application/json" },
-    body: JSON.stringify({ pin: code, next: "/admin" }),
-  });
-assert.equal((await unlock("000000000000")).status, 401);
-const login = await unlock(pin);
+assert.equal(
+  (await request("/api/site-access", { method: "POST" })).status,
+  410,
+);
+const login = await request("/api/auth", {
+  method: "POST",
+  headers: { Origin: origin, "Content-Type": "application/json" },
+  body: JSON.stringify({ email, password }),
+});
 assert.equal(login.status, 200);
 const setCookie = login.headers.get("set-cookie");
 assert(/HttpOnly/i.test(setCookie));
-assert(/SameSite=Lax/i.test(setCookie));
+assert(/SameSite=Strict/i.test(setCookie));
 if (origin.startsWith("https:")) assert(/; Secure/i.test(setCookie));
 const Cookie = setCookie.split(";")[0];
 const auth = (path, options = {}) =>
@@ -58,15 +59,9 @@ const studio = await (await auth("/admin")).text();
 assert(studio.includes("visual-editor"));
 assert(!studio.includes("Sign in to your workspace"));
 const snapshot = await (await auth("/api/cms")).json();
-assert(!snapshot.drafts && snapshot.editions.length);
-assert(
-  snapshot.documents.every(
-    (d) => d.id === "home" || ["milano", "chillup", "sippy"].includes(d.brand),
-  ) &&
-    ["milano-home", "chillup-home", "sippy-home", "tropical-nectar"].every(
-      (id) => snapshot.documents.some((d) => d.id === id),
-    ),
-);
+assert(snapshot.desk && snapshot.requests);
+assert.equal((await auth("/api/cms?management")).status, 403);
+assert.equal((await auth("/api/cms?revision=unknown")).status, 403);
 for (const locale of ["en", "fa-AF", "ps-AF"]) {
   assert.equal((await request(`/${locale}`)).status, 200);
   const response = await request(`/${locale}/milano`);
@@ -78,8 +73,18 @@ for (const locale of ["en", "fa-AF", "ps-AF"]) {
   assert.equal(chill.status, 200);
   assert((await chill.text()).includes("chillup-stage"));
   assert.equal((await request(`/${locale}/sippy-home-english`)).status, 200);
-  for (const doc of snapshot.documents.filter((d) => d.kind === "product")) {
-    const res = await request(`/${locale}/${doc.slug}`);
+  for (const slug of [
+    "apple-drink",
+    "mango-drink",
+    "colada-drink",
+    "tropical-drink",
+    "orange-nectar",
+    "peach-nectar",
+    "guava-nectar",
+    "mango-nectar",
+    "tropical-nectar",
+  ]) {
+    const res = await request(`/${locale}/products/${slug}`);
     assert.equal(res.status, 200);
     assert((await res.text()).includes("sippy-refreshment-banner"));
   }
@@ -113,7 +118,16 @@ const write = (data) =>
     headers: { Origin: origin, "Content-Type": "application/json" },
     body: JSON.stringify(data),
   });
-for (const op of ["save", "publish", "create", "restore", "archive"]) {
+for (const op of [
+  "save",
+  "publish",
+  "create",
+  "restore",
+  "archive",
+  "updateText",
+  "decide",
+  "invite",
+]) {
   assert.equal((await write({ op })).status, 403);
 }
 for (const [id, section, field] of [
@@ -133,13 +147,23 @@ for (const [id, section, field] of [
     version: Number.MAX_SAFE_INTEGER,
     typography: { weight: 700 },
   };
-  assert.equal((await write({ op: "updateText", data })).status, 403);
+  assert.equal(
+    (await write({ op: "saveChange", cursor: 0, base: "unknown", data }))
+      .status,
+    403,
+  );
 }
 assert.equal(
   (await auth("/api/uploads", { method: "POST", headers: { Origin: origin } }))
     .status,
   403,
 );
+assert.equal(
+  (await auth("/api/auth", { method: "DELETE", headers: { Origin: origin } }))
+    .status,
+  200,
+);
+assert.equal((await auth("/api/cms")).status, 401);
 const files = await readdir("public", { recursive: true, withFileTypes: true });
 let verified = 0;
 const assets = files
@@ -166,8 +190,8 @@ console.log(
     origin,
     publicSite: true,
     adminGate: true,
-    wrongPinRejected: true,
-    cmsWithoutSecondLogin: true,
+    sharedPinDisabled: true,
+    individualSession: true,
     locales: 3,
     protectedFields: true,
     unauthenticatedWritesRejected: true,

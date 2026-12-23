@@ -438,3 +438,77 @@
     grid-auto-rows: 63.872px;
   }
 }
+
+.flavour-apple-drink {
+  --glass-tone: #980205;
+}
+.flavour-colada-drink {
+  --glass-tone: #b6680a;
+}
+.flavour-guava-nectar {
+  --glass-tone: #b21d43;
+}
+.flavour-mango-drink {
+  --glass-tone: #b55a02;
+}
+.flavour-mango-nectar {
+  --glass-tone: #b36304;
+}
+.flavour-orange-nectar {
+  --glass-tone: #b84002;
+}
+.flavour-peach-nectar {
+  --glass-tone: #bf4628;
+}
+.flavour-tropical-drink {
+  --glass-tone: #c14802;
+}
+.flavour-tropical-nectar {
+  --glass-tone: #bd5701;
+}
+/* The approved glasses are almost square, with the straw just inside the
+   top edge. Give the whole image an inset and extend its studio backdrop. */
+@container (max-width: 1100px) {
+  .reference-product .sippy-refreshment-banner {
+    background: linear-gradient(
+      105deg,
+      var(--sippy-ink, #a45906) 50%,
+      var(--glass-tone) 75%
+    );
+  }
+  .sippy-refreshment-banner .sippy-glass {
+    inset: 6%;
+    width: 88%;
+    height: 88%;
+    object-fit: contain !important;
+    object-position: center !important;
+    mask-image:
+      linear-gradient(to right, transparent, #000 4% 96%, transparent),
+      linear-gradient(to bottom, #000 93%, transparent);
+    mask-composite: intersect;
+  }
+}
+@container (max-width:680px) {
+  .reference-product .sippy-refreshment-banner {
+    background: linear-gradient(
+      var(--glass-tone) 40%,
+      var(--sippy-ink, #a45906) 64%
+    );
+  }
+  .sippy-refreshment-banner .sippy-banner-art {
+    height: auto;
+    aspect-ratio: 1.04;
+    max-height: 435px;
+    width: 100%;
+  }
+  .sippy-banner-copy h2 {
+    font-size: clamp(24px, 7.35cqw, 32px);
+  }
+  .sippy-refreshment-banner .sippy-banner-copy {
+    padding-top: 12px;
+  }
+  .sippy-feature-banner .sippy-carton-angle {
+    height: 90%;
+    top: 8%;
+  }
+}

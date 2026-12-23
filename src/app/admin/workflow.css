@@ -1,0 +1,149 @@
+.ve-tools .wf-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+.wf-bar a,
+.wf-dialog a {
+  color: #05644c;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.wf-bar > .wf-inbox {
+  background: #f4f6f5;
+}
+.wf-bar .wf-submit {
+  background: #07533d;
+  color: white;
+  border-color: transparent;
+  font-weight: 600;
+}
+.wf-bar .wf-inbox b {
+  display: inline-block;
+  background: #14634f;
+  color: white;
+  padding: 0 6px;
+  border-radius: 15px;
+  margin-inline-start: 5px;
+}
+.wf-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(94vw, 530px);
+  max-height: 85dvh;
+  color: #102e26;
+  background: white;
+  border: 0;
+  border-radius: 22px;
+  padding: 0 22px 22px;
+  box-shadow: 0 18px 90px #032a2040;
+  font-size: 15px;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.wf-dialog::backdrop {
+  background: #0d332961;
+  backdrop-filter: blur(3px);
+}
+.wf-dialog header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 0;
+  font-size: 19px;
+  position: sticky;
+  top: 0;
+  background: white;
+}
+.wf-dialog header button {
+  font-size: 24px;
+  line-height: 1;
+}
+.wf-dialog section {
+  background: #f0f7f4;
+  border-radius: 14px;
+  padding: 16px;
+}
+.wf-dialog article {
+  padding: 16px 0;
+  border-top: 1px solid #dde8df;
+  overflow-wrap: anywhere;
+}
+.wf-dialog p,
+.wf-dialog blockquote,
+.wf-dialog h3 {
+  margin: 10px 0;
+}
+.wf-dialog blockquote {
+  background: #fff3db;
+  padding: 12px;
+  border-radius: 12px;
+}
+.wf-dialog [role="alert"] {
+  color: #a32b13;
+}
+.wf-dialog small {
+  color: #557268;
+}
+.wf-status {
+  color: #126753;
+}
+.wf-status.pending,
+.wf-status.returned {
+  color: #885312;
+}
+.wf-status.rejected {
+  color: #982527;
+}
+@media (max-width: 960px) {
+  .visual-editor {
+    --ve-height: 96px;
+  }
+  .visual-editor .ve-tools {
+    flex-wrap: wrap;
+    align-content: center;
+    row-gap: 4px;
+  }
+  .ve-tools .wf-bar {
+    justify-content: center;
+    width: 100%;
+    height: 36px;
+    font-size: 12px;
+  }
+  .ve-tools .wf-bar > button {
+    padding: 5px 7px;
+    min-height: 32px;
+  }
+  .ve-tools .wf-bar > a {
+    font-size: 11px;
+  }
+  .visual-editor[dir="rtl"] .wf-bar {
+    font-size: 14px;
+  }
+}
+
+.wf-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+}
+.wf-dialog article > p {
+  line-height: 1.6;
+}
+.wf-dialog article > p span[dir="rtl"] {
+  font-family: "Noto Naskh Arabic", serif;
+  font-size: 18px;
+}
+@media (max-width: 480px) {
+  .wf-bar[data-reviewer="true"] .wf-unsent {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}

@@ -136,7 +136,20 @@ button:focus-visible {
 .hero nav {
   pointer-events: auto;
 }
+.mango-branch > :is(video, img) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+.mango-branch > video {
+  background: transparent;
+  opacity: 0;
+}
 .mango-branch {
+  pointer-events: none;
   position: absolute;
   left: 0;
   top: 4px;

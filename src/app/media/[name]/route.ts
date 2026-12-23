@@ -6,7 +6,11 @@ export async function GET(
   { params }: { params: Promise<{ name: string }> },
 ) {
   try {
-    const m = await readUpload((await params).name, await requestUser());
+    const user = await requestUser();
+    const m = await readUpload(
+      (await params).name,
+      user?.role === "administrator" ? user : null,
+    );
     return new Response(new Uint8Array(m.data), {
       headers: {
         "Content-Type": m.mime,

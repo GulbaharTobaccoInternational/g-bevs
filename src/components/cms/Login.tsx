@@ -1,63 +1,76 @@
 "use client";
-import { useState } from "react";
-export function Login({ needsSetup }: { needsSetup: boolean }) {
+import { useState, useEffect } from "react";
+export function Login({ review = false }: { review?: boolean }) {
   const [error, setError] = useState(""),
-    [busy, setBusy] = useState(false);
+    [busy, setBusy] = useState(false),
+    [token, setToken] = useState(""),
+    [activated, setActivated] = useState(false);
+  useEffect(() => {
+    const secret = new URLSearchParams(location.hash.slice(1)).get("activate");
+    if (secret) {
+      setToken(secret);
+      history.replaceState(null, "", location.pathname);
+    }
+  }, []);
   return (
     <main className="cms-login">
       <div className="login-brand">
         <span>G—BEVS</span>
         <p>Content studio</p>
-        <h1>
-          A world of refreshment.
-          <br />
-          In your hands.
-        </h1>
+        <h1>{review ? "Review & approve." : "Website editor."}</h1>
         <div className="login-orbit" aria-hidden="true">
           G
         </div>
       </div>
       <section className="login-form">
-        <span className="cms-eyebrow">EDITORIAL WORKSPACE</span>
-        <h2>{needsSetup ? "Set up your administrator" : "Welcome back"}</h2>
+        <span className="cms-eyebrow">
+          {review ? "GULBAHAR TOBACCO INTERNATIONAL" : "G-BEVS"}
+        </span>
+        <h2>{token ? "Activate your account" : "Welcome back"}</h2>
         <p>
-          {needsSetup
-            ? "Create the first account from the project terminal."
-            : "Sign in to manage your brands, stories, and languages."}
+          {token
+            ? "Set a private passphrase of at least 14 characters."
+            : activated
+              ? "Account activated. Sign in with your email and new password."
+              : "Sign in with your individual account."}
         </p>
-        {needsSetup ? (
-          <div className="setup-instructions">
-            <code>npm run cms:admin</code>
-            <p>
-              Run this with the development server stopped when using the local
-              embedded database. Then restart the server and refresh this page.
-            </p>
-          </div>
-        ) : (
-          <form
-            onSubmit={async (e) => {
-              e.preventDefault();
-              setBusy(true);
-              setError("");
-              const data = new FormData(e.currentTarget);
-              try {
-                const r = await fetch("/api/auth", {
-                  method: "POST",
-                  headers: { "Content-Type": "application/json" },
-                  body: JSON.stringify({
-                    email: data.get("email"),
-                    password: data.get("password"),
-                  }),
-                });
-                const x = await r.json();
-                if (!r.ok) throw new Error(x.error);
-                window.location.assign("/admin");
-              } catch (err) {
-                setError((err as Error).message);
-                setBusy(false);
+        <form
+          key={token}
+          onSubmit={async (e) => {
+            e.preventDefault();
+            setBusy(true);
+            setError("");
+            const data = new FormData(e.currentTarget);
+            try {
+              const r = await fetch("/api/auth", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify(
+                  token
+                    ? { token, password: data.get("password") }
+                    : Object.fromEntries(data),
+                ),
+              });
+              const result = await r.json();
+              if (!r.ok) throw new Error(result.error);
+              if (token) {
+                setToken("");
+                setActivated(true);
+                return;
               }
-            }}
-          >
+              location.replace(
+                review && !result.superAdmin
+                  ? "/admin"
+                  : location.pathname + location.search,
+              );
+            } catch (err) {
+              setError((err as Error).message);
+            } finally {
+              setBusy(false);
+            }
+          }}
+        >
+          {!token && (
             <label>
               Email address
               <input
@@ -67,25 +80,39 @@ export function Login({ needsSetup }: { needsSetup: boolean }) {
                 required
               />
             </label>
+          )}
+          <label>
+            Password
+            <input
+              name="password"
+              type="password"
+              autoComplete={token ? "new-password" : "current-password"}
+              minLength={token ? 14 : 1}
+              maxLength={256}
+              required
+            />
+          </label>
+          {!token && (
             <label>
-              Password
+              Authenticator code · GTI only
               <input
-                name="password"
-                type="password"
-                autoComplete="current-password"
-                required
+                name="code"
+                autoComplete="one-time-code"
+                inputMode="numeric"
+                maxLength={6}
+                required={review}
               />
             </label>
-            {error && (
-              <p role="alert" className="cms-error">
-                {error}
-              </p>
-            )}
-            <button className="cms-primary" disabled={busy}>
-              {busy ? "Signing in…" : "Sign in →"}
-            </button>
-          </form>
-        )}
+          )}
+          {error && (
+            <p role="alert" className="cms-error">
+              {error}
+            </p>
+          )}
+          <button className="cms-primary" disabled={busy}>
+            {busy ? "Please wait…" : token ? "Activate account" : "Sign in →"}
+          </button>
+        </form>
         <a href="/">← Back to website</a>
       </section>
     </main>

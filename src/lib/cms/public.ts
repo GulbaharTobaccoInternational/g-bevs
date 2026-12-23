@@ -1,14 +1,7 @@
-import { requestUser } from "@/lib/cms/request-user";
 import { notFound, redirect } from "next/navigation";
 import type { Metadata } from "next";
-import { fonts, getDraft, getPublished, listDocuments } from "./service";
-import {
-  locales,
-  permitted,
-  publicPath,
-  type Content,
-  type Locale,
-} from "./model";
+import { fonts, getPublished, listDocuments } from "./service";
+import { locales, publicPath, type Content, type Locale } from "./model";
 import type { SiteData } from "@/components/site/ContentContext";
 import { cache } from "react";
 import { sippyProductOrder } from "../sippy-catalog";
@@ -30,12 +23,9 @@ export const loadPage = cache(async function loadPage(
     notFound();
   let content: Content | undefined,
     actualLocale = locale;
-  const user = preview ? await requestUser() : null;
-  if (preview) {
-    if (!user) redirect("/admin");
-    if (!permitted(user, doc)) notFound();
-    content = (await getDraft(doc.id, locale))?.content;
-  } else {
+  if (preview)
+    redirect("/admin?path=" + encodeURIComponent(publicPath(doc, locale)));
+  {
     const published = await getPublished(doc.id, locale);
     content = published?.content;
     if (!content && locale !== "en") {

@@ -1,56 +1,34 @@
-# G-Bevs deployment
+# G-Bevs approval release
 
-The application root is this repository root. Use Node 24 and `npm ci`, then `npm run typecheck`, `npm test`, and `npm run build`.
+Repository [GulbaharTobaccoInternational/g-bevs](https://github.com/GulbaharTobaccoInternational/g-bevs), Vercel project `g-bevs`, production branch `main`, Neon database `g-bevs-cms`. The previous deployment uses shared access. This branch retires that route and rejects legacy cookies.
 
-Approved Git repository: https://github.com/GulbaharTobaccoInternational/g-bevs
+**Release gate** — Keep this checkpoint local until the deployment configuration is isolated and authorized GTI staff have verified their own access. Do not push into an automatic deployment while Preview and Production share credentials. Do not send accounts or links automatically.
 
-Vercel team: `gulbahar-tobacco-internationals-projects`; project: `g-bevs`.
-The production branch is `main`. Keep future pushes connected to this same project.
+## Prepare safely
 
-Website: https://www.g-bevs.com/
-
-CMS: https://www.g-bevs.com/admin
-
-The first production deployment was built from `7d9740c28e27ea93552bcce4031426b4b3485928`. Its online access/API checks passed for all three languages and all 147 bundled media/font files. The actual browser edit, private preview, Save Draft and Publish flow was verified against the persistent database.
-
-## Editor access
-
-Set the following server environment variables in both Production and Preview:
-
-- `STAGING_SHARED_ACCESS=true`
-- `SITE_ACCESS_PIN` containing the private editor code
-- `SITE_ACCESS_SECRET` containing a random secret of at least 32 characters
-- `DATABASE_URL` pointing to the persistent managed PostgreSQL database
-
-Never prefix these variables with `NEXT_PUBLIC_` or commit their values. The PIN is verified on the server. The signed, HTTP-only access cookie lasts seven days, authenticates the editor, draft previews and administrative APIs, and is invalidated by rotating the PIN or signing secret. Incorrect attempts are limited per connecting IP using PostgreSQL. Protected responses are private and not cached publicly.
-
-Published pages and assets are public. Existing visitor cookies cannot open the editor. Keep `STAGING_SHARED_ACCESS=true` for the PIN login on `/admin`. The visual editor uses a restricted publisher account. The client and server both use the field allowlist in `src/lib/cms/visual-fields.ts`. Only `updateText` is accepted for writes. It publishes one copy field and its typography for the selected language, records a revision and audit entry, and preserves unrelated drafts. A conflicting draft on the selected field blocks the update. Navigation, footers, media, links, layout and accounts stay read-only.
-
-## Persistent content and uploads
-
-The Neon resource `g-bevs-cms` uses the Free plan and is connected to this Vercel project. Production and Preview currently share the staging database. CMS edits made on either environment therefore affect the same live content.
-
-Existing English, Dari and Pashto drafts, publications, revisions, field provenance and users are migrated privately from local PGlite. The migration refuses to overwrite a destination containing CMS documents or users. It takes a local filesystem backup and snapshot, copies records in a transaction, and verifies checksums before committing. Run it only once against an empty destination, with the local server stopped:
+1. Use Node 24 and a clean checkout. Run `npm ci`, `npm run typecheck`, `npm test` and `npm run build`. Keep the current release and its commit available. Keep any embedded PGlite server stopped while backing up, migrating or enrolling accounts on that same data directory.
+2. Separate Preview from Production using an independent database and keys. Disable external mail in test environments. For production, coordinate a content freeze and take a fresh full backup with the direct PostgreSQL connection. Use a private directory and restrictive permissions. Store encrypted off-host copies and test a restore on an isolated database. Preserve uploads and local data separately. Never place backups in the repository or in public assets.
+3. Configure server-only secrets in a trusted terminal and the matching environment. `DATABASE_URL` selects the persistent PostgreSQL database. Without it, local commands use embedded storage under `.data/postgres`. Verify the target database before each command. `CMS_ORIGIN` and `SITE_URL` must equal the canonical HTTPS origin including the correct www choice and no trailing slash. Redirect aliases to it. Use a trusted edge that overwrites forwarded client IPs. Use HTTPS. Never use a `NEXT_PUBLIC_` prefix.
+4. Generate a unique `CMS_MFA_KEY` of 32 cryptographically random bytes encoded as 64 hexadecimal characters with a secret manager. Save it separately from the database with restricted recovery access. The same key is needed to verify GTI logins after restarts. Changing it without re-enrollment locks reviewers out. Omit old PIN variables from the new release.
+5. Test the following on a restore first. Use a protected, operator-only instance of the candidate build for the real GTI check. Keep the public version in place. Apply the additive migration only after the backup and restore check. It adds private account workspaces, immutable submissions and decision records to the existing schema. It does not convert PIN identities into authorized users. The legacy one-time PGlite import is not part of this upgrade.
 
 ```sh
-node --import tsx scripts/migrate-to-postgres.ts /absolute/path/to/private-neon.env
+npm run cms:migrate
+npm run cms:gti
 ```
 
-The private file must contain `DATABASE_URL_UNPOOLED`. Backups, credentials and the migration report remain under ignored `.data/deployment/`; they are never included in Git or deployment files. Original local content remains available in `.data/postgres`.
+## Verify access before promotion
 
-Existing CMS image and font upload bytes are stored atomically in PostgreSQL (`media_files`) with their media metadata. Legacy local upload files are preserved and included by the migration. Published `/media/` references stay unchanged. Approved bundled artwork and fonts stay in `public/` without recompression. Vercel fails closed if a persistent database connection is missing.
+The second command runs in a private interactive terminal with the intended GTI owner present. The owner supplies their real name and unique work email, stores the displayed private setup key in a time-based authenticator app (six digits every 30 seconds), enters a unique passphrase of at least 18 characters twice and verifies a code. Clear terminal scrollback. Never record these values in tickets, chat, Git or deployment logs. Repeat for an independent GTI recovery operator where authorized. Existing addresses cannot be silently taken over.
 
-## Verification and continuation
+Wait for a fresh code. On the restricted candidate with the intended database and key, GTI must personally sign in at `/superadmin`, open History, Accounts and the editor, sign out and sign in again. Do not publish test changes on the real database. Stop if any verification fails. For lost GTI access, a trusted database operator should verify identity, disable the affected user and expire their sessions, then enroll a verified replacement through the terminal. Ordinary account invitations cannot grant GTI rights.
 
-`scripts/staging-http-smoke.mjs` tests public access, the editor PIN gate, wrong code rejection, secure session attributes, CMS access without a second login, scoped permissions, origin validation, all locales and byte-for-byte public assets. Run with the PIN supplied privately:
+Before promotion, block legacy administrative writes, retire old deployments with database write access, rotate their database credentials and close obsolete connections. Verify the new build with the final secrets. After GTI verification and release authorization, promote the tested commit through the existing GitHub and Vercel project. Recheck the public routes and private login on the canonical domain. Only GTI should then invite actual Mahal staff via [the account guide](CONTENT-STUDIO.md).
 
-```sh
-node --env-file=.env.local scripts/staging-http-smoke.mjs
-# For the deployed site, also set SMOKE_ORIGIN to its HTTPS origin.
-```
+## Checks and recovery
 
-Browser verification must additionally cover preview and cancellation on the live site, publishing in an isolated local database, refreshed content, desktop/mobile layouts and language switching. Local screenshots are in `docs/deployment-qa/` and are excluded from Git. Complete live verification before reporting deployment success. Preserve the PDF-matched Milano artwork and layout; the header language selector is gold and segmented.
+On a disposable staging database only, set `QA_EMAIL` and `QA_PASSWORD` to an activated Mahal test account in the private process environment. Set `SMOKE_ORIGIN` and `QA_ORIGIN` to the isolated site's origin. Run `node scripts/staging-http-smoke.mjs` and `node scripts/qa-milano-browser.mjs` (requires Chrome and Playwright, optionally supplied via `PLAYWRIGHT_MODULE`). The automated approval tests in `npm test` create independent temporary storage and include failure injection. Review iPhone Safari and another iOS browser on a real device before handover.
 
-The local LaunchAgent `com.gbevs.website.local` keeps port 3000 available. Do not open the same PGlite database from two processes. Production hosting uses managed PostgreSQL instead of the filesystem database.
+Optional email requires a Resend key in `RESEND_API_KEY`, a verified `APPROVAL_FROM`, an authorized comma-separated `APPROVAL_RECIPIENTS` list and the canonical `SITE_URL`. Messages link to the GTI review area. Test delivery in isolation with a separately approved recipient list. The request is already committed when delivery runs. In-app counts and reviewer feedback work independently.
 
-For the December two-brand release and its one-time content update, see [Chillup release notes](CHILLUP.md).
+For content errors use History to restore approved text. If the release itself fails, freeze administrative writes, retain the latest database and audit records, and return public traffic to the known-good release with its legacy editing endpoints blocked. Do not reopen PIN-based writes or overwrite newer publications with an old dump. If database recovery is necessary, restore into a new isolated database, verify content and reconcile later activity before switching connections.

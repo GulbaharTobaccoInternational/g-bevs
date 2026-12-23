@@ -80,10 +80,6 @@ function measure() {
   };
 }
 
-assert(
-  process.env.SITE_ACCESS_PIN,
-  "Supply SITE_ACCESS_PIN in the environment.",
-);
 const browser = await chromium.launch({
   channel: process.env.CHROME_CHANNEL || "chrome",
   headless: true,
@@ -120,9 +116,9 @@ try {
     }
   }
   // Authenticate only after checking the public layouts.
-  const login = await ctx.request.post(origin + "/api/site-access", {
+  const login = await ctx.request.post(origin + "/api/auth", {
     headers: { Origin: origin },
-    data: { pin: process.env.SITE_ACCESS_PIN },
+    data: { email: process.env.QA_EMAIL, password: process.env.QA_PASSWORD },
   });
   assert.equal(login.status(), 200);
   const site = p.frameLocator(".ve-stage iframe"),
@@ -132,7 +128,7 @@ try {
     edits.push(route.request().method());
     return route.abort();
   });
-  await p.goto(origin + "/admin");
+  await p.goto(origin + "/admin?path=/en/sippy-home-english");
   await site.locator(".sippy-page").waitFor();
   assert.equal(await p.locator(".ve-tools select").count(), 2);
   assert.equal(await p.locator(".cms-sidebar,.m-studio,.ve-page").count(), 0);
@@ -163,7 +159,7 @@ try {
           0,
         );
         await pencil.click();
-        const popup = p.getByRole("dialog");
+        const popup = p.locator(".ve-card");
         await popup.waitFor();
         assert.equal(await popup.locator("details[open]").count(), 0);
         const input = popup.getByRole("textbox");
