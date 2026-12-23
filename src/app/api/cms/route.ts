@@ -11,7 +11,7 @@ import {
 import { requestUser } from "@/lib/cms/request-user";
 import { z } from "zod";
 import { checkOrigin, HttpError } from "@/lib/cms/auth";
-import { manage } from "@/lib/cms/accounts";
+import { deliverPending } from "@/lib/cms/mail";
 import { revalidatePath } from "next/cache";
 import { after } from "next/server";
 export const runtime = "nodejs";
@@ -52,44 +52,18 @@ export async function GET(request: Request) {
       return Response.json(
         await comparison(user, z.uuid().parse(q.get("compare"))),
       );
+    notify();
     return Response.json(await overview(user));
   } catch (e) {
     return failure(e);
   }
 }
 function notify() {
-  if (process.env.VERCEL_ENV === "preview") return;
-  const key = process.env.RESEND_API_KEY,
-    from = process.env.APPROVAL_FROM;
-  const to = z
-    .array(z.email())
-    .min(1)
-    .safeParse(
-      process.env.APPROVAL_RECIPIENTS?.split(",").map((s) => s.trim()),
-    );
-  if (!process.env.SITE_URL || !key || !from || !to.success) return;
   after(async () => {
     try {
-      const result = await fetch("https://api.resend.com/emails", {
-        method: "POST",
-        headers: {
-          Authorization: "Bearer " + key,
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-          from,
-          to: to.data,
-          subject: "G-Bevs · New content for review",
-          text:
-            "A new submission is ready for GTI review. Sign in at " +
-            process.env.SITE_URL +
-            "/superadmin",
-        }),
-        signal: AbortSignal.timeout(6000),
-      });
-      if (!result.ok) console.warn("Approval email failed", result.status);
+      await deliverPending();
     } catch {
-      console.warn("Approval email unavailable");
+      console.warn("Approval mail queue unavailable");
     }
   });
 }
@@ -109,8 +83,6 @@ export async function POST(request: Request) {
       await seen(user, z.uuid().parse(a.id));
       return Response.json({ ok: true });
     }
-    if (["invite", "reissue", "revoke", "suspend", "resume"].includes(a?.op))
-      return Response.json(await manage(user, a.op, a.data));
     if (a?.op === "decide" || a?.op === "rollback") {
       const result =
         a.op === "decide"
@@ -120,6 +92,7 @@ export async function POST(request: Request) {
               z.string().min(1).parse(a.id),
               z.string().min(1).parse(a.expected),
             );
+      if (a.op === "decide") notify();
       if (result.published.length) revalidatePath("/", "layout");
       return Response.json(result);
     }

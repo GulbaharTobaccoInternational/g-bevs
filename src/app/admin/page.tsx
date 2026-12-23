@@ -8,7 +8,7 @@ import "./login.css";
 import "./workflow.css";
 export const dynamic = "force-dynamic";
 export const metadata = {
-  title: "G-Bevs — Edit website",
+  title: "GGT · G-Bevs website editor",
   robots: { index: false, follow: false },
 };
 export default async function Admin({
@@ -17,8 +17,10 @@ export default async function Admin({
   searchParams: Promise<{ path?: string; review?: string; revision?: string }>;
 }) {
   const user = await requestUser();
-  if (!user) return <Login />;
+
   const { path, review, revision } = await searchParams;
+  if (!user || (user.role !== "editor" && !review && !revision))
+    return <Login review={!!(review || revision)} />;
   try {
     const initial = await visualSnapshot(user, review, revision);
     return <VisualEditor initial={initial} initialPath={path} />;

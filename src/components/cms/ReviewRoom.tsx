@@ -1,5 +1,5 @@
 "use client";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { api, logout, words } from "./WorkflowBar";
 import type { Review, Management, comparison } from "@/lib/cms/visual-service";
 import { publicPath, localeNames, type Typography } from "@/lib/cms/model";
@@ -17,10 +17,7 @@ function path(c: Field) {
   return publicPath({ slug }, c.locale);
 }
 const date = (v: string) =>
-  new Date(v).toLocaleString("en-GB", {
-    dateStyle: "medium",
-    timeStyle: "short",
-  });
+  new Date(v).toISOString().slice(0, 16).replace("T", " ") + " UTC";
 function delta(a: string, b: string) {
   let start = 0,
     end = 0;
@@ -64,33 +61,39 @@ function summary(r: Review) {
 }
 export function ReviewRoom({
   initial,
-  name,
+  requested,
 }: {
   initial: Review[];
-  name: string;
+  requested?: string;
 }) {
+  const rejectDialog = useRef<HTMLDialogElement>(null);
+  const start = initial.find((r) => r.id === requested);
   const [requests, setRequests] = useState(initial),
-    [tab, setTab] = useState("Pending"),
-    [id, select] = useState(""),
+    [tab, setTab] = useState(
+      start && start.status !== "pending" ? "Decisions" : "Pending",
+    ),
+    [id, select] = useState(start?.id ?? ""),
     [current, setCurrent] = useState<Changes>([]),
     [comment, setComment] = useState(""),
     [busy, setBusy] = useState(false),
     [error, fail] = useState(""),
     [message, tell] = useState(""),
-    [invite, link] = useState(""),
     [filter, search] = useState("");
-  const [revision, inspect] = useState<{ id: string; details: string } | null>(
-    null,
-  );
-  const [admin, setAdmin] = useState<Management>({ people: [], history: [] });
+  const [admin, setAdmin] = useState<Management>({ history: [] });
   const record = requests.find((r) => r.id === id);
   const pending = requests.filter((r) => r.status === "pending");
+  const latest = useRef(0);
   async function refresh() {
-    const r = await api();
+    const seq = ++latest.current;
+    const [r, history, compared] = await Promise.all([
+      api(),
+      tab === "History" ? api(undefined, "?management") : null,
+      id ? api(undefined, "?compare=" + id) : null,
+    ]);
+    if (seq !== latest.current) return;
     setRequests(r.requests);
-    if (tab === "Accounts" || tab === "History")
-      setAdmin(await api(undefined, "?management"));
-    if (id) setCurrent(await api(undefined, "?compare=" + id));
+    if (history) setAdmin(history);
+    if (compared) setCurrent(compared);
   }
   useEffect(() => {
     const run = () => refresh().catch((e) => fail(e.message));
@@ -99,26 +102,30 @@ export function ReviewRoom({
     return () => clearInterval(timer);
   }, [tab, id]);
   function go(t: string, next = "") {
+    if (busy) return;
+    ++latest.current;
+    const url = new URL(location.href);
+    if (next) url.searchParams.set("request", next);
+    else url.searchParams.delete("request");
+    history.replaceState(null, "", url);
     setTab(t);
     select(next);
     setCurrent([]);
     setComment("");
     fail("");
     tell("");
-    link("");
+
     search("");
-    inspect(null);
   }
   async function act(body: Record<string, unknown>, notice: string) {
     if (busy) return;
     setBusy(true);
     fail("");
-    link("");
+
     tell("");
     try {
-      const result = await api(body);
-      if (result.token)
-        link(location.origin + "/admin#activate=" + result.token);
+      await api(body);
+      rejectDialog.current?.close();
       await refresh();
       tell(notice);
     } catch (e) {
@@ -149,8 +156,7 @@ export function ReviewRoom({
           G–BEVS <span> / GTI</span>
         </strong>
         <nav>
-          <span>{name}</span>
-          <a href="/admin">Open editor ↗</a>
+          <a href="/">Website ↗</a>
           <button onClick={logout}>Sign out</button>
         </nav>
       </header>
@@ -158,7 +164,7 @@ export function ReviewRoom({
         <p className="rr-kicker">Gulbahar Tobacco International</p>
         <h1>Content approvals</h1>
         <nav className="rr-tabs">
-          {["Pending", "Decisions", "History", "Accounts"].map((t) => (
+          {["Pending", "Decisions", "History"].map((t) => (
             <button key={t} aria-pressed={tab === t} onClick={() => go(t)}>
               {t}
               {t === "Pending" && <b aria-live="polite">{pending.length}</b>}
@@ -190,8 +196,8 @@ export function ReviewRoom({
             )}
             {conflict && current.length > 0 && (
               <p className="rr-warn">
-                Published content has changed. Return this request for review
-                against the latest version before approval.
+                This page has changed since submission. Reject the proposal and
+                ask GGT to check the latest version.
               </p>
             )}
             {record.changes.map((c, i) => {
@@ -255,36 +261,90 @@ export function ReviewRoom({
             })}
             {record.status === "pending" ? (
               <>
-                <label>
-                  Reviewer comments
-                  <textarea
-                    value={comment}
-                    maxLength={2000}
-                    onChange={(e) => setComment(e.target.value)}
-                    placeholder="Include feedback when returning or rejecting a request."
-                  />
-                </label>
-                <nav>
-                  {(["approved", "returned", "rejected"] as const).map(
-                    (status, i) => (
-                      <button
-                        key={status}
-                        disabled={
-                          busy || (i === 0 ? !!conflict : !comment.trim())
-                        }
-                        className={["rr-primary", "", "rr-danger"][i]}
-                        onClick={() =>
-                          act(
-                            { op: "decide", data: { id, status, comment } },
-                            words.en[status],
-                          )
-                        }
-                      >
-                        {["Approve & Publish", "Request Changes", "Reject"][i]}
-                      </button>
-                    ),
-                  )}
+                <nav className="rr-actions">
+                  <button
+                    className="rr-primary"
+                    disabled={busy || !!conflict}
+                    onClick={() =>
+                      act(
+                        {
+                          op: "decide",
+                          data: { id, status: "approved", comment: "" },
+                        },
+                        "Approved and published.",
+                      )
+                    }
+                  >
+                    {busy ? "Please wait…" : "Approve and Publish"}
+                  </button>
+                  <button
+                    className="rr-danger"
+                    disabled={busy}
+                    onClick={() => {
+                      fail("");
+                      rejectDialog.current?.showModal();
+                    }}
+                  >
+                    Reject
+                  </button>
                 </nav>
+                <dialog
+                  className="rr-reject"
+                  ref={rejectDialog}
+                  aria-labelledby="reject-title"
+                  onCancel={(e) => {
+                    if (busy) e.preventDefault();
+                  }}
+                >
+                  <h2 id="reject-title">Reject changes</h2>
+                  <p>GGT will receive your reason and can revise this draft.</p>
+                  <form
+                    onSubmit={(e) => {
+                      e.preventDefault();
+                      if (comment.trim())
+                        void act(
+                          {
+                            op: "decide",
+                            data: { id, status: "rejected", comment },
+                          },
+                          "Rejected. The draft is available for correction.",
+                        );
+                    }}
+                  >
+                    <label>
+                      Reason for rejection
+                      <textarea
+                        autoFocus
+                        required
+                        value={comment}
+                        onChange={(e) => setComment(e.target.value)}
+                        maxLength={2000}
+                        placeholder="What should the team change?"
+                      />
+                    </label>
+                    {error && <p role="alert">{error}</p>}
+                    <nav>
+                      <button
+                        type="button"
+                        disabled={busy}
+                        onClick={() => {
+                          rejectDialog.current?.close();
+                          setComment("");
+                          fail("");
+                        }}
+                      >
+                        Cancel
+                      </button>
+                      <button
+                        className="rr-danger"
+                        type="submit"
+                        disabled={!comment.trim() || busy}
+                      >
+                        Reject changes
+                      </button>
+                    </nav>
+                  </form>
+                </dialog>
               </>
             ) : (
               <aside>
@@ -293,109 +353,6 @@ export function ReviewRoom({
               </aside>
             )}
           </div>
-        ) : tab === "Accounts" ? (
-          <>
-            <div className="rr-card">
-              <h2>Invite a Mahal admin</h2>
-              <p>
-                Access is limited to editing and submitting proposals. The
-                activation link expires in 24 hours.
-              </p>
-              <form
-                onSubmit={(e) => {
-                  e.preventDefault();
-                  const data = Object.fromEntries(
-                    new FormData(e.currentTarget),
-                  );
-                  void act({ op: "invite", data }, "Invitation ready.");
-                  e.currentTarget.reset();
-                }}
-              >
-                <input
-                  required
-                  name="name"
-                  aria-label="Name"
-                  placeholder="Full name"
-                  minLength={2}
-                />
-                <input
-                  required
-                  name="email"
-                  aria-label="Email"
-                  placeholder="Work email"
-                  type="email"
-                />
-                <button className="rr-primary" disabled={busy}>
-                  Create invitation
-                </button>
-              </form>
-              {invite && (
-                <label>
-                  Share privately with the intended user only
-                  <input
-                    aria-label="Activation link"
-                    readOnly
-                    value={invite}
-                    onFocus={(e) => e.target.select()}
-                  />
-                </label>
-              )}
-            </div>
-            {admin.people.map((p) => (
-              <div key={p.id} className="rr-card rr-meta">
-                <div>
-                  <b>{p.name}</b>
-                  <p>
-                    {p.email} ·{" "}
-                    {p.revoked
-                      ? "Revoked"
-                      : p.invited
-                        ? "Invited"
-                        : p.active
-                          ? "Active"
-                          : "Suspended"}
-                  </p>
-                </div>
-                {!p.revoked && (
-                  <nav>
-                    {[
-                      p.active || p.invited ? "suspend" : "resume",
-                      "reissue",
-                      "revoke",
-                    ].map((op) => (
-                      <button
-                        className={op === "revoke" ? "rr-danger" : ""}
-                        key={op}
-                        disabled={busy}
-                        onClick={() => {
-                          if (
-                            confirm(
-                              (
-                                {
-                                  reissue:
-                                    "Invalidate current access and create a private activation link for ",
-                                  suspend: "End all sessions and suspend ",
-                                  resume: "Restore access for ",
-                                  revoke: "Permanently revoke access for ",
-                                } as Record<string, string>
-                              )[op] +
-                                p.email +
-                                "?",
-                            )
-                          )
-                            void act({ op, data: p.id }, "Account updated.");
-                        }}
-                      >
-                        {op === "reissue"
-                          ? "New invitation"
-                          : op[0].toUpperCase() + op.slice(1)}
-                      </button>
-                    ))}
-                  </nav>
-                )}
-              </div>
-            ))}
-          </>
         ) : tab === "History" ? (
           <div className="rr-card">
             <input
@@ -423,28 +380,6 @@ export function ReviewRoom({
                     </p>
                   </div>
                   <nav>
-                    <button
-                      onClick={async () => {
-                        if (revision?.id === r.id) {
-                          inspect(null);
-                          return;
-                        }
-                        try {
-                          const item = await api(
-                            undefined,
-                            "?revision=" + encodeURIComponent(r.id),
-                          );
-                          inspect({
-                            id: r.id,
-                            details: JSON.stringify(item.content, null, 2),
-                          });
-                        } catch (e) {
-                          fail((e as Error).message);
-                        }
-                      }}
-                    >
-                      {revision?.id === r.id ? "Close record" : "Full record"}
-                    </button>
                     {(r.document_id === "home" ||
                       activeDocument(r.document_id)) &&
                       r.current && (
@@ -492,7 +427,6 @@ export function ReviewRoom({
                         </>
                       )}
                   </nav>
-                  {revision?.id === r.id && <pre>{revision.details}</pre>}
                 </article>
               ))}
           </div>

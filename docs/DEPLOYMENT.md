@@ -1,40 +1,24 @@
-# G-Bevs approval release
+# G-Bevs release procedure
 
-Repository [GulbaharTobaccoInternational/g-bevs](https://github.com/GulbaharTobaccoInternational/g-bevs), Vercel project `g-bevs`, production branch `main`, Neon database `g-bevs-cms`. The previous deployment uses shared access. This branch retires that route and rejects legacy cookies.
-
-**Production gate** — Keep the public release in place until GTI has verified its access and explicitly approved the staging results. Do not promote the staging project to production. Do not send credentials or invitations automatically.
+Keep production and GitHub unchanged until the owner confirms both recipient lists, the passwords via the secure tool, the mail sender and service configuration, and permission to release.
 
 ## Protected staging
 
-The branch `feature/gti-approvals` disables automatic Vercel Git deployment via `vercel.json` because the original project's Preview environment inherits production variables. Push only the feature ref and deploy its reviewed commit explicitly to the separate protected `g-bevs-approvals-staging` project as Preview. Keep Vercel Authentication enabled. Never attach a live domain.
+Use the separate Vercel project `g-bevs-approvals-staging` with Vercel Authentication enabled. Use only a staging target. Keep the feature branch excluded from automatic Git builds in the live project, which previously shared Preview and Production settings. Never attach the custom domain here.
 
-Preview requires its own `GBEVS_STAGING_DATABASE_URL` using the dedicated `gbevs_preview` role, `gbevs_stage` database and verified TLS, plus a unique `CMS_MFA_KEY`. Both are Preview-only secrets. Email is disabled there. Apply migration 008 on the isolated target before using the editor. The temporary editor has an access deadline independent of invitation and session expiry. Use separate browser profiles for the two roles. Each browser must first pass Vercel Authentication.
+Set `GBEVS_SIMPLE_DATABASE_URL` in the protected Preview scope with the separate `gbevs_simple_preview` role on `gbevs_simple`, verified TLS and a dedicated Neon branch. Copy only published content and required assets. Use a separate sending-only Resend key in `GBEVS_SANDBOX_MAIL_KEY`. All previews route to simulated Resend addresses. Never promote the staging project or copy its credentials or test data to production.
 
-## Prepare safely
+## Password preparation
 
-1. Use Node 24 and a clean checkout. Run `npm ci`, `npm run typecheck`, `npm test` and `npm run build`. Keep the current release and its commit available. Keep any embedded PGlite server stopped while backing up, migrating or enrolling accounts on that same data directory.
-2. Separate Preview from Production using an independent database and keys. Disable external mail in test environments. For production, coordinate a content freeze and take a fresh full backup with the direct PostgreSQL connection. Use a private directory and restrictive permissions. Store encrypted off-host copies and test a restore on an isolated database. Preserve uploads and local data separately. Never place backups in the repository or in public assets.
-3. Configure server-only secrets in a trusted terminal and the matching environment. `DATABASE_URL` selects the persistent PostgreSQL database. Without it, local commands use embedded storage under `.data/postgres`. Verify the target database before each command. `CMS_ORIGIN` and `SITE_URL` must equal the canonical HTTPS origin including the correct www choice and no trailing slash. Redirect aliases to it. Use a trusted edge that overwrites forwarded client IPs. Use HTTPS. Never use a `NEXT_PUBLIC_` prefix.
-4. Generate a unique `CMS_MFA_KEY` of 32 cryptographically random bytes encoded as 64 hexadecimal characters with a secret manager. Save it separately from the database with restricted recovery access. The same key is needed to verify GTI logins after restarts. Changing it without re-enrollment locks reviewers out. Omit old PIN variables from the new release.
-5. Test the following on a restore first. Use a protected, operator-only instance of the candidate build for the real GTI check. Keep the public version in place. Apply the additive migration only after the backup and restore check. It adds private account workspaces, immutable submissions and decision records to the existing schema. It does not convert PIN identities into authorized users. The legacy one-time PGlite import is not part of this upgrade.
+On a trusted Mac with Node 24, run `npm run cms:passwords` from the checkout in a private terminal. Enter and repeat each new password. Use separate, randomly generated passphrases from a password manager. The editor requires 16 or more characters, GTI 24 or more. The utility saves only salted scrypt hashes in the ignored file `.data/team-passwords.json` with owner-only access. It makes no database changes. Never send passwords or hashes in chat or email.
 
-```sh
-npm run cms:migrate
-npm run cms:gti
-```
+## Approved production cutover
 
-## Verify access before promotion
+1. Obtain explicit sign-off. Freeze editorial writes, back up the database, media and configuration and verify restoration on an independent database. Block writes from old deployments and older credentials. Keep the previous public release available. Review any prior pending or private work before changing shared access.
+2. Use a trusted terminal with an explicit, verified `DATABASE_URL`. Run `npm ci`, `npm run typecheck`, `npm test` and `npm run build`. Run `npm run cms:migrate` to apply the additive approval and notification migrations. Apply prepared hashes with `node --import tsx scripts/approval-setup.ts apply` on the intended target only. This retains the role workspaces and expires existing team sessions. Use the same preparation and application steps to rotate credentials.
+3. Set server-only Production values for `CMS_ORIGIN` and `SITE_URL` to the canonical HTTPS origin with no trailing slash. Set `RESEND_API_KEY` to a sending-only key, `APPROVAL_FROM` to the verified sender `g-bevs@toolio-gti.com`, `APPROVAL_RECIPIENTS` to the approved comma-separated GTI list and `EDITOR_RECIPIENTS` to the approved GGT list. Enable real sending only by setting `GBEVS_LIVE_EMAIL=enabled` in Production. Check that no real recipients or production API keys are used in a preview.
+4. Verify GTI access on the protected candidate, then deploy only the approved release to the existing live project. Recheck both roles, protected fields, language selection and public rendering. Have the teams sign out after testing. For a rollback, freeze writes and restore the prior known-good public build with legacy administrative writes blocked. Reconcile any newer approvals before database recovery.
 
-The second command runs in a private interactive terminal with the intended GTI owner present. The owner supplies their real name and unique work email, stores the displayed private setup key in a time-based authenticator app (six digits every 30 seconds), enters a unique passphrase of at least 18 characters twice and verifies a code. Clear terminal scrollback. Never record these values in tickets, chat, Git or deployment logs. Repeat for an independent GTI recovery operator where authorized. Existing addresses cannot be silently taken over.
+## Delivery and recovery
 
-Wait for a fresh code. On the restricted candidate with the intended database and key, GTI must personally sign in at `/superadmin`, open History, Accounts and the editor, sign out and sign in again. Do not publish test changes on the real database. Stop if any verification fails. For lost GTI access, a trusted database operator should verify identity, disable the affected user and expire their sessions, then enroll a verified replacement through the terminal. Ordinary account invitations cannot grant GTI rights.
-
-Before promotion, block legacy administrative writes, retire old deployments with database write access, rotate their database credentials and close obsolete connections. Verify the new build with the final secrets. After GTI verification and release authorization, promote the tested commit through the existing GitHub and Vercel project. Recheck the public routes and private login on the canonical domain. Only GTI should then invite actual Mahal staff via [the account guide](CONTENT-STUDIO.md).
-
-## Checks and recovery
-
-On a disposable staging database only, set `QA_EMAIL` and `QA_PASSWORD` to an activated Mahal test account in the private process environment. Set `SMOKE_ORIGIN` and `QA_ORIGIN` to the isolated site's origin. Run `node scripts/staging-http-smoke.mjs` and `node scripts/qa-milano-browser.mjs` (requires Chrome and Playwright, optionally supplied via `PLAYWRIGHT_MODULE`). The automated approval tests in `npm test` create independent temporary storage and include failure injection. Review iPhone Safari and another iOS browser on a real device before handover.
-
-Optional email requires a Resend key in `RESEND_API_KEY`, a verified `APPROVAL_FROM`, an authorized comma-separated `APPROVAL_RECIPIENTS` list and the canonical `SITE_URL`. Messages link to the GTI review area. Test delivery in isolation with a separately approved recipient list. The request is already committed when delivery runs. In-app counts and reviewer feedback work independently.
-
-For content errors use History to restore approved text. If the release itself fails, freeze administrative writes, retain the latest database and audit records, and return public traffic to the known-good release with its legacy editing endpoints blocked. Do not reopen PIN-based writes or overwrite newer publications with an old dump. If database recovery is necessary, restore into a new isolated database, verify content and reconcile later activity before switching connections.
+Each decision or submission writes an email job in the same transaction. The server delivers jobs after the response. The authenticated inbox polls for outstanding work and retries failures with delay and provider idempotency keys. After eight attempts investigate the sender, key and provider logs. Check `approval_mail` for unsent records. A provider acceptance ID indicates acceptance, not human receipt. With no active inbox, retries wait until the next authenticated visit. Verify the intended deployment and recipient settings before requeuing failed jobs.

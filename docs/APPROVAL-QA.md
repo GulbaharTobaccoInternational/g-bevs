@@ -1,4 +1,27 @@
-# Approval release verification
+# GGT and GTI release candidate
+
+The release candidate keeps the existing production content. Only reviewed code and migrations belong in the release. The two English Sippy edits made in the separate staging database remain there.
+
+- A read-only PostgreSQL 18 dump restored successfully into a private local database. All 60 published documents and translations matched the source checksum. Both additive migrations ran on the restored database.
+- The restored copy provided 117 public screenshots across the group homepage, Sippy, Milano, Chillup and all nine products in English, Dari and Pashto. Chrome at 1440 px and WebKit at 768 and 390 px showed no missing images, overflow or public editor controls. The original public artwork was unchanged. The product arrows transitioned from Mango Nectar to Apple Drink in both engines. Mobile WebKit used the transparent still where video alpha was unavailable.
+- The protected staging build showed GGT and GTI at all three widths. Password-only login, saved private edits, restricted publishing, mandatory rejection feedback, corrected resubmission, exact approval, logout and restoration were exercised. The staging checksum returned to its own starting value after restoring the test page.
+- The sender domain was verified with sending enabled. Resend reported delivery of four workflow notices and a separate test of the dedicated sending-only key to simulated inboxes. Browser renders covered desktop and mobile email. No staff email was used. Operational inbox receipt and native iPhone Safari remain unverified.
+- A production push and deployment require owner confirmation of the distribution lists and secure password preparation. Repeat backup and verify live behavior during cutover.
+
+## Password-only staging verification
+
+Tested the protected, isolated approval preview from the local feature branch. GitHub and production remained unchanged. The two team passwords and deployment credentials are kept outside the repository.
+
+- TypeScript, the production build and all 28 automated tests passed. The build checked the 214 original public files against the local manifest.
+- The public homepage opened without an application login. Anonymous requests could not view private previews or use the CMS. Both roles signed in through a single password field. The server enforced secure cookies, role checks, cross-origin protection and logout. Unit tests covered throttling and password rotation.
+- Chrome displayed the three brand homepages in English, Dari and Pashto with pencils restricted to editable content. No horizontal overflow or pencils inside the header, navigation or footer were detected on these nine desktop views.
+- A mobile editor saved two Pashto Chillup fields with a typography change, reloaded and submitted them together. A separate mobile WebKit visitor saw only the public copy. GTI reviewed the comparison and both preview sizes. The server rejected an empty reason. A rejection preserved both fields for correction and resubmission. Approval updated staging. History restored the previous publication. All 60 published content values matched the baseline after rollback.
+- Resend reported delivery of both submissions, the rejection with feedback and the approval to simulated test recipients. The submission links opened the relevant protected request. Operational mailbox delivery requires the approved sender and recipient configuration.
+- The second full cycle passed after standardizing GTI timestamps on UTC. Browser checks included the Sippy artwork and Apple glass banner. A physical iPhone still requires an owner check.
+
+> Historical test report for the previous account-based release. The current workflow is described in [the editor guide](CONTENT-STUDIO.md).
+
+## Previous release verification
 
 The checkpoint is local on `feature/gti-approvals`. The earlier version is saved at `checkpoint/before-approvals-8f6481b`. The production application and access method remain unchanged.
 

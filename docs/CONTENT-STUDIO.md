@@ -1,25 +1,21 @@
-# Editing G-Bevs
+# G-Bevs editing and approvals
 
-Use this guide after GTI activates the approval release. The public pages remain open to everyone.
+The public website opens without a password. On protected staging links, first sign in to Vercel if prompted. Use separate browser profiles or a private window to test the two roles at the same time.
 
-## Mahal General Trading
+## GGT — Gulbahar General Trading
 
-1. Open the private invitation from GTI in a signed-out browser within 24 hours. Create a unique passphrase of at least 14 characters. Sign in at `/admin` with your email and passphrase. Leave the GTI code blank.
-2. Choose a brand and language, then follow the website links to your product. Select a pencil, change the text and optionally expand Typography. Use **Save Change**. Cancel closes an unsaved preview.
-3. Check the desktop and mobile views. Save as many related fields as needed. Drafts remain private to your account across refreshes. The language of each edit is recorded. Logos, navigation, footer, media and layout have no pencils.
-4. Open the unsent count, check all the pages and languages, discard unwanted individual edits, then choose **Submit for Approval**. Your preview returns to the live pages. Select **My submissions** to reopen the submitted preview. Further edits start a separate draft.
-5. Look for a decision badge in the editor. **Pending Approval** means GTI has the batch. **Approved and Published** means it is live. **Rejected** closes it without publishing. For **Changes Requested**, read the feedback and open the request as a draft. Submit or clear other unsent edits first. Make corrections, check them against the latest website, then submit again.
-6. If the version has changed, refresh and check the live page in a separate tab. Reopen and save affected fields against the new version, or discard them. If the text does not fit, shorten it or adjust typography.
+1. Open `/admin` with the editor password. Choose your brand and language. Follow the website links to the page you need.
+2. Click a pencil, edit your words and choose **Save Change**. You can expand Typography and check the result on desktop and phone. The draft is private to the editing team. Everyone using that password shares one draft, so coordinate before submitting.
+3. Open **Draft** to check the changes across all pages and languages. Remove any unwanted changes. **Submit for approval** sends the entire batch to GTI. Look for **Awaiting Approval**. New edits go into a fresh draft.
+4. **Approved** means the changes are published. For **Rejected**, open the rejection message, read the reason and choose **Edit again**. Finish any other draft first. Correct the copy and submit again. If a page changed in the meantime, refresh and check the latest copy before saving the affected fields again.
+5. Choose **Sign out** in the submissions window when finished. Exiting the editor opens the public website and keeps your session active.
 
-The editor supports English, Dari and Pashto. Scroll up to reveal the toolbar. **Exit editing** opens the public page. Use **Sign out** inside My submissions before leaving a shared computer. If your link expires or you lose your password, ask GTI for a new invitation. Never share passwords.
+## GTI — Gulbahar Tobacco International
 
-## GTI
+Open the **Review Changes** link from the notification or visit `/superadmin` and enter the GTI password. Check each highlighted difference. Open the proposed pages and switch between desktop and mobile views.
 
-Sign in at `/superadmin` with your own email, passphrase and current six-digit authenticator code. **Open editor** uses the same private editing workflow.
+- **Approve and Publish** releases the exact batch together. The editors receive a confirmation.
+- **Reject** requires a reason. The editors receive the explanation and can correct the preserved proposal. If another submission changed the same page, reject and ask the editors to verify the new version.
+- **Decisions** shows past submissions. **History** lets you inspect earlier revisions. **Restore** publishes the older editable text and typography for that page and language, retaining the current artwork and structure.
 
-- **Pending** shows all requests. Check the submitter, each language, the highlighted copy differences and typography. Open each affected page via **Preview proposal** and check both desktop and phone modes. The preview uses the submitted page version.
-- **Approve & Publish** publishes the complete batch. Return it with a comment if one field needs revision or a page has changed. Reject with a comment to close the proposal. Decisions and earlier versions remain available.
-- **History** includes legacy revisions. Filter by page or language. Use **Full record** for stored details and **View** for supported pages. **Restore** creates a new publication from an earlier published page’s editable text and typography in that language. It preserves current artwork, protected fields and layout. Check the whole page first.
-- **Accounts** manages Mahal editors only. Verify the person and work email before creating an invitation. Send its single-use link directly via an approved private channel. A new invitation invalidates previous access. Suspend ends all sessions. Resume reinstates an activated account. Revoke permanently disables it and keeps its history.
-
-Review notifications refresh while the editor or review screen is open. Email alerts are optional. See [deployment and account setup](DEPLOYMENT.md).
+Keep each password within its designated team. The history identifies the team, not an individual person. Ask the operator to rotate passwords when team membership changes.

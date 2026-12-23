@@ -1,13 +1,13 @@
 import { cookies } from "next/headers";
 import { z } from "zod";
 import { checkOrigin, HttpError } from "@/lib/cms/auth";
-import { signIn, endSession, activate, cookieName } from "@/lib/cms/accounts";
+import { signIn, endSession, cookieName } from "@/lib/cms/accounts";
 import { requestUser } from "@/lib/cms/request-user";
 export const runtime = "nodejs";
 export async function GET() {
   const user = await requestUser();
   return user
-    ? Response.json({ user })
+    ? Response.json({ role: user.role })
     : Response.json({ error: "Sign in required." }, { status: 401 });
 }
 export async function POST(request: Request) {
@@ -18,12 +18,9 @@ export async function POST(request: Request) {
     if (Number(request.headers.get("content-length")) > 4096)
       throw new HttpError(413, "Request is too large.");
     const body = await request.json();
-    if (body?.token) {
-      await activate(body, client);
-      return Response.json({ ok: true });
-    }
-    const { token, superAdmin } = await signIn(body, client);
-    (await cookies()).set(cookieName, token, {
+    const jar = await cookies();
+    const { token } = await signIn(body, client, jar.get(cookieName)?.value);
+    jar.set(cookieName, token, {
       httpOnly: true,
       secure:
         !!process.env.VERCEL || new URL(request.url).protocol === "https:",
@@ -31,7 +28,7 @@ export async function POST(request: Request) {
       path: "/",
       maxAge: 28800,
     });
-    return Response.json({ superAdmin });
+    return Response.json({ ok: true });
   } catch (e) {
     return Response.json(
       {
@@ -39,7 +36,7 @@ export async function POST(request: Request) {
           e instanceof HttpError
             ? e.message
             : e instanceof z.ZodError
-              ? "Enter valid account details."
+              ? "Enter your password."
               : "Sign-in unavailable.",
       },
       { status: e instanceof HttpError ? e.status : 400 },

@@ -1,6 +1,6 @@
 # G-Bevs website and visual editor
 
-The public website presents [Sippy](https://www.g-bevs.com/en/sippy-home-english), [Milano](https://www.g-bevs.com/en/milano) and [Chillup](https://www.g-bevs.com/en/chillup) in English, Dari and Pashto. Individual accounts use the [pencil editor and GTI review workflow](docs/CONTENT-STUDIO.md). Follow the [release gate](docs/DEPLOYMENT.md) before any push or promotion.
+The public website presents [Sippy](https://www.g-bevs.com/en/sippy-home-english), [Milano](https://www.g-bevs.com/en/milano) and [Chillup](https://www.g-bevs.com/en/chillup) in English, Dari and Pashto. Two password-protected team roles use the [pencil editor and GTI review workflow](docs/CONTENT-STUDIO.md). Follow the [release gate](docs/DEPLOYMENT.md) before any push or promotion.
 
 Use Node 24 and the existing GitHub `main` → Vercel `g-bevs` workflow. See [deployment instructions](docs/DEPLOYMENT.md), [Chillup reconstruction and review notes](docs/CHILLUP.md) and [Milano QA](docs/milano-2026/validation.md).
 
@@ -37,7 +37,7 @@ npm run dev
 
 Open the URLs above. Content initializes once, then persists in `.data/postgres`; it is never reseeded over existing edits. The default local database is PGlite, an embedded PostgreSQL engine. Only one running application process may open that directory. Stop the server before bootstrap, backup, or maintenance commands.
 
-For a new local checkout, use a private local MFA key and follow [migration and GTI setup](docs/DEPLOYMENT.md). Keep the server stopped for embedded database commands.
+For a new local checkout, follow [migration and GTI setup](docs/DEPLOYMENT.md). Keep the server stopped for embedded database commands.
 
 ## Verify and run the production build locally
 
@@ -59,8 +59,8 @@ Contact, FAQ, terms, careers, offices, regulations, certifications and permissio
 ## Documentation
 
 - [Editor guide](docs/CONTENT-STUDIO.md): edit website text, preview typography and submit batches for approval.
-- [Deployment and GTI setup](docs/DEPLOYMENT.md) covers release safeguards and account enrollment.
-- [Approval release QA](docs/APPROVAL-QA.md) records the current results and limitations. [Earlier CMS QA](docs/CMS-QA.md) is historical.
+- [Deployment and GTI setup](docs/DEPLOYMENT.md) covers release safeguards and password preparation.
+- [Approval release QA](docs/APPROVAL-QA.md) covers the password-only staging checks and the earlier release. [Earlier CMS QA](docs/CMS-QA.md) is historical.
 - [Reconstruction map](docs/RECONSTRUCTION.md): editable artwork, exact residual limitations and asset provenance.
 - [Progress and original audit](docs/IMPLEMENTATION-PROGRESS.md).
 - [Original homepage README](docs/ORIGINAL-README.md) and existing `docs/EDGE-DROPLET-QA.md`: historical baseline, not current CMS behavior.

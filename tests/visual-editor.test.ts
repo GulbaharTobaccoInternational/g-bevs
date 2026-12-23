@@ -8,13 +8,11 @@ import { getPublished, saveDraft, getDraft } from "../src/lib/cms/service";
 import { ensureSeed } from "../src/lib/cms/seed";
 import { database, connectionForEnvironment } from "../src/lib/cms/db";
 import {
-  authenticator,
   signIn,
   sessionUser,
   endSession,
-  setupGTI,
-  activate,
-  manage,
+  teamRecords,
+  configureTeams,
 } from "../src/lib/cms/accounts";
 import {
   decide,
@@ -26,51 +24,33 @@ import {
   visualSnapshot,
 } from "../src/lib/cms/visual-service";
 import type { User, Locale } from "../src/lib/cms/model";
-let gti: User, writer: User, other: User;
+let gti: User, writer: User;
 const password = () => randomBytes(24).toString("hex");
 const pass = password(),
-  email = "writer@example.test",
-  client = "test";
-async function enroll(email: string) {
-  const result = await manage(gti, "invite", { name: "QA Writer", email });
-  const form = { token: result.token, password: pass };
-  await activate(form, client);
-  await assert.rejects(activate(form, client), { status: 400 });
-  const { token } = await signIn({ email, password: pass }, client);
-  return (await sessionUser(token))!;
-}
+  review = password(),
+  client = "isolated";
 before(async () => {
   delete process.env.DATABASE_URL;
   delete process.env.VERCEL;
   process.env.CMS_DATA_DIR = await mkdtemp(
     path.join(tmpdir(), "gbevs-visual-"),
   );
-  process.env.CMS_MFA_KEY = randomBytes(32).toString("hex");
+
   await ensureSeed();
   const db = await database();
-  for (const sql of (await readFile("db/008_approvals.sql", "utf8"))
-    .split(";")
-    .map((s) => s.trim())
-    .filter(Boolean))
-    await db.query(sql);
-  const address = "reviewer@example.test",
-    otp = authenticator(address),
-    credentials = { email: address, password: password() };
-  await setupGTI(
-    { email: address, name: "QA GTI" },
-    credentials.password,
-    otp.secret.base32,
-    otp.generate(),
-  );
-  await assert.rejects(signIn(credentials, client), { status: 401 });
-  const login = {
-    ...credentials,
-    code: otp.generate({ timestamp: Date.now() + 30000 }),
-  };
-  gti = (await sessionUser((await signIn(login, client)).token))!;
-  await assert.rejects(signIn(login, client), { status: 401 });
-  writer = await enroll(email);
-  other = await enroll("other@example.test");
+  for (const path of ["db/008_approvals.sql", "db/009_approval_mail.sql"])
+    for (const sql of (await readFile(path, "utf8"))
+      .split(";")
+      .map((s) => s.trim())
+      .filter(Boolean))
+      await db.query(sql);
+  await configureTeams(await teamRecords(pass, review));
+  gti = (await sessionUser(
+    (await signIn({ area: "review", password: review }, client)).token,
+  ))!;
+  writer = (await sessionUser(
+    (await signIn({ area: "editor", password: pass }, client)).token,
+  ))!;
 });
 const cursor = async (u: User) => (await overview(u)).desk.version;
 const send = async (u: User) =>
@@ -123,8 +103,7 @@ test("private workspaces, immutable batches, conflict detection, transactional r
   await save(writer, "Later");
   assert.equal((await overview(writer)).desk.changes.length, 1);
   assert.equal((await overview(gti)).requests[0].changes.length, 3);
-  assert.equal((await overview(other)).requests.length, 0);
-  await assert.rejects(visualSnapshot(other, first), { status: 403 });
+  assert.equal((await overview(gti)).desk.changes.length, 0);
   const preview = (await visualSnapshot(gti, first)).editions.find(
     (e) => e.id === id && e.locale === locale,
   )!;
@@ -137,9 +116,12 @@ test("private workspaces, immutable batches, conflict detection, transactional r
   await assert.rejects(decide(writer, decision), { status: 403 });
   await assert.rejects(management(writer), { status: 403 });
   await assert.rejects(rollback(writer, "x", "y"), { status: 403 });
-  await assert.rejects(manage(writer, "invite", {}), { status: 403 });
-  await save(other, "Conflict");
-  const second = await send(other);
+  await assert.rejects(
+    decide(gti, { ...decision, status: "rejected", comment: "   " }),
+    { status: 400 },
+  );
+  await save(writer, "Conflict");
+  const second = await send(writer);
   const db = await database();
   await db.query(
     "ALTER TABLE review_decisions ADD CONSTRAINT forced_failure CHECK(comment <> 'fail deliberately')",
@@ -150,7 +132,15 @@ test("private workspaces, immutable batches, conflict detection, transactional r
   );
   assert.deepEqual(await get(), original);
   assert.deepEqual(await get("en"), en);
-  assert.equal((await overview(writer)).requests[0].status, "pending");
+  assert.equal(
+    (await overview(writer)).requests.find((r) => r.id === first)?.status,
+    "pending",
+  );
+  assert.equal(
+    (await db.query("select * from approval_mail where event='approved'")).rows
+      .length,
+    0,
+  );
   const results = await Promise.allSettled([
     decide(gti, decision),
     decide(gti, decision),
@@ -167,28 +157,34 @@ test("private workspaces, immutable batches, conflict detection, transactional r
     )!.fields.body,
     "Private draft",
   );
-  assert.equal((await overview(writer)).requests[0].seen, false);
+  assert.equal(
+    (await overview(writer)).requests.find((r) => r.id === first)!.seen,
+    false,
+  );
   await seen(writer, first);
-  assert.equal((await overview(writer)).requests[0].seen, true);
+  assert.equal(
+    (await overview(writer)).requests.find((r) => r.id === first)!.seen,
+    true,
+  );
   await assert.rejects(decide(gti, { ...decision, id: second }), {
     status: 409,
   });
-  await assert.rejects(send(writer), { status: 409 });
-  await decide(gti, { id: second, status: "returned", comment: "Revise" });
-  await editWorkspace(other, {
+
+  await decide(gti, { id: second, status: "rejected", comment: "Revise" });
+  await editWorkspace(writer, {
     op: "revise",
     id: second,
-    cursor: await cursor(other),
+    cursor: await cursor(writer),
   });
-  await save(other, "Corrected");
-  await save(other, "تازه", "fa-AF");
-  const third = await send(other);
-  assert.equal((await overview(other)).requests[0].parent, second);
+  await save(writer, "Corrected");
+  await save(writer, "تازه", "fa-AF");
+  const third = await send(writer);
+  assert.equal((await overview(writer)).requests[0].parent, second);
   await assert.rejects(
-    editWorkspace(other, {
+    editWorkspace(writer, {
       op: "revise",
       id: second,
-      cursor: await cursor(other),
+      cursor: await cursor(writer),
     }),
     { status: 403 },
   );
@@ -198,7 +194,8 @@ test("private workspaces, immutable batches, conflict detection, transactional r
     comment: "Keep original",
   });
   assert.deepEqual(await get("fa-AF"), fa);
-  const entry = (await overview(writer)).requests[0].changes[0];
+  const entry = (await overview(writer)).requests.find((r) => r.id === first)!
+    .changes[0];
   const current = (await management(gti)).history.find(
     (r) =>
       r.document_id === id && r.locale === locale && r.action === "approval",
@@ -279,44 +276,30 @@ test("layout, navigation, footer, languages, media and malformed typography are 
     status: 403,
   });
 });
-test("account controls end sessions, prevent role escalation and throttle failures", async () => {
-  const cred = { email, password: pass };
+test("password separation, rotation, strict login input, logout and throttling", async () => {
+  const cred = { area: "editor", password: pass };
+  await assert.rejects(teamRecords(pass, pass));
+  await assert.rejects(teamRecords(pass, "short"));
+  await assert.rejects(signIn({ ...cred, role: "administrator" }, client));
+  await assert.rejects(signIn({ ...cred, area: "review" }, client), {
+    status: 401,
+  });
+  await assert.rejects(signIn({ ...cred, password: review }, client), {
+    status: 401,
+  });
   const first = await signIn(cred, client);
   await endSession(first.token);
   assert.equal(await sessionUser(first.token), null);
   const second = await signIn(cred, client);
-  const db = await database();
-  await db.query(
-    "UPDATE editorial_accounts SET valid_until=now()-interval '1 minute' WHERE user_id=$1",
-    [writer.id],
-  );
+  await configureTeams(await teamRecords(password(), password()));
   assert.equal(await sessionUser(second.token), null);
-  await assert.rejects(signIn(cred, client), { status: 401 });
-  await db.query(
-    "UPDATE editorial_accounts SET valid_until=NULL WHERE user_id=$1",
-    [writer.id],
-  );
-  assert.equal((await sessionUser(second.token))?.id, writer.id);
-  await manage(gti, "suspend", writer.id);
-  assert.equal(await sessionUser(second.token), null);
-  await assert.rejects(signIn(cred, client), { status: 401 });
-  await assert.rejects(manage(gti, "suspend", gti.id), { status: 403 });
-  await assert.rejects(
-    manage(gti, "invite", { email, name: "QA", role: "administrator" }),
-  );
-  await manage(gti, "resume", writer.id);
-  const third = await signIn(cred, client);
-  await manage(gti, "revoke", writer.id);
-  assert.equal(await sessionUser(third.token), null);
-  await assert.rejects(manage(gti, "resume", writer.id), { status: 403 });
   for (let i = 0; i < 8; i++)
-    await assert.rejects(signIn(cred, client), { status: 401 });
-  await assert.rejects(signIn(cred, client), { status: 429 });
+    await assert.rejects(signIn(cred, "rate-limit"), { status: 401 });
+  await assert.rejects(signIn(cred, "rate-limit"), { status: 429 });
 });
-
 test("preview requires isolated credentials even when a production URL exists", () => {
   const stage =
-    "postgresql://gbevs_preview@host/gbevs_stage?sslmode=verify-full";
+    "postgresql://gbevs_simple_preview@host/gbevs_simple?sslmode=verify-full";
   const env = {
     NODE_ENV: "test",
     VERCEL_ENV: "preview",
@@ -326,11 +309,11 @@ test("preview requires isolated credentials even when a production URL exists", 
   assert.throws(() =>
     connectionForEnvironment({
       ...env,
-      GBEVS_STAGING_DATABASE_URL: env.DATABASE_URL,
+      GBEVS_SIMPLE_DATABASE_URL: env.DATABASE_URL,
     }),
   );
   assert.equal(
-    connectionForEnvironment({ ...env, GBEVS_STAGING_DATABASE_URL: stage }),
+    connectionForEnvironment({ ...env, GBEVS_SIMPLE_DATABASE_URL: stage }),
     stage,
   );
   assert.equal(

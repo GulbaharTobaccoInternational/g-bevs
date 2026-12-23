@@ -3,11 +3,8 @@ import { readFile, readdir } from "node:fs/promises";
 import { createHash } from "node:crypto";
 
 const origin = process.env.SMOKE_ORIGIN || "http://127.0.0.1:3000";
-const { QA_EMAIL: email, QA_PASSWORD: password } = process.env;
-assert(
-  email && password,
-  "Use an isolated Mahal test account via QA_EMAIL and QA_PASSWORD.",
-);
+const { QA_PASSWORD: password } = process.env;
+assert(password, "Use the isolated staging editor password via QA_PASSWORD.");
 const request = (path, options = {}) =>
   fetch(origin + path, { redirect: "manual", ...options });
 const root = await request("/");
@@ -44,7 +41,7 @@ assert.equal(
 const login = await request("/api/auth", {
   method: "POST",
   headers: { Origin: origin, "Content-Type": "application/json" },
-  body: JSON.stringify({ email, password }),
+  body: JSON.stringify({ area: "editor", password }),
 });
 assert.equal(login.status, 200);
 const setCookie = login.headers.get("set-cookie");
@@ -148,7 +145,7 @@ for (const [id, section, field] of [
     typography: { weight: 700 },
   };
   assert.equal(
-    (await write({ op: "saveChange", cursor: 0, base: "unknown", data }))
+    (await write({ op: "saveChange", cursor: snapshot.desk.version, base: "unknown", data }))
       .status,
     403,
   );
@@ -191,7 +188,7 @@ console.log(
     publicSite: true,
     adminGate: true,
     sharedPinDisabled: true,
-    individualSession: true,
+    roleSession: true,
     locales: 3,
     protectedFields: true,
     unauthenticatedWritesRejected: true,

@@ -118,7 +118,7 @@ try {
   // Authenticate only after checking the public layouts.
   const login = await ctx.request.post(origin + "/api/auth", {
     headers: { Origin: origin },
-    data: { email: process.env.QA_EMAIL, password: process.env.QA_PASSWORD },
+    data: { area: "editor", password: process.env.QA_PASSWORD },
   });
   assert.equal(login.status(), 200);
   const site = p.frameLocator(".ve-stage iframe"),

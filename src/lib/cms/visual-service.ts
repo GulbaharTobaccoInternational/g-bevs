@@ -1,3 +1,4 @@
+import { queueMail } from "./mail";
 import { randomUUID } from "node:crypto";
 import { isDeepStrictEqual as equal } from "node:util";
 import { z } from "zod";
@@ -208,6 +209,7 @@ export const draftAction = z.discriminatedUnion("op", [
   z.object({ op: z.literal("submit"), cursor: z.number().int() }).strict(),
 ]);
 export async function editWorkspace(user: User, raw: unknown) {
+  if (user.role !== "editor") throw denied();
   const a = draftAction.parse(raw);
   if (a.op === "saveChange") {
     if (!editable(a.data) || a.data.typography.spacing !== undefined)
@@ -264,7 +266,7 @@ export async function editWorkspace(user: User, raw: unknown) {
       const source = await review(tx, user, a.id);
       if (
         source.author !== user.id ||
-        source.status !== "returned" ||
+        !["returned", "rejected"].includes(source.status) ||
         source.resubmitted
       )
         throw denied();
@@ -286,6 +288,7 @@ export async function editWorkspace(user: User, raw: unknown) {
         "INSERT INTO review_requests(id,author,changes,parent) VALUES($1,$2,$3,$4)",
         [requestId, user.id, JSON.stringify(changes), parent],
       );
+      await queueMail(tx, requestId, "submitted");
       await audit(tx, user.id, "submit for approval", null, null, {
         requestId,
         count: changes.length,
@@ -372,7 +375,7 @@ async function publish(
 export const decision = z
   .object({
     id: z.uuid(),
-    status: z.enum(["approved", "returned", "rejected"]),
+    status: z.enum(["approved", "rejected"]),
     comment: z.string().trim().max(2000),
   })
   .strict();
@@ -409,6 +412,7 @@ export async function decide(user: User, raw: unknown) {
       "INSERT INTO review_decisions(request_id,reviewer,status,comment,published) VALUES($1,$2,$3,$4,$5)",
       [id, user.id, status, comment, JSON.stringify(published)],
     );
+    await queueMail(tx, id, status);
     await audit(tx, user.id, "decision " + status, null, null, {
       id,
       comment,
@@ -453,18 +457,6 @@ const released = [
 export async function management(user: User) {
   requireGTI(user);
   const db = await database();
-  const people = (
-    await db.query<{
-      id: string;
-      name: string;
-      email: string;
-      active: boolean;
-      invited: boolean;
-      revoked: boolean;
-    }>(
-      "SELECT u.id,u.name,u.email,u.active,a.invitation IS NOT NULL invited,a.revoked FROM users u JOIN editorial_accounts a ON u.id=a.user_id WHERE u.role='editor' ORDER BY u.name",
-    )
-  ).rows;
   const history = (
     await db.query<{
       id: string;
@@ -482,7 +474,7 @@ export async function management(user: User) {
       [released],
     )
   ).rows;
-  return { people, history };
+  return { history };
 }
 export type Management = Awaited<ReturnType<typeof management>>;
 export async function historyEntry(user: User, id: string) {

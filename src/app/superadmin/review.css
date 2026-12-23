@@ -232,3 +232,51 @@
     font-size: 22px;
   }
 }
+.rr .rr-actions {
+  margin-top: 10px;
+  gap: 12px;
+}
+.rr-actions button {
+  min-height: 48px;
+}
+.rr .rr-reject {
+  border: 0;
+  background: white;
+  color: inherit;
+  padding: clamp(20px, 4vw, 34px);
+  border-radius: 24px;
+  margin: auto;
+  width: min(470px, 92vw);
+  max-height: 90dvh;
+  box-shadow: 0 18px 65px #051d2330;
+}
+.rr-reject::backdrop {
+  background: #03241766;
+  backdrop-filter: blur(4px);
+}
+.rr-reject form,
+.rr-reject label {
+  display: block;
+}
+.rr .rr-reject textarea {
+  min-height: 125px;
+}
+.rr-reject nav {
+  justify-content: flex-end;
+}
+.rr-reject .rr-danger {
+  color: white;
+  background: #a83325;
+}
+@media (max-width: 460px) {
+  .rr nav.rr-tabs {
+    grid-template-columns: 1.2fr 1fr 1fr;
+  }
+  .rr .rr-tabs button {
+    padding: 10px 4px;
+  }
+  .rr .rr-actions {
+    display: grid;
+    grid-template-columns: 1fr auto;
+  }
+}

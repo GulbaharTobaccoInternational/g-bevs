@@ -6,14 +6,14 @@ import type { Overview, Review } from "@/lib/cms/visual-service";
 export const words = {
   en: {
     draft: "Draft",
-    unsent: "unsent changes",
-    submit: "Submit for Approval",
-    list: "My submissions",
-    pending: "Pending Approval",
-    approved: "Approved and Published",
-    returned: "Changes Requested",
+    unsent: "edits",
+    submit: "Submit for approval",
+    list: "Submissions",
+    pending: "Awaiting Approval",
+    approved: "Approved",
+    returned: "Rejected",
     rejected: "Rejected",
-    revise: "Open as draft to revise",
+    revise: "Edit again",
     discard: "Discard",
     logout: "Sign out",
     preview: "Preview",
@@ -35,10 +35,10 @@ export const words = {
     submit: "ارسال برای تأیید",
     list: "درخواست‌های من",
     pending: "در انتظار تأیید",
-    approved: "تأیید و نشر شد",
-    returned: "نیاز به اصلاح",
+    approved: "تأیید شد",
+    returned: "رد شد",
     rejected: "رد شد",
-    revise: "اصلاح و ارسال مجدد",
+    revise: "ویرایش مجدد",
     discard: "حذف تغییر",
     logout: "خروج از حساب",
     preview: "پیش‌نمایش",
@@ -60,10 +60,10 @@ export const words = {
     submit: "د تصویب لپاره واستوئ",
     list: "زما غوښتنې",
     pending: "د تصویب په تمه",
-    approved: "تصویب او خپور شو",
-    returned: "سمون ته اړتیا لري",
+    approved: "تصویب شو",
+    returned: "رد شو",
     rejected: "رد شو",
-    revise: "سمون او بیا لېږل",
+    revise: "بیا سمول",
     discard: "بدلون لرې کړئ",
     logout: "له حسابه وتل",
     preview: "مخکتنه",
@@ -97,7 +97,8 @@ export async function api(body?: unknown, query = "") {
 }
 export async function logout() {
   const result = await fetch("/api/auth", { method: "DELETE" });
-  location.replace(result.ok ? "/admin" : "/");
+  if (result.ok) location.replace(location.pathname);
+  else location.reload();
 }
 export function WorkflowBar({
   desk,
@@ -122,6 +123,35 @@ export function WorkflowBar({
   const own = requests.filter((x) => x.mine);
   const count = own.filter((x) => !x.seen && x.status !== "pending").length;
   const latest = useRef(0);
+  const [sent, confirmSent] = useState(false);
+  const [feedback, focusOn] = useState("");
+  useEffect(() => {
+    if (preview) return;
+    const url = new URL(location.href);
+    const key = url.searchParams.get("feedback");
+    if (key) {
+      focusOn(key);
+      ref.current?.showModal();
+      url.searchParams.delete("feedback");
+      history.replaceState(null, "", url);
+    }
+    if (sessionStorage.getItem("gbevs-submitted")) {
+      sessionStorage.removeItem("gbevs-submitted");
+      confirmSent(true);
+      const timeout = setTimeout(() => confirmSent(false), 5000);
+      return () => clearTimeout(timeout);
+    }
+  }, [preview]);
+  useEffect(() => {
+    if (feedback && requests.length) {
+      const node = document.getElementById("review-" + feedback);
+      if (node) {
+        node.scrollIntoView({ block: "center" });
+        focusOn("");
+      }
+    }
+  }, [feedback, requests]);
+
   function refresh() {
     const seq = ++latest.current;
     api()
@@ -138,14 +168,17 @@ export function WorkflowBar({
     const id = setInterval(refresh, 25000);
     return () => clearInterval(id);
   }, [desk.version, preview]);
-  async function act(op: string, extra = {}) {
+  async function act(op: string, extra = {}, path?: string) {
     if (busy) return;
     setBusy(true);
     setError("");
     try {
       await api({ op, cursor: desk.version, ...extra });
-      location.reload();
+      if (op === "submit") sessionStorage.setItem("gbevs-submitted", "yes");
+      if (path) location.assign("/admin?path=" + encodeURIComponent(path));
+      else location.reload();
     } catch (e) {
+      ref.current?.showModal();
       setBusy(false);
       setError(
         (e as { status: number }).status === 409 ? t.conflict : t.failed,
@@ -173,6 +206,11 @@ export function WorkflowBar({
     );
   return (
     <div className="wf-bar" data-reviewer={superAdmin}>
+      {sent && (
+        <div className="ve-message" role="status">
+          ✓ {t.sent}
+        </div>
+      )}
       <button
         type="button"
         className="wf-inbox"
@@ -181,9 +219,10 @@ export function WorkflowBar({
       >
         {desk.changes.length ? (
           <>
-            {desk.changes.length}
-            <span className="wf-unsent">{" " + t.unsent}</span>
+            {t.draft} · {desk.changes.length}
           </>
+        ) : own[0] ? (
+          t[own[0].status]
         ) : (
           t.list
         )}
@@ -194,7 +233,11 @@ export function WorkflowBar({
         )}
       </button>
       {!!desk.changes.length && (
-        <button className="wf-submit" onClick={show}>
+        <button
+          className="wf-submit"
+          disabled={busy}
+          onClick={() => (stale ? show() : act("submit"))}
+        >
           {t.submit}
         </button>
       )}
@@ -217,7 +260,7 @@ export function WorkflowBar({
         {desk.changes.length > 0 && (
           <section>
             <h3>
-              {t.draft} · {desk.changes.length} {t.unsent}
+              {t.draft} · {desk.changes.length}
             </h3>
             {desk.changes.map((c, i) => (
               <article key={i}>
@@ -247,7 +290,7 @@ export function WorkflowBar({
         )}
         {!own.length && !desk.changes.length && <p>{t.empty}</p>}
         {own.map((r) => (
-          <article key={r.id}>
+          <article key={r.id} id={"review-" + r.id}>
             <div className="wf-head">
               <strong className={"wf-status " + r.status}>{t[r.status]}</strong>{" "}
               <small>
@@ -275,15 +318,18 @@ export function WorkflowBar({
                 </span>
               </p>
             ))}
-            {r.status === "returned" && !r.resubmitted && (
-              <button
-                className="wf-submit"
-                disabled={busy || !!desk.changes.length}
-                onClick={() => act("revise", { id: r.id })}
-              >
-                {t.revise}
-              </button>
-            )}
+            {(r.status === "rejected" || r.status === "returned") &&
+              !r.resubmitted && (
+                <button
+                  className="wf-submit"
+                  disabled={busy || !!desk.changes.length}
+                  onClick={() =>
+                    act("revise", { id: r.id }, href(r.changes[0]))
+                  }
+                >
+                  {t.revise}
+                </button>
+              )}
           </article>
         ))}
         <button onClick={logout}>{t.logout}</button>

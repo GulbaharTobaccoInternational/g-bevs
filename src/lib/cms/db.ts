@@ -15,12 +15,12 @@ const globalDB = globalThis as unknown as { gBevsDatabase?: Promise<Database> };
 // Vercel previews must never inherit a production connection from an integration.
 export function connectionForEnvironment(env: NodeJS.ProcessEnv) {
   if (env.VERCEL_ENV !== "preview") return env.DATABASE_URL;
-  const connection = env.GBEVS_STAGING_DATABASE_URL;
+  const connection = env.GBEVS_SIMPLE_DATABASE_URL;
   if (!connection) throw new Error("Missing isolated preview database.");
   const url = new URL(connection);
   if (
-    url.pathname !== "/gbevs_stage" ||
-    url.username !== "gbevs_preview" ||
+    url.pathname !== "/gbevs_simple" ||
+    url.username !== "gbevs_simple_preview" ||
     url.searchParams.get("sslmode") !== "verify-full"
   ) {
     throw new Error("Invalid preview database configuration.");

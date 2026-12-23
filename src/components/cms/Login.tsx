@@ -1,116 +1,68 @@
 "use client";
-import { useState, useEffect } from "react";
+import { useState } from "react";
 export function Login({ review = false }: { review?: boolean }) {
   const [error, setError] = useState(""),
     [busy, setBusy] = useState(false),
-    [token, setToken] = useState(""),
-    [activated, setActivated] = useState(false);
-  useEffect(() => {
-    const secret = new URLSearchParams(location.hash.slice(1)).get("activate");
-    if (secret) {
-      setToken(secret);
-      history.replaceState(null, "", location.pathname);
-    }
-  }, []);
+    [visible, toggle] = useState(false);
   return (
     <main className="cms-login">
-      <div className="login-brand">
-        <span>G—BEVS</span>
-        <p>Content studio</p>
-        <h1>{review ? "Review & approve." : "Website editor."}</h1>
-        <div className="login-orbit" aria-hidden="true">
-          G
-        </div>
-      </div>
       <section className="login-form">
-        <span className="cms-eyebrow">
-          {review ? "GULBAHAR TOBACCO INTERNATIONAL" : "G-BEVS"}
-        </span>
-        <h2>{token ? "Activate your account" : "Welcome back"}</h2>
+        <span className="login-brand">G–BEVS</span>
+        <h1>{review ? "GTI approval centre" : "GGT website editor"}</h1>
         <p>
-          {token
-            ? "Set a private passphrase of at least 14 characters."
-            : activated
-              ? "Account activated. Sign in with your email and new password."
-              : "Sign in with your individual account."}
+          {review
+            ? "Gulbahar Tobacco International"
+            : "Gulbahar General Trading"}
         </p>
         <form
-          key={token}
-          onSubmit={async (e) => {
-            e.preventDefault();
+          onSubmit={async (event) => {
+            event.preventDefault();
+            if (busy) return;
             setBusy(true);
             setError("");
-            const data = new FormData(e.currentTarget);
+            const data = new FormData(event.currentTarget);
             try {
               const r = await fetch("/api/auth", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
-                body: JSON.stringify(
-                  token
-                    ? { token, password: data.get("password") }
-                    : Object.fromEntries(data),
-                ),
+                body: JSON.stringify({
+                  area: review ? "review" : "editor",
+                  password: data.get("password"),
+                }),
               });
-              const result = await r.json();
-              if (!r.ok) throw new Error(result.error);
-              if (token) {
-                setToken("");
-                setActivated(true);
+              if (!r.ok) {
+                setError((await r.json()).error);
+                setBusy(false);
                 return;
               }
-              location.replace(
-                review && !result.superAdmin
-                  ? "/admin"
-                  : location.pathname + location.search,
-              );
-            } catch (err) {
-              setError((err as Error).message);
-            } finally {
+              location.reload();
+            } catch {
+              setError("Could not sign in. Please try again.");
               setBusy(false);
             }
           }}
         >
-          {!token && (
-            <label>
-              Email address
-              <input
-                name="email"
-                type="email"
-                autoComplete="username"
-                required
-              />
-            </label>
-          )}
-          <label>
-            Password
+          <label htmlFor="team-password">Password</label>
+          <div className="login-password">
             <input
+              id="team-password"
               name="password"
-              type="password"
-              autoComplete={token ? "new-password" : "current-password"}
-              minLength={token ? 14 : 1}
-              maxLength={256}
+              type={visible ? "text" : "password"}
+              autoComplete="current-password"
               required
+              maxLength={256}
             />
-          </label>
-          {!token && (
-            <label>
-              Authenticator code · GTI only
-              <input
-                name="code"
-                autoComplete="one-time-code"
-                inputMode="numeric"
-                maxLength={6}
-                required={review}
-              />
-            </label>
-          )}
-          {error && (
-            <p role="alert" className="cms-error">
-              {error}
-            </p>
-          )}
+            <button
+              type="button"
+              aria-pressed={visible}
+              onClick={() => toggle(!visible)}
+            >
+              {visible ? "Hide" : "Show"}
+            </button>
+          </div>
+          {error && <p role="alert">{error}</p>}
           <button className="cms-primary" disabled={busy}>
-            {busy ? "Please wait…" : token ? "Activate account" : "Sign in →"}
+            {busy ? "Signing in…" : "Sign in"} <span aria-hidden="true">→</span>
           </button>
         </form>
         <a href="/">← Back to website</a>
