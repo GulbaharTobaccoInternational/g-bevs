@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024">
+  <filter id="blend" x="-10%" y="-10%" width="120%" height="120%">
+    <feGaussianBlur stdDeviation="2.6"/>
+  </filter>
+  <path filter="url(#blend)" fill="white" fill-rule="evenodd" d="M-32 -32H1568V1056H-32Z
+    M1166 341C1172 299 1277 268 1319 294
+    Q1334 302 1336 324L1347 339L1443 716
+    Q1446 731 1438 739L1435 749
+    Q1362 775 1282 785L1272 773L1263 765
+    L1170 379Q1168 370 1171 364Z"/>
+</svg>

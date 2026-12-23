@@ -326,11 +326,21 @@ export function ReferenceLanding() {
             className={`br-group-link br-link-${brand}`}
             href={link(brand === "sippy" ? "/sippy-home-english" : `/${brand}`)}
           >
-            <Media
-              slot={hero.media[`${brand}SceneProduct`]}
-              className="br-group-product"
-              eager
-            />
+            {brand === "milano" ? (
+              <img
+                className="br-group-product br-milano-classic"
+                src="/assets/milano-2026/03_Classic_Medium_Upright.webp"
+                alt={hero.media.milanoSceneProduct?.alt ?? "Milano Classic"}
+                width={363}
+                height={1000}
+              />
+            ) : (
+              <Media
+                slot={hero.media[`${brand}SceneProduct`]}
+                className="br-group-product"
+                eager
+              />
+            )}
             <span className="br-group-name" dir={direction}>
               <Copy section="hero" field={`${brand}Name`} />
             </span>

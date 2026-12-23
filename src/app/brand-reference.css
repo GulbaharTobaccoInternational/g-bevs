@@ -1020,6 +1020,17 @@
   aspect-ratio: 3 / 2;
   isolation: isolate;
 }
+/* The 1536 × 1024 panorama includes the retired can. Cut out its silhouette
+   and expose the matching city and splash from the product-free panorama. */
+.br-group-frame::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../../public/assets/reference/group-wide-bg.webp") 72.5% 94% / 196.4% 95.55% no-repeat;
+}
+.br-group-scene {
+  mask: url("./group-scene-mask.svg") center / 100% 100% no-repeat;
+}
 .br-group-badge {
   position: absolute;
   z-index: 4;
@@ -1108,6 +1119,18 @@
 .br-group-product,
 .br-group-name {
   display: none;
+}
+.br-milano-classic {
+  position: absolute;
+  display: block;
+  left: 84.79%;
+  top: 52%;
+  height: 46.65%;
+  width: auto;
+  transform: translate(-50%, -50%) rotate(-14deg);
+  filter: drop-shadow(-0.1cqw 0.08cqw 0.08cqw #ffb758e8)
+    drop-shadow(0.03cqw -0.18cqw 0.45cqw #397bd583);
+  pointer-events: none;
 }
 .br-group-pill {
   position: absolute;
@@ -1802,6 +1825,7 @@
     display: grid;
     gap: 14px;
   }
+  .br-group-frame::before,
   .br-group-scene,
   .br-group-slogan {
     display: none;
@@ -1843,7 +1867,7 @@
        inside of each panel, leaving its neighbours outside the card. */
     background:
       linear-gradient(90deg, #000a, #0004 48%, transparent 72%),
-      url("/assets/reference/group-wide-bg.webp") var(--scene-x) 58% / 510% auto
+      url("../../public/assets/reference/group-wide-bg.webp") var(--scene-x) 58% / 510% auto
         no-repeat,
       #050605;
   }
@@ -1866,6 +1890,13 @@
     width: 47%;
     height: 91%;
     object-fit: contain !important;
+  }
+  .br-milano-classic {
+    left: 74.5%;
+    right: auto;
+    top: 49.5%;
+    height: 89%;
+    width: auto;
   }
   .brand-reference-group .br-group-name {
     text-align: left;
