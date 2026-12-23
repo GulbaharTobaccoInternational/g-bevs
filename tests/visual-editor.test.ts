@@ -10,6 +10,7 @@ import { database, connectionForEnvironment } from "../src/lib/cms/db";
 import {
   signIn,
   sessionUser,
+  teamSession,
   endSession,
   teamRecords,
   configureTeams,
@@ -275,6 +276,45 @@ test("layout, navigation, footer, languages, media and malformed typography are 
   await assert.rejects(save({ ...writer, role: "administrator" }, "blocked"), {
     status: 403,
   });
+});
+test("two tabs keep independent editor and approval sessions during save, rotation and logout", async () => {
+  const jar = new Map<string, { value: string }>();
+  const login = async (area: "editor" | "review") => {
+    const result = await signIn(
+      { area, password: area === "editor" ? pass : review },
+      "two-tabs",
+      jar,
+    );
+    if (result.replaced) jar.delete(result.replaced);
+    jar.set(result.name, { value: result.token });
+    return result;
+  };
+  const editor = await login("editor");
+  assert.equal(await teamSession(jar, "review"), null);
+  const reviewer = await login("review");
+  assert.notEqual(editor.name, reviewer.name);
+  const user = (await teamSession(jar, "editor"))!.user;
+  assert.equal(user.id, writer.id);
+  const before = await overview(user);
+  const result = await save(user, "Two open tabs", "en");
+  const index = result.desk.changes.findIndex(
+    (c) => c.value === "Two open tabs",
+  );
+  assert.ok(index >= 0);
+  await editWorkspace(user, {
+    op: "discard",
+    index,
+    cursor: result.desk.version,
+  });
+  assert.deepEqual((await overview(user)).desk.changes, before.desk.changes);
+  await assert.rejects(management(user), { status: 403 });
+  await login("review");
+  assert.equal(await sessionUser(reviewer.token), null);
+  assert.equal((await teamSession(jar, "editor"))?.user.id, writer.id);
+  await endSession(editor.token);
+  assert.equal(await teamSession(jar, "editor"), null);
+  assert.equal((await teamSession(jar, "review"))?.user.id, gti.id);
+  await endSession((await teamSession(jar, "review"))!.token);
 });
 test("password separation, rotation, strict login input, logout and throttling", async () => {
   const cred = { area: "editor", password: pass };

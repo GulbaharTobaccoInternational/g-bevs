@@ -4,7 +4,13 @@ import { database, type SQL } from "./db";
 import { audit, HttpError, hashToken } from "./auth";
 import type { User } from "./model";
 
-export const cookieName = "gbevs-team-v3";
+const legacyCookie = "gbevs-team-v3";
+export const teamCookies = {
+  editor: "gbevs-editor-v4",
+  review: "gbevs-review-v4",
+} as const;
+export type TeamArea = keyof typeof teamCookies;
+type CookieJar = { get(name: string): { value: string } | undefined };
 const identities = {
   editor: { id: "team-mahal-v3", name: "GGT", role: "editor" },
   review: { id: "team-gti-v3", name: "GTI", role: "administrator" },
@@ -106,6 +112,24 @@ export async function sessionUser(token?: string) {
     ).rows[0] || null
   );
 }
+// A tab selects its session, never its permissions. Check the stored role even
+// when the cookie name matches. Existing single-session logins expire normally.
+export async function teamSession(jar: CookieJar, area?: TeamArea) {
+  const names = area
+    ? [teamCookies[area], legacyCookie]
+    : [teamCookies.editor, teamCookies.review, legacyCookie];
+  for (const name of names) {
+    const token = jar.get(name)?.value;
+    if (!token) continue;
+    const user = await sessionUser(token);
+    if (!user) continue;
+    const expected = user.role === "editor" ? "editor" : "review";
+    if (area && area !== expected) continue;
+    if (name !== legacyCookie && name !== teamCookies[expected]) continue;
+    return { name, token, user };
+  }
+  return null;
+}
 export async function endSession(token: string) {
   await (
     await database()
@@ -126,7 +150,7 @@ async function limit(scope: string, max: number) {
     throw new HttpError(429, "Too many attempts. Try again in 15 minutes.");
   return id;
 }
-export async function signIn(raw: unknown, client: string, previous?: string) {
+export async function signIn(raw: unknown, client: string, jar?: CookieJar) {
   const { area, password } = credentials.parse(raw);
   await limit("ip:" + client, 40);
   const bucket = await limit(area + ":" + client, 8);
@@ -148,6 +172,7 @@ export async function signIn(raw: unknown, client: string, previous?: string) {
   );
   const denied = () => new HttpError(401, "Incorrect password. Try again.");
   if (!row || !valid) throw denied();
+  const previous = jar && (await teamSession(jar, area));
   const token = randomBytes(32).toString("hex");
   await db.transaction(async (tx) => {
     const current = await tx.query(
@@ -158,7 +183,7 @@ export async function signIn(raw: unknown, client: string, previous?: string) {
     await tx.query("DELETE FROM login_attempts WHERE key=$1", [bucket]);
     if (previous)
       await tx.query("DELETE FROM sessions WHERE token_hash=$1", [
-        sessionKey(previous),
+        sessionKey(previous.token),
       ]);
     await tx.query(
       "INSERT INTO sessions(token_hash,user_id,expires_at) VALUES($1,$2,now()+interval '8 hours')",
@@ -166,5 +191,5 @@ export async function signIn(raw: unknown, client: string, previous?: string) {
     );
     await audit(tx, id, "team login");
   });
-  return { token };
+  return { token, name: teamCookies[area], replaced: previous?.name };
 }

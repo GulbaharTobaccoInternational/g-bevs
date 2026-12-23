@@ -14,7 +14,7 @@ export default async function ReviewPage({
 }: {
   searchParams: Promise<{ request?: string }>;
 }) {
-  const user = await requestUser();
+  const user = await requestUser("review");
   if (user?.role !== "administrator") return <Login review />;
   const requested = (await searchParams).request;
   return (

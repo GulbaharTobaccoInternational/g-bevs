@@ -247,7 +247,7 @@ export function VisualEditor({
       const response = await fetch("/api/cms", {
         method: "POST",
         signal: AbortSignal.timeout(20000),
-        headers: { "Content-Type": "application/json" },
+        headers: { "X-CMS-Area": "editor", "Content-Type": "application/json" },
         body: JSON.stringify({
           op: "saveChange",
           cursor: desk.version,
@@ -262,7 +262,9 @@ export function VisualEditor({
             ? t.changed
             : response.status === 401
               ? t.access
-              : t.error,
+              : response.status === 403
+                ? t.denied
+                : t.error,
         );
         return false;
       }

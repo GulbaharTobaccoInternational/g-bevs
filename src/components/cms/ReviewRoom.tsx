@@ -1,10 +1,12 @@
 "use client";
 import { useState, useEffect, useRef } from "react";
-import { api, logout, words } from "./WorkflowBar";
+import { api as workspaceApi, logout, words } from "./WorkflowBar";
 import type { Review, Management, comparison } from "@/lib/cms/visual-service";
 import { publicPath, localeNames, type Typography } from "@/lib/cms/model";
 import { activeDocument } from "@/lib/site-mode";
 import { sippyProductOrder } from "@/lib/sippy-catalog";
+const api = (body?: unknown, query?: string) =>
+  workspaceApi(body, query, "review");
 type Changes = Awaited<ReturnType<typeof comparison>>;
 type Field = Review["changes"][number];
 function path(c: Field) {
@@ -157,7 +159,7 @@ export function ReviewRoom({
         </strong>
         <nav>
           <a href="/">Website ↗</a>
-          <button onClick={logout}>Sign out</button>
+          <button onClick={() => logout("review")}>Sign out</button>
         </nav>
       </header>
       <section>

@@ -14,13 +14,17 @@ export const metadata = {
 export default async function Admin({
   searchParams,
 }: {
-  searchParams: Promise<{ path?: string; review?: string; revision?: string }>;
+  searchParams: Promise<{
+    path?: string;
+    review?: string;
+    revision?: string;
+    area?: string;
+  }>;
 }) {
-  const user = await requestUser();
-
-  const { path, review, revision } = await searchParams;
-  if (!user || (user.role !== "editor" && !review && !revision))
-    return <Login review={!!(review || revision)} />;
+  const { path, review, revision, area } = await searchParams;
+  const reviewer = !!revision || (!!review && area !== "editor");
+  const user = await requestUser(reviewer ? "review" : "editor");
+  if (!user) return <Login review={reviewer} />;
   try {
     const initial = await visualSnapshot(user, review, revision);
     return <VisualEditor initial={initial} initialPath={path} />;

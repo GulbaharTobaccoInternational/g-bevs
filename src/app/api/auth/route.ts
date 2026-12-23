@@ -1,11 +1,17 @@
 import { cookies } from "next/headers";
 import { z } from "zod";
 import { checkOrigin, HttpError } from "@/lib/cms/auth";
-import { signIn, endSession, cookieName } from "@/lib/cms/accounts";
-import { requestUser } from "@/lib/cms/request-user";
+import { signIn, endSession, teamSession } from "@/lib/cms/accounts";
+import { requestArea, requestUser } from "@/lib/cms/request-user";
 export const runtime = "nodejs";
-export async function GET() {
-  const user = await requestUser();
+export async function GET(request: Request) {
+  let user;
+  try {
+    user = await requestUser(requestArea(request));
+  } catch (error) {
+    if (!(error instanceof HttpError)) throw error;
+    return Response.json({ error: error.message }, { status: error.status });
+  }
   return user
     ? Response.json({ role: user.role })
     : Response.json({ error: "Sign in required." }, { status: 401 });
@@ -19,8 +25,9 @@ export async function POST(request: Request) {
       throw new HttpError(413, "Request is too large.");
     const body = await request.json();
     const jar = await cookies();
-    const { token } = await signIn(body, client, jar.get(cookieName)?.value);
-    jar.set(cookieName, token, {
+    const { token, name, replaced } = await signIn(body, client, jar);
+    if (replaced && replaced !== name) jar.delete(replaced);
+    jar.set(name, token, {
       httpOnly: true,
       secure:
         !!process.env.VERCEL || new URL(request.url).protocol === "https:",
@@ -47,8 +54,11 @@ export async function DELETE(request: Request) {
   try {
     checkOrigin(request);
     const jar = await cookies();
-    await endSession(jar.get(cookieName)?.value || "");
-    jar.delete(cookieName);
+    const session = await teamSession(jar, requestArea(request));
+    if (session) {
+      await endSession(session.token);
+      jar.delete(session.name);
+    }
     return Response.json({ ok: true });
   } catch {
     return Response.json({ error: "Sign-out failed." }, { status: 403 });

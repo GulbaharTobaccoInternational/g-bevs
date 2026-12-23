@@ -27,7 +27,9 @@ export const editorStrings = {
     original: "Original",
     reset: "Reset typography",
     preview: "Website preview",
-    access: "Sign in again to continue.",
+    access: "Sign in to /admin in a new tab, then try saving here again.",
+    denied:
+      "This edit isn’t permitted. Check that you’re signed in to the GGT editor.",
     empty: "No published pages are available.",
   },
   "fa-AF": {
@@ -58,7 +60,8 @@ export const editorStrings = {
     original: "اصلی",
     reset: "بازگشت به تنظیمات اصلی",
     preview: "پیش‌نمایش وب‌سایت",
-    access: "وب‌سایت را دوباره باز کنید و رمز را وارد کنید.",
+    access: "در برگهٔ جدید به /admin وارد شوید و سپس اینجا دوباره ذخیره کنید.",
+    denied: "این ویرایش مجاز نیست. ورود خود به ویرایشگر GGT را بررسی کنید.",
     empty: "هیچ صفحهٔ نشرشده‌ای موجود نیست.",
   },
   "ps-AF": {
@@ -89,7 +92,9 @@ export const editorStrings = {
     original: "اصلي",
     reset: "اصلي بڼه بېرته راوړئ",
     preview: "د وېبپاڼې مخکتنه",
-    access: "مهرباني وکړئ بیا ننوځئ.",
+    access: "په نوې پاڼه کې /admin ته ننوځئ، بیا دلته د خوندي کولو هڅه وکړئ.",
+    denied:
+      "د دې بدلون اجازه نشته. ډاډ ترلاسه کړئ چې د GGT اېډېټر ته ننوتلي یاست.",
     empty: "کومه خپره شوې پاڼه نشته.",
   },
 };

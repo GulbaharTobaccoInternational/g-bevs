@@ -80,23 +80,31 @@ export const words = {
     notice: "د کتنې پایله چمتو ده",
   },
 };
-export async function api(body?: unknown, query = "") {
+export async function api(
+  body?: unknown,
+  query = "",
+  area: "editor" | "review" = "editor",
+) {
+  const headers = { "X-CMS-Area": area };
   const r = await fetch(
     "/api/cms" + query,
     body
       ? {
           method: "POST",
-          headers: { "Content-Type": "application/json" },
+          headers: { ...headers, "Content-Type": "application/json" },
           body: JSON.stringify(body),
         }
-      : { cache: "no-store" },
+      : { headers, cache: "no-store" },
   );
   const data = await r.json();
   if (!r.ok) throw Object.assign(new Error(data.error), { status: r.status });
   return data;
 }
-export async function logout() {
-  const result = await fetch("/api/auth", { method: "DELETE" });
+export async function logout(area: "editor" | "review") {
+  const result = await fetch("/api/auth", {
+    method: "DELETE",
+    headers: { "X-CMS-Area": area },
+  });
   if (result.ok) location.replace(location.pathname);
   else location.reload();
 }
@@ -306,7 +314,9 @@ export function WorkflowBar({
                 <a
                   target="_blank"
                   rel="noreferrer"
-                  href={"/admin?review=" + r.id + "&path=" + href(c)}
+                  href={
+                    "/admin?area=editor&review=" + r.id + "&path=" + href(c)
+                  }
                 >
                   {c.page} · {c.locale} ↗
                 </a>{" "}
@@ -332,7 +342,7 @@ export function WorkflowBar({
               )}
           </article>
         ))}
-        <button onClick={logout}>{t.logout}</button>
+        <button onClick={() => logout("editor")}>{t.logout}</button>
       </dialog>
     </div>
   );

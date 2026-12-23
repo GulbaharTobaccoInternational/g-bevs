@@ -8,7 +8,7 @@ import {
   seen,
   comparison,
 } from "@/lib/cms/visual-service";
-import { requestUser } from "@/lib/cms/request-user";
+import { requestArea, requestUser } from "@/lib/cms/request-user";
 import { z } from "zod";
 import { checkOrigin, HttpError } from "@/lib/cms/auth";
 import { deliverPending } from "@/lib/cms/mail";
@@ -16,8 +16,8 @@ import { revalidatePath } from "next/cache";
 import { after } from "next/server";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
-async function actor() {
-  const user = await requestUser();
+async function actor(request: Request) {
+  const user = await requestUser(requestArea(request));
   if (!user) throw new HttpError(401, "Sign in required.");
   return user;
 }
@@ -41,7 +41,7 @@ function failure(e: unknown) {
 }
 export async function GET(request: Request) {
   try {
-    const user = await actor(),
+    const user = await actor(request),
       q = new URL(request.url).searchParams;
     if (q.has("revision"))
       return Response.json(
@@ -69,7 +69,7 @@ function notify() {
 }
 export async function POST(request: Request) {
   try {
-    const user = await actor();
+    const user = await actor(request);
     checkOrigin(request);
     if (Number(request.headers.get("content-length")) > 32000)
       throw new HttpError(413, "Request too large.");
