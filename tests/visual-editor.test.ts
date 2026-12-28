@@ -39,7 +39,11 @@ before(async () => {
 
   await ensureSeed();
   const db = await database();
-  for (const path of ["db/008_approvals.sql", "db/009_approval_mail.sql"])
+  for (const path of [
+    "db/008_approvals.sql",
+    "db/009_approval_mail.sql",
+    "db/010_smtp2go.sql",
+  ])
     for (const sql of (await readFile(path, "utf8"))
       .split(";")
       .map((s) => s.trim())

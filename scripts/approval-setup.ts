@@ -8,7 +8,11 @@ async function main() {
   switch (process.argv[2]) {
     case "migrate": {
       const db = await database();
-      for (const path of ["db/008_approvals.sql", "db/009_approval_mail.sql"]) {
+      for (const path of [
+        "db/008_approvals.sql",
+        "db/009_approval_mail.sql",
+        "db/010_smtp2go.sql",
+      ]) {
         const sql = await readFile(path, "utf8");
         await db.transaction(async (tx) => {
           for (const s of sql
